@@ -2,12 +2,13 @@
 
 # 🛡️ Security internships
 
-All 49 open security internships, newest first, every link the company's own posting. Filter by city or keyword on [boardsweep.io](https://boardsweep.io/internships/security?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=field_security), or [get them by email, free](https://boardsweep.io/internships/security?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=field_security).
+All 50 open security internships, newest first, every link the company's own posting. Filter by city or keyword on [boardsweep.io](https://boardsweep.io/internships/security?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=field_security), or [get them by email, free](https://boardsweep.io/internships/security?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=field_security).
 
 <sub>🔥 Top company &nbsp; ✨ Not on the other public lists &nbsp; ⚡ Minutes from posting to us &nbsp; 🛂 No visa sponsorship &nbsp; 🇺🇸 U.S. citizenship required &nbsp; 🎓 Advanced degree required</sub>
 
 | Company | Role | Where and pay | Posted | &nbsp;Apply&nbsp; |
 | --- | --- | --- | --- | :---: |
+| <img src="https://boardsweep.io/api/logo?domain=cintas.com" width="20" height="20" align="absmiddle">&nbsp; **Cintas** | IT Intern - Security, Governance, Risk, &amp; Compliance ✨ | Mason,&nbsp;OH<br><sub>-</sub> | Dec&nbsp;5 | <a href="https://careers.cintas.com/job/Mason-IT-Intern-Security%2C-Governance%2C-Risk%2C-&amp;-Compliance-OH-45040/1448473300/"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | **North Carolina&#x27;s Electric Cooperatives** | Cybersecurity Intern ✨ | Raleigh,&nbsp;NC<br><sub>-</sub> | Dec&nbsp;4 | <a href="https://recruiting.ultipro.com/NCE1000NCEM/JobBoard/43e4a9c7-9321-42e7-8795-035a140772d9/OpportunityDetail?opportunityId=605f8100-2409-4b52-9664-56ea0375ee9e"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | ↳ | Cybersecurity Intern - Brunswick EMC ✨ | Raleigh,&nbsp;NC<br><sub>-</sub> | Dec&nbsp;4 | <a href="https://recruiting.ultipro.com/NCE1000NCEM/JobBoard/43e4a9c7-9321-42e7-8795-035a140772d9/OpportunityDetail?opportunityId=3b7d7563-5560-46f4-993e-808df82db354"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | ↳ | Cybersecurity Intern - Lumbee River EMC ✨ | Raleigh,&nbsp;NC<br><sub>-</sub> | Dec&nbsp;4 | <a href="https://recruiting.ultipro.com/NCE1000NCEM/JobBoard/43e4a9c7-9321-42e7-8795-035a140772d9/OpportunityDetail?opportunityId=ee53e2e6-6221-4ede-b552-bd40292f2ab8"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
