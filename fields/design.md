@@ -2,12 +2,13 @@
 
 # 🎨 Design internships
 
-All 61 open design internships, newest first, every link the company's own posting. Filter by city or keyword on [boardsweep.io](https://boardsweep.io/internships/design?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=field_design), or [get them by email, free](https://boardsweep.io/internships/design?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=field_design).
+All 62 open design internships, newest first, every link the company's own posting. Filter by city or keyword on [boardsweep.io](https://boardsweep.io/internships/design?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=field_design), or [get them by email, free](https://boardsweep.io/internships/design?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=field_design).
 
 <sub>🔥 Top company &nbsp; ✨ Not on the other public lists &nbsp; ⚡ Minutes from posting to us &nbsp; 🛂 No visa sponsorship &nbsp; 🇺🇸 U.S. citizenship required &nbsp; 🎓 Advanced degree required</sub>
 
 | Company | Role | Where and pay | Posted | &nbsp;Apply&nbsp; |
 | --- | --- | --- | --- | :---: |
+| <img src="https://boardsweep.io/api/logo?domain=atlassian.com" width="20" height="20" align="absmiddle">&nbsp; **Atlassian** | Product Design Intern, 2027 Summer U.S. 🔥 ✨ | San Francisco, CA<br><sub>$50–&#8288;$56/hr</sub> | Dec&nbsp;7 | <a href="https://careers-americas.icims.com/jobs/26273/product-design-intern%2c-2027-summer-u.s./job"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=auburn.edu" width="20" height="20" align="absmiddle">&nbsp; **Auburn&nbsp;University** | Student Graphic Designer ✨ | Auburn University, AL<br><sub>-</sub> | Dec&nbsp;4 | <a href="https://jobs.auburn.edu/jobs/12831"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=meta.com" width="20" height="20" align="absmiddle">&nbsp; **Meta** | Product Design Intern, Human Interface 🔥 ✨ | 2&nbsp;locations<br><sub>-</sub> | Dec&nbsp;4 | <a href="https://www.metacareers.com/jobs/975658808735541"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=elire.com" width="20" height="20" align="absmiddle">&nbsp; **Elire** | Summer 2027 Multi-Media Graphic Design Internship ✨ | 2&nbsp;Locations<br><sub>$25/hr</sub> | Dec&nbsp;4 | <a href="https://jobs.jobvite.com/elire/job/ozabBfwf"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
