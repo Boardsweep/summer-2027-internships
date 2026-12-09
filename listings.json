@@ -1,5 +1,253 @@
 [
  {
+  "company": "FieldPulse",
+  "title": "AI Product Manager Internship",
+  "location": "Dallas, TX",
+  "pay": null,
+  "tracks": [
+   "product",
+   "aiml"
+  ],
+  "url": "https://ats.rippling.com/fieldpulse/jobs/687b0e5c-fa21-41e4-bc28-a61d801329f3",
+  "date_posted": "2026-12-08T23:58:40+00:00",
+  "date_found": "2026-12-07T18:12:43.818000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Meta",
+  "title": "Embodied AI Intern, Advanced Manufacturing (Reality Labs)",
+  "location": "Seattle, WA",
+  "pay": null,
+  "tracks": [
+   "aiml",
+   "software"
+  ],
+  "url": "https://www.metacareers.com/jobs/1788979895518004",
+  "date_posted": "2026-12-08T17:15:00+00:00",
+  "date_found": "2026-12-07T20:54:40.040000+00:00",
+  "top_company": true,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "LEGO",
+  "title": "Student Worker - Power Apps Admin&Development in Maintnenance",
+  "location": "",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://lego.wd103.myworkdayjobs.com/LEGO_External/job/Kladno/Student-Worker---Power-Apps-Admin-Development-in-Maintnenance_0000040868",
+  "date_posted": "2026-12-08T10:06:10.625000+00:00",
+  "date_found": "2026-12-08T10:06:40.662000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Samsung Semiconductor",
+  "title": "Intern, Generative AI Software Engineer",
+  "location": "San Jose, CA",
+  "pay": "$28–$68/hr",
+  "tracks": [
+   "software",
+   "aiml"
+  ],
+  "url": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8227801003",
+  "date_posted": "2026-12-08T05:35:49+00:00",
+  "date_found": "2026-12-08T05:37:08.657000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Financial Technology Partners",
+  "title": "2027 Special Executions Group Summer Analyst",
+  "location": "New York",
+  "pay": "$100k/yr",
+  "tracks": [
+   "quant"
+  ],
+  "url": "https://job-boards.greenhouse.io/financialtechnologypartners/jobs/8975523002",
+  "date_posted": "2026-12-08T04:14:50+00:00",
+  "date_found": "2026-12-08T04:21:42.970000+00:00",
+  "top_company": false,
+  "no_sponsorship": true,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "ASML",
+  "title": "Internship - G2M & Mechanical Competency Engineer",
+  "location": "Wilton, CT",
+  "pay": null,
+  "tracks": [
+   "hardware"
+  ],
+  "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---G2M---Mechanical-Competency-Engineer_J-00358876",
+  "date_posted": "2026-12-08T03:54:09.436000+00:00",
+  "date_found": "2026-12-08T03:54:49.852000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "ASML",
+  "title": "Internship – Production Data Analyst",
+  "location": "Wilton, CT",
+  "pay": null,
+  "tracks": [
+   "aiml"
+  ],
+  "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Production-Data-Analyst_J-00358884",
+  "date_posted": "2026-12-08T03:36:10.428000+00:00",
+  "date_found": "2026-12-08T03:36:40.931000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "ByteDance",
+  "title": "Software Engineer Intern - Infrastructure Distributed Storage",
+  "location": "San Jose, CA",
+  "pay": "$45/hr",
+  "tracks": [
+   "software"
+  ],
+  "url": "https://jobs.bytedance.com/en/position/7714139341548554501/detail",
+  "date_posted": "2026-12-08T02:39:51+00:00",
+  "date_found": "2026-12-08T09:54:59.184946+00:00",
+  "top_company": true,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "ASML",
+  "title": "Internship - Optical Alignment & Metrology Competency Engineer",
+  "location": "Wilton, CT",
+  "pay": null,
+  "tracks": [
+   "hardware"
+  ],
+  "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Optical-Alignment---Metrology-Competency-Engineer_J-00358860",
+  "date_posted": "2026-12-08T02:30:17.346000+00:00",
+  "date_found": "2026-12-08T02:31:06.662000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "ASML",
+  "title": "Internship – Mechatronics & Test Competency Engineer",
+  "location": "Wilton, CT",
+  "pay": null,
+  "tracks": [
+   "hardware"
+  ],
+  "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Mechatronics---Test-Competency-Engineer_J-00358877",
+  "date_posted": "2026-12-08T02:12:09.255000+00:00",
+  "date_found": "2026-12-08T02:12:42.948000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "ASM",
+  "title": "ASM Global Internships",
+  "location": "US > Arizona > Phoenix",
+  "pay": null,
+  "tracks": [
+   "hardware",
+   "software"
+  ],
+  "url": "https://www.asm.com/open-vacancies/?gh_jid=5071807101",
+  "date_posted": "2026-12-08T02:06:22+00:00",
+  "date_found": "2026-12-08T02:09:43.124000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Ericsson",
+  "title": "Digital Representation Research Intern",
+  "location": "Santa Clara, CA",
+  "pay": "$57/hr",
+  "tracks": [
+   "aiml",
+   "software"
+  ],
+  "url": "https://ericsson.eightfold.ai/careers/job/563121777643549",
+  "date_posted": "2026-12-08T01:18:39+00:00",
+  "date_found": "2026-12-08T01:43:57.110000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": true
+ },
+ {
+  "company": "Ericsson",
+  "title": "Summer Intern Researcher",
+  "location": "Santa Clara, CA",
+  "pay": "$48–$57/hr",
+  "tracks": [
+   "aiml",
+   "software"
+  ],
+  "url": "https://ericsson.eightfold.ai/careers/job/563121777507343",
+  "date_posted": "2026-12-08T00:56:48+00:00",
+  "date_found": "2026-12-08T01:43:57.110000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": true
+ },
+ {
+  "company": "Woven by Toyota",
+  "title": "Machine Learning Engineer, Vehicle Pose Sensor Fusion (Internship)",
+  "location": "Palo Alto, CA",
+  "pay": null,
+  "tracks": [
+   "aiml",
+   "software"
+  ],
+  "url": "https://jobs.lever.co/woven-by-toyota/11749443-9b77-4ab9-8f88-3a60a73fcbcd",
+  "date_posted": "2026-12-08T00:07:08.235000+00:00",
+  "date_found": "2026-12-08T00:42:43.060000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Synopsys",
+  "title": "Summer 2027: R&D Intern - AI-Driven FPGA",
+  "location": "Sunnyvale, CA",
+  "pay": null,
+  "tracks": [
+   "software",
+   "hardware"
+  ],
+  "url": "https://synopsys.avature.net/careers/JobDetail/20005",
+  "date_posted": "2026-12-08T00:05:45+00:00",
+  "date_found": "2026-12-07T20:51:44.189000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
   "company": "Synopsys",
   "title": "Summer 2027: R&D Software Engineering Intern, RedHawk-SC",
   "location": "Austin, TX",
@@ -10,6 +258,944 @@
   "url": "https://synopsys.avature.net/careers/JobDetail/19910",
   "date_posted": "2026-12-08T00:05:44+00:00",
   "date_found": "2026-12-07T16:27:46.753000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Smartsheet Job Ads",
+  "title": "Software Engineering Internship, vsActual",
+  "location": "Bellevue, WA",
+  "pay": "$40/hr",
+  "tracks": [
+   "software"
+  ],
+  "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8460760",
+  "date_posted": "2026-12-08T00:03:14+00:00",
+  "date_found": "2026-12-08T00:43:52.249000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Qualcomm",
+  "title": "FY27 Intern - Software Engineering / Secure Systems (QTEE) Internship 2027 - 3 to 6 months, Cork",
+  "location": "Cork, CO, IE",
+  "pay": null,
+  "tracks": [
+   "software",
+   "security"
+  ],
+  "url": "https://careers.qualcomm.com/careers/job/446722561204",
+  "date_posted": "2026-12-08T00:00:00+00:00",
+  "date_found": "2026-12-08T11:27:38.002000+00:00",
+  "top_company": true,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Northwell Health",
+  "title": "Program Management Internship",
+  "location": "Melville, Suffolk",
+  "pay": null,
+  "tracks": [
+   "product"
+  ],
+  "url": "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/201094",
+  "date_posted": "2026-12-08T00:00:00+00:00",
+  "date_found": "2026-12-08T05:12:44.428000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "NBCUniversal",
+  "title": "Universal Studios Hollywood, Universal Creative, Placemaking Design Internship – Summer 2027",
+  "location": "Universal City",
+  "pay": "$22–$25/hr",
+  "tracks": [
+   "design"
+  ],
+  "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000165859829",
+  "date_posted": "2026-12-07T23:57:28.359000+00:00",
+  "date_found": "2026-12-08T00:00:54.985000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "General Dynamics",
+  "title": "Intern, Technical Support (Engineering Intern)",
+  "location": "",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://careers-gd-ots.icims.com/jobs/38163/intern%2c-technical-support-%28engineering-intern%29/job",
+  "date_posted": null,
+  "date_found": "2026-12-07T23:43:57.039000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "University of Phoenix",
+  "title": "Application Engineer Intern",
+  "location": "Remote in USA",
+  "pay": "$21.97/hr",
+  "tracks": [
+   "software"
+  ],
+  "url": "https://uop.avature.net/careers/JobDetail/26100",
+  "date_posted": "2026-12-07T23:40:58+00:00",
+  "date_found": "2026-12-08T00:43:52.249000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Trace3",
+  "title": "Software Engineer Intern",
+  "location": "Colorado Springs, CO",
+  "pay": "$17–$21/hr",
+  "tracks": [
+   "software"
+  ],
+  "url": "https://job-boards.greenhouse.io/trace3/jobs/8460690?gh_jid=8460690",
+  "date_posted": "2026-12-07T23:40:35+00:00",
+  "date_found": "2026-12-07T23:43:57.039000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Textron",
+  "title": "Electrical Engineer 1 Intern",
+  "location": "Cockeysville, MD",
+  "pay": null,
+  "tracks": [
+   "hardware"
+  ],
+  "url": "https://textron.taleo.net/careersection/textron/jobdetail.ftl?job=346597",
+  "date_posted": "2026-12-07T23:38:50+00:00",
+  "date_found": "2026-12-08T09:54:59.184946+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Bland & Associates",
+  "title": "Accounting & MIS Intern",
+  "location": "Omaha, NE",
+  "pay": null,
+  "tracks": [
+   "aiml"
+  ],
+  "url": "https://blandandassociates.bamboohr.com/careers/86/",
+  "date_posted": "2026-12-07T23:33:44+00:00",
+  "date_found": "2026-12-08T09:54:59.184946+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Smartsheet Job Ads",
+  "title": "Software Engineering Internship, Find Team",
+  "location": "Bellevue, WA",
+  "pay": "$40/hr",
+  "tracks": [
+   "software"
+  ],
+  "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8460665",
+  "date_posted": "2026-12-07T23:30:26+00:00",
+  "date_found": "2026-12-08T00:43:52.249000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "XPENG",
+  "title": "Research Scientist Intern — Foundation Models, World Models, and Closed-Loop RL",
+  "location": "Santa Clara, CA",
+  "pay": null,
+  "tracks": [
+   "aiml"
+  ],
+  "url": "https://job-boards.greenhouse.io/xpengmotors/jobs/8975276002",
+  "date_posted": "2026-12-07T23:01:42+00:00",
+  "date_found": "2026-12-07T23:12:44.897000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "FedEx",
+  "title": "Intern - Finance (Data Science)",
+  "location": "Plano, TX",
+  "pay": "$25/hr",
+  "tracks": [
+   "aiml"
+  ],
+  "url": "https://careers.fedex.com/intern-finance-data-science/job/P25-391072-2",
+  "date_posted": null,
+  "date_found": "2026-12-07T22:44:01.720000+00:00",
+  "top_company": false,
+  "no_sponsorship": true,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "MerQube",
+  "title": "Financial Engineering Intern",
+  "location": "New York, NY",
+  "pay": "$25–$30/hr",
+  "tracks": [
+   "quant",
+   "software"
+  ],
+  "url": "https://job-boards.greenhouse.io/merqube/jobs/4734604006",
+  "date_posted": "2026-12-07T22:39:22+00:00",
+  "date_found": "2026-12-07T22:44:01.720000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "The Aerospace Corporation",
+  "title": "2027 Decision Analytics & Acquisition Research Undergraduate Intern",
+  "location": "2 Locations",
+  "pay": null,
+  "tracks": [
+   "aiml"
+  ],
+  "url": "https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Decision-Analytics---Acquisition-Research-Undergraduate-Intern_R017411",
+  "date_posted": "2026-12-07T22:27:09.466000+00:00",
+  "date_found": "2026-12-07T22:27:36.860000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "CDM Smith",
+  "title": "Automation Engineering Intern (Summer 2027!)",
+  "location": "Atlanta, GA",
+  "pay": "$42.21/hr",
+  "tracks": [
+   "software"
+  ],
+  "url": "https://careers.cdmsmith.com/jobs/7905",
+  "date_posted": "2026-12-07T21:58:00+00:00",
+  "date_found": "2026-12-07T22:09:42.861000+00:00",
+  "top_company": false,
+  "no_sponsorship": true,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Palo Alto Networks",
+  "title": "GRC Engineer Intern",
+  "location": "Office - USA - CA - Headquarters",
+  "pay": null,
+  "tracks": [
+   "security"
+  ],
+  "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/hidden-private-pawn-temp-gateway-147258369/job/Office---USA---CA---Headquarters/GRC-Engineer-Intern_JR-024721",
+  "date_posted": "2026-12-07T21:57:12.692000+00:00",
+  "date_found": "2026-12-07T21:57:50.910000+00:00",
+  "top_company": true,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Dewberry",
+  "title": "Water Resources Engineering Intern",
+  "location": "",
+  "pay": "$17.75–$28.75/hr",
+  "tracks": [
+   "software"
+  ],
+  "url": "https://careers-dewberry.icims.com/jobs/16015/water-resources-engineering-intern/job",
+  "date_posted": null,
+  "date_found": "2026-12-07T21:44:36.960000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "CACI",
+  "title": "Embedded Software Engineering Co-op - Spring 2027",
+  "location": "Danbury, CT",
+  "pay": null,
+  "tracks": [
+   "software",
+   "hardware"
+  ],
+  "url": "https://caci.wd1.myworkdayjobs.com/External/job/Danbury-CT-US/Embedded-Software-Engineering-Co-op---Spring-2027_331368",
+  "date_posted": "2026-12-07T21:42:09.777000+00:00",
+  "date_found": "2026-12-07T21:42:43.355000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "CACI",
+  "title": "Electrical Engineering Co-op/Intern - Summer 2027",
+  "location": "Rochester, NY",
+  "pay": null,
+  "tracks": [
+   "hardware"
+  ],
+  "url": "https://caci.wd1.myworkdayjobs.com/External/job/Rochester-NY-US/Electrical-Engineering-Co-op-Intern---Spring-2027_334155",
+  "date_posted": "2026-12-07T21:42:09.777000+00:00",
+  "date_found": "2026-12-07T21:42:43.355000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Ericsson",
+  "title": "Integration Engineer Intern",
+  "location": "Plano, TX",
+  "pay": null,
+  "tracks": [
+   "software",
+   "aiml"
+  ],
+  "url": "https://ericsson.eightfold.ai/careers/job/563121777394821",
+  "date_posted": "2026-12-07T21:30:02+00:00",
+  "date_found": "2026-12-07T21:44:36.960000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Veolia",
+  "title": "Field Engineering Intern",
+  "location": "Salt Lake City",
+  "pay": "$21.32–$24.21/hr",
+  "tracks": [
+   "software"
+  ],
+  "url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000165843169",
+  "date_posted": "2026-12-07T21:15:01.710000+00:00",
+  "date_found": "2026-12-07T21:18:43.570000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "AECOM",
+  "title": "Design Intern – Hiring Event with AECOM – Coral Gables, FL",
+  "location": "Coral Gables",
+  "pay": null,
+  "tracks": [
+   "design"
+  ],
+  "url": "https://jobs.smartrecruiters.com/AECOM2/744000165842909",
+  "date_posted": "2026-12-07T21:13:02.182000+00:00",
+  "date_found": "2026-12-07T21:21:48.097000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "AECOM",
+  "title": "Design Intern – Hiring Event with AECOM – Coral Gables, FL",
+  "location": "Coral Gables",
+  "pay": null,
+  "tracks": [
+   "design"
+  ],
+  "url": "https://jobs.smartrecruiters.com/AECOM2/744000165842749",
+  "date_posted": "2026-12-07T21:11:24.232000+00:00",
+  "date_found": "2026-12-07T21:21:48.097000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "AECOM",
+  "title": "Design Intern – Networking Event with AECOM – Coral Gables, FL",
+  "location": "Coral Gables",
+  "pay": null,
+  "tracks": [
+   "design"
+  ],
+  "url": "https://jobs.smartrecruiters.com/AECOM2/744000165841609",
+  "date_posted": "2026-12-07T21:04:29.143000+00:00",
+  "date_found": "2026-12-07T21:06:48.506000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Renesas Electronics",
+  "title": "Analog Design Intern",
+  "location": "Duluth",
+  "pay": null,
+  "tracks": [
+   "hardware"
+  ],
+  "url": "https://jobs.smartrecruiters.com/RenesasElectronics/744000165841319",
+  "date_posted": "2026-12-07T21:03:17+00:00",
+  "date_found": "2026-12-07T21:16:05.839000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "iCapital",
+  "title": "Platform Infrastructure - Summer 2027 Intern",
+  "location": "New York, NY",
+  "pay": "$55/hr",
+  "tracks": [
+   "software"
+  ],
+  "url": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958678002",
+  "date_posted": "2026-12-07T21:02:59+00:00",
+  "date_found": "2026-12-07T21:06:48.506000+00:00",
+  "top_company": false,
+  "no_sponsorship": true,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "iCapital",
+  "title": "Quality Assurance - Summer 2027 Intern",
+  "location": "New York, NY",
+  "pay": "$55/hr",
+  "tracks": [
+   "software"
+  ],
+  "url": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958724002",
+  "date_posted": "2026-12-07T20:59:06+00:00",
+  "date_found": "2026-12-07T21:06:48.506000+00:00",
+  "top_company": false,
+  "no_sponsorship": true,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "HeartFlow",
+  "title": "Software Development Intern (Reporting and Visualization), Summer 2027",
+  "location": "San Francisco, CA",
+  "pay": "$45–$60/hr",
+  "tracks": [
+   "software"
+  ],
+  "url": "https://job-boards.greenhouse.io/heartflowinc/jobs/6282222004",
+  "date_posted": "2026-12-07T20:45:04+00:00",
+  "date_found": "2026-12-07T20:54:40.040000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Alcami",
+  "title": "Calibration Intern",
+  "location": "",
+  "pay": "$18/hr",
+  "tracks": [
+   "hardware"
+  ],
+  "url": "https://careers-alcami.icims.com/jobs/2692/calibration-intern/job",
+  "date_posted": null,
+  "date_found": "2026-12-07T20:44:11.225000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Titan Materials Group",
+  "title": "Mining Engineer Intern",
+  "location": "",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://careers-usa-titanmaterials.icims.com/jobs/27610/mining-engineer-intern/job",
+  "date_posted": null,
+  "date_found": "2026-12-07T20:44:11.225000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Firefly Space",
+  "title": "Internship - Systems Engineering - Summer 2027",
+  "location": "2 Locations",
+  "pay": null,
+  "tracks": [
+   "hardware"
+  ],
+  "url": "https://fireflyspace.wd115.myworkdayjobs.com/firefly/job/Briggs-TX/Internship---Systems-Engineering---Summer-2027_JR100494",
+  "date_posted": "2026-12-07T20:24:11.179000+00:00",
+  "date_found": "2026-12-07T20:24:39.170000+00:00",
+  "top_company": false,
+  "no_sponsorship": true,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Veolia",
+  "title": "Field Engineering Intern",
+  "location": "Commerce City",
+  "pay": "$21.32–$24.21/hr",
+  "tracks": [
+   "software"
+  ],
+  "url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000165834969",
+  "date_posted": "2026-12-07T20:20:07.983000+00:00",
+  "date_found": "2026-12-07T20:33:46.050000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Austin Sensing",
+  "title": "Digital Signal Processing (DSP) Engineering Intern",
+  "location": "Austin, TX",
+  "pay": null,
+  "tracks": [
+   "hardware"
+  ],
+  "url": "https://jobs.ashbyhq.com/austinsensing/6b2029ad-8cbd-45ab-a614-0c53b8192a3d",
+  "date_posted": "2026-12-07T20:14:35.759000+00:00",
+  "date_found": "2026-12-08T00:43:52.249000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Austin Sensing",
+  "title": "Printed Circuit Board (PCB) Engineering Intern",
+  "location": "Austin, TX",
+  "pay": null,
+  "tracks": [
+   "hardware"
+  ],
+  "url": "https://jobs.ashbyhq.com/austinsensing/67d7327b-8808-4030-bfeb-e7760e397c1e",
+  "date_posted": "2026-12-07T20:08:31.113000+00:00",
+  "date_found": "2026-12-08T00:43:52.249000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Austin Sensing",
+  "title": "Radio frequency (RF) Intern",
+  "location": "Austin, TX",
+  "pay": null,
+  "tracks": [
+   "hardware"
+  ],
+  "url": "https://jobs.ashbyhq.com/austinsensing/98987d83-d479-4df6-9a5c-5e85dbbe3bab",
+  "date_posted": "2026-12-07T20:07:03.460000+00:00",
+  "date_found": "2026-12-08T00:43:52.249000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Austin Sensing",
+  "title": "Software Test Engineer Intern",
+  "location": "Austin, TX",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://jobs.ashbyhq.com/austinsensing/d22b37f7-0d13-406b-a7aa-527f824d036d",
+  "date_posted": "2026-12-07T20:01:40.226000+00:00",
+  "date_found": "2026-12-08T00:43:52.249000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Duolingo",
+  "title": "Motion Designer Thrive Intern",
+  "location": "Detroit, MI",
+  "pay": "$34–$36/hr",
+  "tracks": [
+   "design"
+  ],
+  "url": "https://careers.duolingo.com/jobs/8974212002?gh_jid=8974212002",
+  "date_posted": "2026-12-07T20:00:03+00:00",
+  "date_found": "2026-12-07T20:01:31.462000+00:00",
+  "top_company": true,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Duolingo",
+  "title": "Technical Animator, Thrive Intern",
+  "location": "Pittsburgh, PA",
+  "pay": "$34–$36/hr",
+  "tracks": [
+   "design"
+  ],
+  "url": "https://careers.duolingo.com/jobs/8974266002?gh_jid=8974266002",
+  "date_posted": "2026-12-07T20:00:03+00:00",
+  "date_found": "2026-12-07T20:01:31.462000+00:00",
+  "top_company": true,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Duolingo",
+  "title": "Creative Technology, Thrive Intern",
+  "location": "Pittsburgh, PA",
+  "pay": "$34–$36/hr",
+  "tracks": [
+   "design",
+   "software"
+  ],
+  "url": "https://careers.duolingo.com/jobs/8974248002?gh_jid=8974248002",
+  "date_posted": "2026-12-07T20:00:02+00:00",
+  "date_found": "2026-12-07T20:01:31.462000+00:00",
+  "top_company": true,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "ViaSat",
+  "title": "Cybersecurity Software Engineer Intern",
+  "location": "Carlsbad, CA",
+  "pay": "$20.91–$56.97/hr",
+  "tracks": [
+   "software",
+   "security"
+  ],
+  "url": "https://careers.viasat.com/jobs/10907",
+  "date_posted": "2026-12-07T19:48:00+00:00",
+  "date_found": "2026-12-07T20:09:47.400000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Waymo",
+  "title": "2027 Summer Intern, MS/PhD, Waymo Planner Technology - Machine Learning Engineer",
+  "location": "Mountain View, CA",
+  "pay": "$70/hr",
+  "tracks": [
+   "aiml",
+   "software"
+  ],
+  "url": "https://careers.withwaymo.com/jobs?gh_jid=8458009",
+  "date_posted": "2026-12-07T19:47:50+00:00",
+  "date_found": "2026-12-07T19:48:48.501000+00:00",
+  "top_company": true,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": true
+ },
+ {
+  "company": "University of St. Thomas",
+  "title": "Data & Crm Spring Intern (January 2027 – May 2027) City Of Bloomington",
+  "location": "",
+  "pay": "$20.01/hr",
+  "tracks": [
+   "aiml"
+  ],
+  "url": "https://studentemployment-stthomas.icims.com/jobs/10827/data-%26-crm-spring-intern-%28january-2027-%e2%80%93-may-2027%29-city-of-bloomington/job",
+  "date_posted": null,
+  "date_found": "2026-12-07T19:44:14.186000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Geosyntec Consultants",
+  "title": "Geotechnical Engineering Intern",
+  "location": "",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://careers-geosyntec.icims.com/jobs/5662/geotechnical-engineering-intern/job",
+  "date_posted": null,
+  "date_found": "2026-12-07T19:44:14.186000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Civil & Environmental Consultants",
+  "title": "Transportation Engineering Intern Summer 2027",
+  "location": "",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://careers-cecinc.icims.com/jobs/7055/transportation-engineering-intern---summer-2027/job",
+  "date_posted": null,
+  "date_found": "2026-12-07T19:44:14.186000+00:00",
+  "top_company": false,
+  "no_sponsorship": true,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Microsoft",
+  "title": "UX Research INTERN",
+  "location": "Redmond, WA",
+  "pay": null,
+  "tracks": [
+   "design"
+  ],
+  "url": "https://apply.careers.microsoft.com/careers/job/1970393557114188",
+  "date_posted": "2026-12-07T19:43:52+00:00",
+  "date_found": "2026-12-07T20:44:11.225000+00:00",
+  "top_company": true,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Intuitive Surgical",
+  "title": "Computer Vision Engineering Intern",
+  "location": "Sunnyvale",
+  "pay": null,
+  "tracks": [
+   "software",
+   "aiml"
+  ],
+  "url": "https://jobs.smartrecruiters.com/Intuitive/744000165830379",
+  "date_posted": "2026-12-07T19:43:14+00:00",
+  "date_found": "2026-12-07T19:46:03.335000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Arm",
+  "title": "DirectX Intern Developer",
+  "location": "",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://careers.arm.com/job/raanana/directx-intern-developer/33099/104310292112",
+  "date_posted": null,
+  "date_found": "2026-12-07T19:33:41.683000+00:00",
+  "top_company": true,
+  "no_sponsorship": true,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Robert Bosch Venture Capital",
+  "title": "AI for Embedded System Intern",
+  "location": "Pittsburgh",
+  "pay": null,
+  "tracks": [
+   "aiml",
+   "hardware"
+  ],
+  "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165828909",
+  "date_posted": "2026-12-07T19:28:42+00:00",
+  "date_found": "2026-12-07T19:39:43.670000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Smartsheet Job Ads",
+  "title": "Software Engineering Internship, Table Team",
+  "location": "Bellevue, WA",
+  "pay": "$40/hr",
+  "tracks": [
+   "software"
+  ],
+  "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8443526",
+  "date_posted": "2026-12-07T19:28:18+00:00",
+  "date_found": "2026-12-08T00:43:52.249000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Smartsheet",
+  "title": "Software Engineering Internship - Subscriptions Team",
+  "location": "Bellevue, WA USA",
+  "pay": "$40/hr",
+  "tracks": [
+   "software"
+  ],
+  "url": "https://job-boards.greenhouse.io/smartsheetur/jobs/8457811",
+  "date_posted": "2026-12-07T19:27:51+00:00",
+  "date_found": "2026-12-07T23:43:57.039000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Robert Bosch Venture Capital",
+  "title": "Scalable Firmware Update Systems Intern",
+  "location": "Pittsburgh, PA",
+  "pay": null,
+  "tracks": [
+   "software",
+   "hardware"
+  ],
+  "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165827644",
+  "date_posted": "2026-12-07T19:27:10+00:00",
+  "date_found": "2026-12-08T09:54:59.184946+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Smartsheet Job Ads",
+  "title": "Product Management Internship - AI Experiences Team",
+  "location": "Bellevue, WA",
+  "pay": "$40/hr",
+  "tracks": [
+   "product"
+  ],
+  "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8457673",
+  "date_posted": "2026-12-07T19:26:29+00:00",
+  "date_found": "2026-12-08T00:43:52.249000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Nebo Agency",
+  "title": "Full Stack Engineering Intern",
+  "location": "Atlanta, GA",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://neboagency.applytojob.com/apply/LjpaOqetOU",
+  "date_posted": "2026-12-07T19:19:45+00:00",
+  "date_found": "2026-12-07T19:27:36.547000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "AbbVie",
+  "title": "2027 R&D Process Engineering Intern (PhD)",
+  "location": "North Chicago",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017287546",
+  "date_posted": "2026-12-07T19:15:46.418000+00:00",
+  "date_found": "2026-12-07T19:18:42.707000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": true
+ },
+ {
+  "company": "ASML",
+  "title": "Internship - Process Engineer",
+  "location": "Wilton, CT",
+  "pay": null,
+  "tracks": [
+   "hardware"
+  ],
+  "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Process-Engineer_J-00359472",
+  "date_posted": "2026-12-07T19:15:14.455000+00:00",
+  "date_found": "2026-12-07T19:15:52.316000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "North Carolina's Electric Cooperatives",
+  "title": "Operations Technology Engineering Intern",
+  "location": "Raleigh, NC",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://recruiting.ultipro.com/NCE1000NCEM/JobBoard/43e4a9c7-9321-42e7-8795-035a140772d9/OpportunityDetail?opportunityId=92fc591a-fe9e-4f9c-92d5-6a60d0ea2f94",
+  "date_posted": "2026-12-07T19:02:26.422000+00:00",
+  "date_found": "2026-12-07T19:09:51.707000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "CDM Smith",
+  "title": "Bachelors - Transportation Engineering Intern (CEI, Summer 2027!)",
+  "location": "Lisle, IL",
+  "pay": "$38.20/hr",
+  "tracks": [
+   "software"
+  ],
+  "url": "https://careers.cdmsmith.com/jobs/7871",
+  "date_posted": "2026-12-07T18:54:00+00:00",
+  "date_found": "2026-12-07T18:57:55.321000+00:00",
+  "top_company": false,
+  "no_sponsorship": true,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "T-Mobile",
+  "title": "Summer 2027 Software Engineering Intern",
+  "location": "Overland Park, KS",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Summer-2027-Software-Engineering-Intern_REQ381362",
+  "date_posted": "2026-12-07T18:48:15.766000+00:00",
+  "date_found": "2026-12-07T18:48:53.617000+00:00",
   "top_company": false,
   "no_sponsorship": false,
   "citizenship_required": false,
@@ -43,23 +1229,6 @@
   "date_posted": "2026-12-07T18:26:43+00:00",
   "date_found": "2026-12-07T18:44:54.071000+00:00",
   "top_company": true,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "FieldPulse",
-  "title": "AI Product Manager Internship",
-  "location": "Dallas, TX",
-  "pay": null,
-  "tracks": [
-   "product",
-   "aiml"
-  ],
-  "url": "https://ats.rippling.com/fieldpulse/jobs/687b0e5c-fa21-41e4-bc28-a61d801329f3",
-  "date_posted": null,
-  "date_found": "2026-12-07T18:12:43.818000+00:00",
-  "top_company": false,
   "no_sponsorship": false,
   "citizenship_required": false,
   "advanced_degree": false
@@ -469,6 +1638,22 @@
   "advanced_degree": false
  },
  {
+  "company": "Textron",
+  "title": "Software Engineer 1 Intern",
+  "location": "Cockeysville, MD",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://textron.taleo.net/careersection/textron/jobdetail.ftl?job=346600",
+  "date_posted": "2026-12-07T16:00:06+00:00",
+  "date_found": "2026-12-08T09:54:59.184946+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
   "company": "ASML",
   "title": "Internship - Thermal design",
   "location": "San Jose, CA",
@@ -712,6 +1897,602 @@
   "advanced_degree": false
  },
  {
+  "company": "Thermo Fisher Scientific",
+  "title": "Research & Development Co-op - FIB Technologies Group",
+  "location": "Hillsboro, OR",
+  "pay": null,
+  "tracks": [
+   "hardware"
+  ],
+  "url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Hillsboro-Oregon-USA/Co-op--Research---Development_R-01366598-1",
+  "date_posted": "2026-12-07T00:00:00+00:00",
+  "date_found": "2026-12-08T09:54:59.184946+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Bristol-Myers Squibb",
+  "title": "Agentic AI & Enterprise Workflow Automation Intern",
+  "location": "2 locations",
+  "pay": null,
+  "tracks": [
+   "aiml",
+   "software"
+  ],
+  "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Princeton---NJ---US/Agentic-AI---Enterprise-Workflow-Automation-Intern_R1609336",
+  "date_posted": "2026-12-07T00:00:00+00:00",
+  "date_found": "2026-12-08T09:54:59.184946+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Bristol-Myers Squibb",
+  "title": "Spatial Omics Data Platform & AI Agents Intern",
+  "location": "2 locations",
+  "pay": null,
+  "tracks": [
+   "aiml"
+  ],
+  "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Cambridge-Crossing---MA---US/Spatial-Omics-Data-Platform---AI-Agents-Intern_R1609335",
+  "date_posted": "2026-12-07T00:00:00+00:00",
+  "date_found": "2026-12-08T09:54:59.184946+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Torch Technologies",
+  "title": "Electrical Engineer Intern",
+  "location": "Huntsville, AL",
+  "pay": null,
+  "tracks": [
+   "hardware"
+  ],
+  "url": "https://starfish.wd501.myworkdayjobs.com/Careers/job/Huntsville-AL/Electrical-Engineering-Intern---Summer-2027---Returning-Interns-Only_R2254-1",
+  "date_posted": "2026-12-07T00:00:00+00:00",
+  "date_found": "2026-12-08T00:43:52.249000+00:00",
+  "top_company": false,
+  "no_sponsorship": true,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Zebra Technologies",
+  "title": "Firmware / Software Engineer Intern",
+  "location": "Lincolnshire, IL",
+  "pay": "$29–$30/hr",
+  "tracks": [
+   "software",
+   "hardware"
+  ],
+  "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Firmware---Software-Engineer_JR104265",
+  "date_posted": "2026-12-07T00:00:00+00:00",
+  "date_found": "2026-12-08T00:43:52.249000+00:00",
+  "top_company": false,
+  "no_sponsorship": true,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "STV",
+  "title": "Data Analyst Intern",
+  "location": "SF",
+  "pay": null,
+  "tracks": [
+   "aiml"
+  ],
+  "url": "https://stvinc.wd5.myworkdayjobs.com/stv/job/Montgomery-Street-San-Francisco-California/Data-Analyst-Intern---Spring-2027_JR6607-1",
+  "date_posted": "2026-12-07T00:00:00+00:00",
+  "date_found": "2026-12-08T00:43:52.249000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "AeroVironment",
+  "title": "Data Analytics and GenAI Intern",
+  "location": "Albuquerque, NM",
+  "pay": null,
+  "tracks": [
+   "aiml"
+  ],
+  "url": "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Albuquerque-NM/Data-Analytics-and-GenAI-Intern_9515",
+  "date_posted": "2026-12-07T00:00:00+00:00",
+  "date_found": "2026-12-08T00:43:52.249000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Cooper Standard",
+  "title": "AI & Digital Tools Intern - Fluids Product Development",
+  "location": "Northville, MI",
+  "pay": null,
+  "tracks": [
+   "aiml"
+  ],
+  "url": "https://cooperstandard.wd1.myworkdayjobs.com/CooperStandard/job/Northville-Michigan/AI---Digital-Tools-Intern--Fluids-Product-Development_R018594",
+  "date_posted": "2026-12-07T00:00:00+00:00",
+  "date_found": "2026-12-08T00:43:52.249000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Bristol-Myers Squibb",
+  "title": "Deep Learning & Foundation Models for Drug Discovery Intern",
+  "location": "Cambridge, MA",
+  "pay": null,
+  "tracks": [
+   "aiml"
+  ],
+  "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Cambridge-Crossing---MA---US/Deep-Learning---Foundation-Models-for-Drug-Discovery-Intern--PhD-_R1609297",
+  "date_posted": "2026-12-07T00:00:00+00:00",
+  "date_found": "2026-12-08T00:43:52.249000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "AeroVironment",
+  "title": "Data Analytics and Generative AI Intern",
+  "location": "Simi Valley, CA",
+  "pay": "$31/hr",
+  "tracks": [
+   "aiml"
+  ],
+  "url": "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Simi-Valley-CA/Data-Analytics-and-GenAI-Intern_9513",
+  "date_posted": "2026-12-07T00:00:00+00:00",
+  "date_found": "2026-12-08T00:43:52.249000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Proofpoint",
+  "title": "AI Engineer Intern",
+  "location": "Sunnyvale, CA",
+  "pay": null,
+  "tracks": [
+   "aiml"
+  ],
+  "url": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/AI-Engineer-Intern_R15099",
+  "date_posted": "2026-12-07T00:00:00+00:00",
+  "date_found": "2026-12-08T00:43:52.249000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Austin Sensing",
+  "title": "R&D Special Projects Engineering Intern",
+  "location": "Austin, TX",
+  "pay": null,
+  "tracks": [
+   "hardware"
+  ],
+  "url": "https://jobs.ashbyhq.com/austinsensing/abaff9ac-1f80-49de-b56d-fd776b74e3e6",
+  "date_posted": "2026-12-07T00:00:00+00:00",
+  "date_found": "2026-12-08T00:43:52.249000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Underwriters Laboratories",
+  "title": "Data Science Intern",
+  "location": "Remote in USA",
+  "pay": null,
+  "tracks": [
+   "aiml"
+  ],
+  "url": "https://ulse.wd5.myworkdayjobs.com/ulricareers/job/Remote/Summer-2027-Data-Science-Intern---Fire-Safety-Research-Institute_JR1642-1",
+  "date_posted": "2026-12-07T00:00:00+00:00",
+  "date_found": "2026-12-08T00:43:52.249000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "PNC Financial Services",
+  "title": "Data, Modeling, and Analytics Intern - Modeling",
+  "location": "3 locations",
+  "pay": null,
+  "tracks": [
+   "aiml"
+  ],
+  "url": "https://pnc.wd5.myworkdayjobs.com/External/job/NJ---East-Brunswick/Data--Modeling--and-Analytics-Undergraduate-Intern_R243877-1",
+  "date_posted": "2026-12-07T00:00:00+00:00",
+  "date_found": "2026-12-08T00:43:52.249000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Bristol-Myers Squibb",
+  "title": "Data Science Intern - Data Science - Pharmacometric Programming",
+  "location": "2 locations",
+  "pay": null,
+  "tracks": [
+   "aiml"
+  ],
+  "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Cambridge-Crossing---MA---US/Summer-Intern--Data-Science---Pharmacometric-Programming_R1609303",
+  "date_posted": "2026-12-07T00:00:00+00:00",
+  "date_found": "2026-12-08T00:43:52.249000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Torch Technologies",
+  "title": "Electrical Engineering Intern",
+  "location": "Huntsville, AL",
+  "pay": null,
+  "tracks": [
+   "hardware"
+  ],
+  "url": "https://starfish.wd501.myworkdayjobs.com/Careers/job/Huntsville-AL/Electrical-Engineering-Intern---Summer-2027---Returning-Interns-Only_R2255",
+  "date_posted": "2026-12-07T00:00:00+00:00",
+  "date_found": "2026-12-08T00:43:52.249000+00:00",
+  "top_company": false,
+  "no_sponsorship": true,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Ally Financial",
+  "title": "Technology Intern - Software Engineering",
+  "location": "2 locations",
+  "pay": "$25–$33/hr",
+  "tracks": [
+   "software"
+  ],
+  "url": "https://ally.wd1.myworkdayjobs.com/Ally/job/Charlotte-NC/Summer-2027-Internship---Technology---Software-Engineering_R2600501",
+  "date_posted": "2026-12-07T00:00:00+00:00",
+  "date_found": "2026-12-08T00:43:52.249000+00:00",
+  "top_company": false,
+  "no_sponsorship": true,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Austin Sensing",
+  "title": "Electrical Engineering Intern",
+  "location": "Austin, TX",
+  "pay": null,
+  "tracks": [
+   "hardware"
+  ],
+  "url": "https://jobs.ashbyhq.com/austinsensing/b0945ce8-1064-40c1-9715-2ea9cee12e4f",
+  "date_posted": "2026-12-07T00:00:00+00:00",
+  "date_found": "2026-12-08T00:43:52.249000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Boston Dynamics",
+  "title": "Platform Electrical Engineer Co-op",
+  "location": "Waltham, MA",
+  "pay": null,
+  "tracks": [
+   "hardware"
+  ],
+  "url": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Platform-Electrical-Engineer-Co-Op_R3465",
+  "date_posted": "2026-12-07T00:00:00+00:00",
+  "date_found": "2026-12-08T00:43:52.249000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "NVIDIA",
+  "title": "Product Management MBA Intern, Nemotron - Summer 2027",
+  "location": "Santa Clara, CA",
+  "pay": null,
+  "tracks": [
+   "product"
+  ],
+  "url": "https://nvidia.eightfold.ai/careers/job/893399147242",
+  "date_posted": "2026-12-07T00:00:00+00:00",
+  "date_found": "2026-12-08T00:03:43.395000+00:00",
+  "top_company": true,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": true
+ },
+ {
+  "company": "Vertex Pharmaceuticals",
+  "title": "Statistical Programming Intern - Statistical Programming",
+  "location": "Boston, MA",
+  "pay": null,
+  "tracks": [
+   "aiml"
+  ],
+  "url": "https://vrtx.wd501.myworkdayjobs.com/vertex_intern/job/Boston-MA/Summer-2027-Intern--Statistical-Programming_REQ-31411",
+  "date_posted": "2026-12-07T00:00:00+00:00",
+  "date_found": "2026-12-07T23:43:57.039000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "State of North Carolina",
+  "title": "Application Development Intern",
+  "location": "North Carolina",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Application-Development-Intern_JR-129759",
+  "date_posted": "2026-12-07T00:00:00+00:00",
+  "date_found": "2026-12-07T23:43:57.039000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "State of North Carolina",
+  "title": "Groundwater Quality Data & Visualization Intern",
+  "location": "Raleigh, NC",
+  "pay": null,
+  "tracks": [
+   "aiml"
+  ],
+  "url": "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Raleigh-Wake/Groundwater-Quality-Data---Visualization-Intern_JR-129687",
+  "date_posted": "2026-12-07T00:00:00+00:00",
+  "date_found": "2026-12-07T23:43:57.039000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "RAVE Aerospace",
+  "title": "Intern - Software Engineering",
+  "location": "Brea, CA",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://apply.workable.com/raveaerospace/j/0BCE5B00A6/",
+  "date_posted": "2026-12-07T00:00:00+00:00",
+  "date_found": "2026-12-07T23:42:43.676000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Northrop Grumman",
+  "title": "2027 AI and Data Analyst Intern - Falls Church VA",
+  "location": "United States-Virginia-Falls Church",
+  "pay": "$26.75–$32.50/hr",
+  "tracks": [
+   "aiml"
+  ],
+  "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Virginia-Falls-Church/XMLNAME-2027-AI-and-Data-Analyst-Intern---Falls-Church-VA_R10263262",
+  "date_posted": "2026-12-07T00:00:00+00:00",
+  "date_found": "2026-12-07T23:27:46.763000+00:00",
+  "top_company": false,
+  "no_sponsorship": true,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "G2",
+  "title": "AI Engineering Intern",
+  "location": "Chicago, IL",
+  "pay": "$24/hr",
+  "tracks": [
+   "aiml",
+   "software"
+  ],
+  "url": "https://jobs.ashbyhq.com/G2/95a9509c-ef18-4386-af96-f9ba88eb8537",
+  "date_posted": "2026-12-07T00:00:00+00:00",
+  "date_found": "2026-12-07T23:03:33.212000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Analog Devices",
+  "title": "PCB Design Co-Op (Jan-June)",
+  "location": "US, MA, Chelmsford, Elizabeth",
+  "pay": null,
+  "tracks": [
+   "hardware"
+  ],
+  "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Chelmsford-Elizabeth/PCB-Design-Co-Op--Jan-June-_R269870",
+  "date_posted": "2026-12-07T00:00:00+00:00",
+  "date_found": "2026-12-07T22:18:44.395000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "RAVE Aerospace",
+  "title": "Intern - Software Engineering (Test Automation)",
+  "location": "Laramie, WY",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://apply.workable.com/raveaerospace/j/CB75F1E391/",
+  "date_posted": "2026-12-07T00:00:00+00:00",
+  "date_found": "2026-12-07T21:42:43.355000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Arconic",
+  "title": "Electrical Engineer Intern- Returning to Davenport Works",
+  "location": "Davenport, IA",
+  "pay": null,
+  "tracks": [
+   "hardware"
+  ],
+  "url": "https://hdnn.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/114434",
+  "date_posted": "2026-12-07T00:00:00+00:00",
+  "date_found": "2026-12-07T21:39:43.131000+00:00",
+  "top_company": false,
+  "no_sponsorship": true,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Parspec",
+  "title": "Application Engineer Intern",
+  "location": "Hybrid - San Mateo, CA",
+  "pay": null,
+  "tracks": [
+   "software",
+   "aiml"
+  ],
+  "url": "https://jobs.ashbyhq.com/parspec/afbe4cdd-4b98-43c0-a636-c286ae8f2244",
+  "date_posted": "2026-12-07T00:00:00+00:00",
+  "date_found": "2026-12-07T21:39:43.131000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Westinghouse Electric Company",
+  "title": "Summer Intern - SharePoint & Power Platform",
+  "location": "Cranberry Township, PA",
+  "pay": "$25.40–$29/hr",
+  "tracks": [
+   "software"
+  ],
+  "url": "https://careers.westinghousenuclear.com/job/Cranberry-Township-Summer-Intern-SharePoint-&-Power-Platform-PA-16066/1456533400/",
+  "date_posted": "2026-12-07T00:00:00+00:00",
+  "date_found": "2026-12-07T20:44:11.225000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "RAVE Aerospace",
+  "title": "Intern - Engineering Analytics",
+  "location": "Brea, CA",
+  "pay": null,
+  "tracks": [
+   "aiml"
+  ],
+  "url": "https://apply.workable.com/raveaerospace/j/181611F66A/",
+  "date_posted": "2026-12-07T00:00:00+00:00",
+  "date_found": "2026-12-07T20:42:43.352000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Firefly Space",
+  "title": "Internship - Electrical Engineering - Summer 2027",
+  "location": "Cedar Park, TX",
+  "pay": null,
+  "tracks": [
+   "hardware"
+  ],
+  "url": "https://fireflyspace.wd115.myworkdayjobs.com/firefly/job/Cedar-Park-TX/Internship---Electrical-Engineering---Summer-2027_JR100493",
+  "date_posted": "2026-12-07T00:00:00+00:00",
+  "date_found": "2026-12-07T20:24:39.170000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Schneider Electric",
+  "title": "Summer 2027 Security Analyst Co-Op",
+  "location": "Andover, MA",
+  "pay": "$23–$35.50/hr",
+  "tracks": [
+   "security"
+  ],
+  "url": "https://careers.se.com/jobs/142432",
+  "date_posted": "2026-12-07T00:00:00+00:00",
+  "date_found": "2026-12-07T20:21:47.938000+00:00",
+  "top_company": false,
+  "no_sponsorship": true,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Ralliant",
+  "title": "Hardware Engineering Intern (Summer 2027)",
+  "location": "Beaverton, OR",
+  "pay": null,
+  "tracks": [
+   "hardware"
+  ],
+  "url": "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11206",
+  "date_posted": "2026-12-07T00:00:00+00:00",
+  "date_found": "2026-12-07T19:54:40.069000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Norfolk Southern",
+  "title": "2027 Electrical Apprentice Signal Trainee (Charlottesville, VA)",
+  "location": "Charlottesville, VA",
+  "pay": null,
+  "tracks": [
+   "hardware"
+  ],
+  "url": "https://jobs.nscorp.com/job/Charlottesville-2027-Electrical-Apprentice-Signal-Trainee-%28Charlottesville%2C-VA%29-VA-22903/1456500700/",
+  "date_posted": "2026-12-07T00:00:00+00:00",
+  "date_found": "2026-12-07T19:44:14.186000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Snap",
+  "title": "Research Intern 2027",
+  "location": "Th Ave, NE",
+  "pay": null,
+  "tracks": [
+   "aiml"
+  ],
+  "url": "https://snapchat.wd1.myworkdayjobs.com/sourced/job/Bellevue-Washington/Research-Intern---UMAP-2027_H127RI",
+  "date_posted": "2026-12-07T00:00:00+00:00",
+  "date_found": "2026-12-07T18:50:04.464402+00:00",
+  "top_company": true,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
   "company": "Skyworks",
   "title": "Test Engineering Summer/Fall Co-Op (June - Dec '27)",
   "location": "Irvine, CA",
@@ -844,13 +2625,13 @@
  },
  {
   "company": "Booz Allen Hamilton",
-  "title": "Quantum Computing Research Intern - University",
+  "title": "University - Summer 2027 Quantum Computing Research Intern",
   "location": "Washington, DC",
   "pay": null,
   "tracks": [
    "quant"
   ],
-  "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Washington-DC/University---Summer-2027-Quantum-Computing-Research-Intern_R0254832",
+  "url": "https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Washington-DC/University---Summer-2027-Quantum-Computing-Research-Intern_R0254832",
   "date_posted": "2026-12-07T00:00:00+00:00",
   "date_found": "2026-12-07T16:44:47.649000+00:00",
   "top_company": false,
@@ -1006,13 +2787,13 @@
  },
  {
   "company": "RTX",
-  "title": "Statistics & Data Analytics Intern",
+  "title": "Statistics & Data Analytics Intern - Summer 2027",
   "location": "East Hartford, CT",
   "pay": null,
   "tracks": [
    "aiml"
   ],
-  "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Statistics---Data-Analytics-Intern---Summer-2027_01891089",
+  "url": "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Statistics---Data-Analytics-Intern---Summer-2027_01891089",
   "date_posted": "2026-12-06T00:00:00+00:00",
   "date_found": "2026-12-07T07:44:00.831000+00:00",
   "top_company": false,
@@ -1022,14 +2803,14 @@
  },
  {
   "company": "RTX",
-  "title": "Engine Diagnostics Analytics and Data Engineer Intern",
+  "title": "Engine Diagnostics Analytics and Data Engineer – Intern Summer 2027 - Onsite/Remote",
   "location": "2 locations",
   "pay": null,
   "tracks": [
    "aiml",
    "software"
   ],
-  "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Engine-Diagnostics-Analytics-and-Data-Engineer---Intern-Summer-2027---Onsite-Remote_01888654",
+  "url": "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Engine-Diagnostics-Analytics-and-Data-Engineer---Intern-Summer-2027---Onsite-Remote_01888654",
   "date_posted": "2026-12-06T00:00:00+00:00",
   "date_found": "2026-12-07T07:44:00.831000+00:00",
   "top_company": false,
@@ -2722,7 +4503,7 @@
  },
  {
   "company": "Snap",
-  "title": "Research Intern",
+  "title": "Research Intern 2027",
   "location": "Bellevue, WA",
   "pay": "$4,153.85–$4,615.38/wk",
   "tracks": [
@@ -2964,7 +4745,7 @@
  },
  {
   "company": "First Financial Bank",
-  "title": "Advanced Analytics & Product Delivery Intern",
+  "title": "Intern, Advanced Analytics & Product Delivery",
   "location": "Cincinnati, OH",
   "pay": null,
   "tracks": [
@@ -4066,39 +5847,6 @@
   "advanced_degree": false
  },
  {
-  "company": "Northrop Grumman",
-  "title": "2027 Test Engineer Intern - Sykesville MD",
-  "location": "United States-Maryland-Sykesville",
-  "pay": "$20.50–$37.25/hr",
-  "tracks": [
-   "hardware",
-   "software"
-  ],
-  "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Sykesville/XMLNAME-2027-Test-Engineer-Intern---Sykesville-MD_R10262868",
-  "date_posted": "2026-12-03T06:24:04.583000+00:00",
-  "date_found": "2026-12-03T06:24:47.834000+00:00",
-  "top_company": false,
-  "no_sponsorship": true,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Northrop Grumman",
-  "title": "2027 Process Engineering Intern - San Diego CA",
-  "location": "United States-California-San Diego",
-  "pay": null,
-  "tracks": [
-   "software"
-  ],
-  "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-San-Diego/XMLNAME-2027-Process-Engineering-Intern---San-Diego-CA_R10262873",
-  "date_posted": "2026-12-03T06:24:04.583000+00:00",
-  "date_found": "2026-12-03T06:24:47.834000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
   "company": "ByteDance",
   "title": "Research Intern (AI Compute Inference Infra) - 2027 Start (PhD)",
   "location": "San Jose",
@@ -4126,6 +5874,39 @@
   "url": "https://jobs.ea.com/careers/JobDetail/215931",
   "date_posted": null,
   "date_found": "2026-12-03T05:16:09.201000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Northrop Grumman",
+  "title": "2027 Test Engineer Intern - Sykesville MD",
+  "location": "United States-Maryland-Sykesville",
+  "pay": "$20.50–$37.25/hr",
+  "tracks": [
+   "hardware",
+   "software"
+  ],
+  "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Sykesville/XMLNAME-2027-Test-Engineer-Intern---Sykesville-MD_R10262868",
+  "date_posted": "2026-12-03T04:58:19.163000+00:00",
+  "date_found": "2026-12-03T06:24:47.834000+00:00",
+  "top_company": false,
+  "no_sponsorship": true,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Northrop Grumman",
+  "title": "2027 Process Engineering Intern - San Diego CA",
+  "location": "United States-California-San Diego",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-San-Diego/XMLNAME-2027-Process-Engineering-Intern---San-Diego-CA_R10262873",
+  "date_posted": "2026-12-03T04:58:19.163000+00:00",
+  "date_found": "2026-12-03T06:24:47.834000+00:00",
   "top_company": false,
   "no_sponsorship": false,
   "citizenship_required": false,
@@ -7633,6 +9414,22 @@
   "advanced_degree": false
  },
  {
+  "company": "Data Systems Analysts",
+  "title": "Critical Infrastructure Protection Engineer Co-op",
+  "location": "Charlottesville, VA",
+  "pay": "$30–$32/hr",
+  "tracks": [
+   "security"
+  ],
+  "url": "https://job-boards.greenhouse.io/dsa-coop/jobs/5498454008",
+  "date_posted": "2026-12-01T22:41:34+00:00",
+  "date_found": "2026-12-08T09:54:59.184946+00:00",
+  "top_company": false,
+  "no_sponsorship": true,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
   "company": "Rocket Lab",
   "title": "RF Design Intern",
   "location": "Long Beach, CA",
@@ -9223,38 +11020,6 @@
   "advanced_degree": false
  },
  {
-  "company": "Intel",
-  "title": "Compiler Engineer Graduate Intern",
-  "location": "US, California, Folsom",
-  "pay": "$111,098–$111,102/yr",
-  "tracks": [
-   "software"
-  ],
-  "url": "https://intel.wd1.myworkdayjobs.com/external/job/US-California-Folsom/Compiler-Engineer-Graduate-Intern_JR0287520",
-  "date_posted": "2026-12-01T08:57:12.988000+00:00",
-  "date_found": "2026-12-01T08:57:54.075000+00:00",
-  "top_company": true,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "EA",
-  "title": "Data Science Intern",
-  "location": "",
-  "pay": null,
-  "tracks": [
-   "aiml"
-  ],
-  "url": "https://jobs.ea.com/careers/JobDetail/215937",
-  "date_posted": null,
-  "date_found": "2026-12-01T08:48:40.287000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
   "company": "Robinhood",
   "title": "Enterprise Security Intern (Summer 2027)",
   "location": "Menlo Park, CA",
@@ -9280,23 +11045,6 @@
   ],
   "url": "https://boards.greenhouse.io/robinhood/jobs/8406644?t=gh_src=&gh_jid=8406644",
   "date_posted": "2026-12-01T08:00:35+00:00",
-  "date_found": "2026-12-01T08:03:56.813000+00:00",
-  "top_company": true,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Robinhood",
-  "title": "Corporate Systems Intern (Summer 2027)",
-  "location": "Menlo Park, CA",
-  "pay": "$40/hr",
-  "tracks": [
-   "software",
-   "security"
-  ],
-  "url": "https://boards.greenhouse.io/robinhood/jobs/8383411?t=gh_src=&gh_jid=8383411",
-  "date_posted": "2026-12-01T08:00:34+00:00",
   "date_found": "2026-12-01T08:03:56.813000+00:00",
   "top_company": true,
   "no_sponsorship": false,
@@ -9352,38 +11100,6 @@
   "advanced_degree": false
  },
  {
-  "company": "Microsoft",
-  "title": "Product Design: Internship Opportunities for University Students",
-  "location": "Redmond, WA",
-  "pay": null,
-  "tracks": [
-   "design"
-  ],
-  "url": "https://apply.careers.microsoft.com/careers/job/1970393557004807",
-  "date_posted": "2026-12-01T08:00:00+00:00",
-  "date_found": "2026-12-01T08:31:24.987000+00:00",
-  "top_company": true,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Microsoft",
-  "title": "UX Research: Intern Opportunities for University Students",
-  "location": "Redmond, WA",
-  "pay": null,
-  "tracks": [
-   "design"
-  ],
-  "url": "https://apply.careers.microsoft.com/careers/job/1970393557078227",
-  "date_posted": "2026-12-01T08:00:00+00:00",
-  "date_found": "2026-12-01T08:31:24.987000+00:00",
-  "top_company": true,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
   "company": "Portland State University Foundation",
   "title": "Data and Technology Assistant Intern",
   "location": "Portland, OR",
@@ -9394,167 +11110,6 @@
   "url": "https://psuf.bamboohr.com/careers/46/",
   "date_posted": "2026-12-01T07:17:40+00:00",
   "date_found": "2026-12-01T09:54:40.964290+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Tacit",
-  "title": "Antenna Engineering Intern",
-  "location": "San Francisco",
-  "pay": "$40–$60/hr",
-  "tracks": [
-   "hardware"
-  ],
-  "url": "https://jobs.ashbyhq.com/tacit/9d8cf04c-4033-40ff-9af4-91dd8e4f02c6",
-  "date_posted": null,
-  "date_found": "2026-12-01T06:03:46.073000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": true
- },
- {
-  "company": "iHeartMedia",
-  "title": "UX Research Team Intern",
-  "location": "New York, NY",
-  "pay": null,
-  "tracks": [
-   "design"
-  ],
-  "url": "https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/UX-Research-Team-Intern_Req39748-3",
-  "date_posted": "2026-12-01T05:49:11.574000+00:00",
-  "date_found": "2026-12-01T05:57:00.249000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "iHeartMedia",
-  "title": "UX Design Intern",
-  "location": "New York, NY",
-  "pay": null,
-  "tracks": [
-   "design"
-  ],
-  "url": "https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/UX-Design-Intern_Req39730-2",
-  "date_posted": "2026-12-01T05:49:11.574000+00:00",
-  "date_found": "2026-12-01T05:57:00.249000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Visa",
-  "title": "Consulting & Analytics, MBA Intern - Summer 2027",
-  "location": "2 Locations",
-  "pay": "$52/hr",
-  "tracks": [
-   "aiml"
-  ],
-  "url": "https://visa.wd5.myworkdayjobs.com/Visa_Early_Careers/job/US---Atlanta-GA/Consulting---Analytics--MBA-Intern---Summer-2027_REF091143W",
-  "date_posted": "2026-12-01T05:33:15.321000+00:00",
-  "date_found": "2026-12-01T05:33:57.806000+00:00",
-  "top_company": true,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": true
- },
- {
-  "company": "Visa",
-  "title": "Consulting & Analytics, MBA Intern - Summer 2027",
-  "location": "2 Locations",
-  "pay": "$52/hr",
-  "tracks": [
-   "aiml"
-  ],
-  "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Atlanta-GA/Consulting---Analytics--MBA-Intern---Summer-2027_REF091143W-1",
-  "date_posted": "2026-12-01T05:33:14.404000+00:00",
-  "date_found": "2026-12-01T05:33:57.806000+00:00",
-  "top_company": true,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": true
- },
- {
-  "company": "Amentum",
-  "title": "Intern – HLS Visualization",
-  "location": "Huntsville, AL",
-  "pay": null,
-  "tracks": [
-   "software"
-  ],
-  "url": "https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-AL-Huntsville/Intern---HLS-Visualization_R0176440",
-  "date_posted": "2026-12-01T04:54:30.556000+00:00",
-  "date_found": "2026-12-01T04:57:00.240000+00:00",
-  "top_company": false,
-  "no_sponsorship": true,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Amentum",
-  "title": "Blast and Debris Spring Intern",
-  "location": "Huntsville, AL",
-  "pay": null,
-  "tracks": [
-   "hardware"
-  ],
-  "url": "https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-AL-Huntsville/Blast-and-Debris-Spring-Intern_R0176475",
-  "date_posted": "2026-12-01T04:54:29.515000+00:00",
-  "date_found": "2026-12-01T04:57:00.240000+00:00",
-  "top_company": false,
-  "no_sponsorship": true,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "University Corporation for Atmospheric Research",
-  "title": "2027 EOL Summer Undergraduate Program for Engineering Research (SUPER) Internship",
-  "location": "2 Locations",
-  "pay": "$23.41/hr",
-  "tracks": [
-   "software",
-   "hardware"
-  ],
-  "url": "https://ucar.wd5.myworkdayjobs.com/UCAR_Careers/job/Boulder-CO/XMLNAME-2027-EOL-Summer-Undergraduate-Program-for-Engineering-Research--SUPER--Internship_REQ-2026-254-1",
-  "date_posted": "2026-12-01T04:52:54.690000+00:00",
-  "date_found": "2026-12-01T04:57:00.240000+00:00",
-  "top_company": false,
-  "no_sponsorship": true,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Jabil",
-  "title": "Product Verification Test Engineering Intern",
-  "location": "Tampa, FL",
-  "pay": null,
-  "tracks": [
-   "hardware"
-  ],
-  "url": "https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/St-PetersburgTampa-FL/Product-Verification-Test-Engineering-Intern_J2473081",
-  "date_posted": "2026-12-01T04:52:37.597000+00:00",
-  "date_found": "2026-12-01T04:57:00.240000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "CareSource",
-  "title": "2027 Summer Internship Program - Data Monitoring",
-  "location": "Remote",
-  "pay": "$41,200–$66k/yr",
-  "tracks": [
-   "aiml"
-  ],
-  "url": "https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---Data-Monitoring_R14607",
-  "date_posted": "2026-12-01T03:54:42.734000+00:00",
-  "date_found": "2026-12-01T03:57:00.499000+00:00",
   "top_company": false,
   "no_sponsorship": false,
   "citizenship_required": false,
@@ -9577,39 +11132,6 @@
   "advanced_degree": false
  },
  {
-  "company": "Synopsys",
-  "title": "VLSI Digital Design and Verification Apprenticeship",
-  "location": "",
-  "pay": null,
-  "tracks": [
-   "hardware"
-  ],
-  "url": "https://synopsys.avature.net/careers/JobDetail/19777",
-  "date_posted": null,
-  "date_found": "2026-12-01T03:45:34.639000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "T-Mobile",
-  "title": "Summer 2027 Unleashed Fellowship",
-  "location": "Bellevue, WA",
-  "pay": "$27–$50/hr",
-  "tracks": [
-   "software",
-   "product"
-  ],
-  "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Unleashed-Fellowship_REQ380868",
-  "date_posted": "2026-12-01T03:41:41.313000+00:00",
-  "date_found": "2026-12-01T03:57:00.499000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
   "company": "GoFundMe",
   "title": "Decision Science Intern, Summer 2027",
   "location": "San Francisco, CA",
@@ -9626,22 +11148,6 @@
   "advanced_degree": false
  },
  {
-  "company": "Adobe",
-  "title": "2027 Intern – Experience Design",
-  "location": "2 Locations",
-  "pay": "$30–$36/hr",
-  "tracks": [
-   "design"
-  ],
-  "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Francisco/XMLNAME-2027-Intern---Experience-Design_R173804",
-  "date_posted": "2026-12-01T02:06:13.316000+00:00",
-  "date_found": "2026-12-01T02:06:59.250000+00:00",
-  "top_company": true,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
   "company": "Snorkel AI",
   "title": "Research Internship — Human AI Systems",
   "location": "San Francisco, CA",
@@ -9652,22 +11158,6 @@
   "url": "https://job-boards.greenhouse.io/snorkelai/jobs/6275141004",
   "date_posted": "2026-12-01T01:55:52+00:00",
   "date_found": "2026-12-01T02:09:46.696000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "TruStage",
-  "title": "Information Technology - Application Development Internship (hybrid)",
-  "location": "Madison, WI",
-  "pay": null,
-  "tracks": [
-   "software"
-  ],
-  "url": "https://trustage.wd1.myworkdayjobs.com/TruStage/job/Madison-WI/Enterprise-Information---Technology-Internship--Hybrid-_R-012155",
-  "date_posted": "2026-12-01T01:46:57.175000+00:00",
-  "date_found": "2026-12-01T01:55:39.145000+00:00",
   "top_company": false,
   "no_sponsorship": false,
   "citizenship_required": false,
@@ -10592,38 +12082,6 @@
   "advanced_degree": false
  },
  {
-  "company": "Northwell Health",
-  "title": "Strategic Planning and Analytics Intern",
-  "location": "Lake Success, Nassau",
-  "pay": null,
-  "tracks": [
-   "aiml"
-  ],
-  "url": "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/201092",
-  "date_posted": "2026-12-01T00:00:00+00:00",
-  "date_found": "2026-12-01T05:16:26.083000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Fortive",
-  "title": "Service Engineer Intern",
-  "location": "Everett, WA",
-  "pay": null,
-  "tracks": [
-   "software"
-  ],
-  "url": "https://ejta.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/11064",
-  "date_posted": "2026-12-01T00:00:00+00:00",
-  "date_found": "2026-12-01T00:49:13.386000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
   "company": "ENFOS",
   "title": "Software Engineer Intern (Summer 2027)",
   "location": "Durham, NC",
@@ -10634,38 +12092,6 @@
   "url": "https://apply.workable.com/enfos-inc/j/CA15908E0A/",
   "date_posted": "2026-12-01T00:00:00+00:00",
   "date_found": "2026-09-04T22:44:49+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Rivian",
-  "title": "Engineering Intern - Design for Reliability (Spring 2027 Co-Op)",
-  "location": "Irvine, CA",
-  "pay": "$26–$45/hr",
-  "tracks": [
-   "hardware"
-  ],
-  "url": "https://careers.rivian.com/jobs/33705",
-  "date_posted": "2026-11-30T23:53:00+00:00",
-  "date_found": "2026-11-30T23:57:46.324000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Ericsson",
-  "title": "Networks CNS Intern",
-  "location": "Plano, TX",
-  "pay": null,
-  "tracks": [
-   "software"
-  ],
-  "url": "https://ericsson.eightfold.ai/careers/job/563121777071349",
-  "date_posted": "2026-11-30T23:52:10+00:00",
-  "date_found": "2026-12-01T00:47:33.542000+00:00",
   "top_company": false,
   "no_sponsorship": false,
   "citizenship_required": false,
@@ -10683,38 +12109,6 @@
   "url": "https://jobs.smartrecruiters.com/Solidigm/744000164417609",
   "date_posted": "2026-11-30T23:50:44.033000+00:00",
   "date_found": "2026-11-30T23:55:13.988000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "University of Maine - Presque Isle",
-  "title": "Programmer Intern",
-  "location": "Maine",
-  "pay": "$19/hr",
-  "tracks": [
-   "software"
-  ],
-  "url": "https://fa-ewca-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3420",
-  "date_posted": "2026-11-30T23:40:56+00:00",
-  "date_found": "2026-12-01T00:47:33.542000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Live Nation Entertainment",
-  "title": "Creative Intern",
-  "location": "Beverly Hills, CA",
-  "pay": "$16.90–$20/hr",
-  "tracks": [
-   "design"
-  ],
-  "url": "https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Beverly-Hills-CA-USA/Creative-Intern_JR-94523",
-  "date_posted": "2026-11-30T23:40:24.185000+00:00",
-  "date_found": "2026-11-30T23:56:37.803000+00:00",
   "top_company": false,
   "no_sponsorship": false,
   "citizenship_required": false,
@@ -10786,70 +12180,6 @@
   "advanced_degree": false
  },
  {
-  "company": "Metropolitan Transportation Authority",
-  "title": "Data Analytics Product Management, Emerging Talent Intern (Summer)",
-  "location": "New York, NY",
-  "pay": "$21/hr",
-  "tracks": [
-   "product"
-  ],
-  "url": "https://jobs.jobvite.com/metropolitantransportationauthority/job/ooS8AfwI",
-  "date_posted": null,
-  "date_found": "2026-11-30T22:51:54.697000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "IJM",
-  "title": "Design Intern - Summer 2027",
-  "location": "2 Locations",
-  "pay": null,
-  "tracks": [
-   "design"
-  ],
-  "url": "https://ijm.wd5.myworkdayjobs.com/careers-ijm/job/United-States---Remote/Design-Intern---Summer-2027_R-02743",
-  "date_posted": "2026-11-30T22:51:50.763000+00:00",
-  "date_found": "2026-11-30T22:55:18.355000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "IJM",
-  "title": "Innovation & Design Intern - Summer 2027",
-  "location": "Virginia - Hybrid",
-  "pay": null,
-  "tracks": [
-   "design"
-  ],
-  "url": "https://ijm.wd5.myworkdayjobs.com/careers-ijm/job/Virginia---Hybrid/Innovation---Design-Intern---Summer-2027_R-02748",
-  "date_posted": "2026-11-30T22:51:50.763000+00:00",
-  "date_found": "2026-11-30T22:55:18.355000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Bank of China",
-  "title": "Strategy And Research Department Intern",
-  "location": "",
-  "pay": "$19/hr",
-  "tracks": [
-   "aiml"
-  ],
-  "url": "https://careers-bocusa.icims.com/jobs/4599/strategy-and-research-department-intern/job",
-  "date_posted": null,
-  "date_found": "2026-11-30T22:45:22.078000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
   "company": "Jonas Software",
   "title": "Software Engineer - Intern",
   "location": "Remote - USA",
@@ -10860,86 +12190,6 @@
   "url": "https://talentmanagementsolution.wd3.myworkdayjobs.com/JonasSoftwareUSA/job/Remote---USA/Software-Engineer---Intern_R55584",
   "date_posted": "2026-11-30T22:43:52.536000+00:00",
   "date_found": "2026-11-30T22:55:18.355000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Rockwool",
-  "title": "Student Intern - Graphic Design Specialist",
-  "location": "United States of America",
-  "pay": "$15/hr",
-  "tracks": [
-   "design"
-  ],
-  "url": "https://rockwoolgroup.wd3.myworkdayjobs.com/ROCKWOOL/job/United-States-of-America-Offsite/Student-Intern---Graphic-Design-Specialist_R0037146",
-  "date_posted": "2026-11-30T22:43:22+00:00",
-  "date_found": "2026-11-30T22:55:18.355000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "GlobalFoundries",
-  "title": "Litho Maintenance Technician Apprenticeship Nights",
-  "location": "Malta, NY",
-  "pay": "$36,200–$59,200/yr",
-  "tracks": [
-   "hardware"
-  ],
-  "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Litho-Maintenance-Technician-Apprenticeship-Nights_JR-2606581",
-  "date_posted": "2026-11-30T22:40:55.383000+00:00",
-  "date_found": "2026-11-30T22:55:18.355000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "GlobalFoundries",
-  "title": "Maintenance Technician Apprenticeship-Day Shift",
-  "location": "Malta, NY",
-  "pay": "$36,200–$59,200/yr",
-  "tracks": [
-   "hardware"
-  ],
-  "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Maintenance-Technician-Apprenticeship-Day-Shift_JR-2606422",
-  "date_posted": "2026-11-30T22:40:55.383000+00:00",
-  "date_found": "2026-11-30T22:55:18.355000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "KLA",
-  "title": "Software Quality Engineering Intern",
-  "location": "Milpitas, CA",
-  "pay": "$49/hr",
-  "tracks": [
-   "software"
-  ],
-  "url": "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Software-Quality-Engineering-Intern_2642233-1",
-  "date_posted": "2026-11-30T22:36:13.308000+00:00",
-  "date_found": "2026-11-30T22:37:13.505000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "KLA",
-  "title": "Software Quality Engineering Intern",
-  "location": "Milpitas, CA",
-  "pay": "$49/hr",
-  "tracks": [
-   "software"
-  ],
-  "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Software-Quality-Engineering-Intern_2642233-2",
-  "date_posted": "2026-11-30T22:36:12.560000+00:00",
-  "date_found": "2026-11-30T22:37:13.505000+00:00",
   "top_company": false,
   "no_sponsorship": false,
   "citizenship_required": false,
@@ -10962,103 +12212,6 @@
   "advanced_degree": false
  },
  {
-  "company": "Peak Energy",
-  "title": "Automation Engineer Intern",
-  "location": "Burlingame, CA",
-  "pay": "$30–$35/hr",
-  "tracks": [
-   "software",
-   "hardware"
-  ],
-  "url": "https://job-boards.greenhouse.io/peakenergy/jobs/5226291007",
-  "date_posted": null,
-  "date_found": "2026-11-30T22:21:43.812000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Salesforce",
-  "title": "Summer 2027 Intern - Product Solutions & Strategy: Financial Services",
-  "location": "California - San Francisco",
-  "pay": "$54–$57/hr",
-  "tracks": [
-   "product"
-  ],
-  "url": "https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/California---San-Francisco/Summer-2027-Intern---Product-Solutions---Strategy--Financial-Services_JR369852",
-  "date_posted": "2026-11-30T22:21:07.677000+00:00",
-  "date_found": "2026-11-30T22:21:43.812000+00:00",
-  "top_company": true,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Salesforce",
-  "title": "Summer 2027 Intern - Product Solutions & Strategy: Financial Services",
-  "location": "California - San Francisco",
-  "pay": "$54–$57/hr",
-  "tracks": [
-   "product"
-  ],
-  "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Product-Solutions---Strategy--Financial-Services_JR369852-1",
-  "date_posted": "2026-11-30T22:21:06.754000+00:00",
-  "date_found": "2026-11-30T22:21:43.812000+00:00",
-  "top_company": true,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Parsons",
-  "title": "Transportation Planning & Traffic Engineering Intern",
-  "location": "",
-  "pay": "$22.69–$46.73/hr",
-  "tracks": [
-   "software"
-  ],
-  "url": "https://parsons.wd5.myworkdayjobs.com/search/job/CA---ON-Toronto/Transportation-Planning---Traffic-Engineering-Intern_R186809",
-  "date_posted": null,
-  "date_found": "2026-11-30T21:57:00.421000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Parsons",
-  "title": "Roadway Engineering Intern",
-  "location": "",
-  "pay": "$22.93–$40.14/hr",
-  "tracks": [
-   "software"
-  ],
-  "url": "https://parsons.wd5.myworkdayjobs.com/search/job/US---FL-Miami/Roadway-Engineering-Intern_R189158",
-  "date_posted": null,
-  "date_found": "2026-11-30T21:57:00.421000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "University of Nevada, Reno",
-  "title": "Student Worker - Web Accessibility Specialist, Extension Office",
-  "location": "Extension, Washoe - University of Nevada, Re",
-  "pay": null,
-  "tracks": [
-   "software"
-  ],
-  "url": "https://nshe.wd1.myworkdayjobs.com/UNR-external/job/Extension-Washoe---University-of-Nevada-Reno/Student-Worker---Web-Accessibility-Specialist--Extension-Office_R0154452",
-  "date_posted": "2026-11-30T21:50:28.183000+00:00",
-  "date_found": "2026-11-30T21:57:00.421000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
   "company": "Keysight Technologies",
   "title": "Signal Monitoring & Signal Intelligence Internship",
   "location": "Santa Rosa, CA",
@@ -11071,22 +12224,6 @@
   "date_found": "2026-11-30T21:51:51.317000+00:00",
   "top_company": false,
   "no_sponsorship": true,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Garmin",
-  "title": "CMF Designer Intern",
-  "location": "Olathe, KS",
-  "pay": null,
-  "tracks": [
-   "design"
-  ],
-  "url": "https://careers.garmin.com/jobs/19918",
-  "date_posted": "2026-11-30T21:42:26+00:00",
-  "date_found": "2026-11-30T21:45:50.289000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
   "citizenship_required": false,
   "advanced_degree": false
  },
@@ -11107,22 +12244,6 @@
   "advanced_degree": true
  },
  {
-  "company": "General Atlantic",
-  "title": "2027 Summer Analyst, Class of 2028, Wavebreak",
-  "location": "New York - Park Avenue",
-  "pay": null,
-  "tracks": [
-   "quant"
-  ],
-  "url": "https://job-boards.greenhouse.io/generalatlantic/jobs/6274493004",
-  "date_posted": "2026-11-30T21:16:13+00:00",
-  "date_found": "2026-11-30T21:22:18.382000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
   "company": "KLA",
   "title": "Engineering AI Analytics for Robotics Intern",
   "location": "Milpitas, CA",
@@ -11134,22 +12255,6 @@
   "url": "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Engineering-AI-Analytics-for-Robotics-Intern_2643387",
   "date_posted": "2026-11-30T21:15:14.271000+00:00",
   "date_found": "2026-11-30T21:16:16.157000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Minitab",
-  "title": "Graphic Design Intern",
-  "location": "Chicago, IL",
-  "pay": null,
-  "tracks": [
-   "design"
-  ],
-  "url": "https://job-boards.greenhouse.io/minitab/jobs/8200393003",
-  "date_posted": "2026-11-30T21:14:56+00:00",
-  "date_found": "2026-11-30T21:18:54.247000+00:00",
   "top_company": false,
   "no_sponsorship": false,
   "citizenship_required": false,
@@ -11172,102 +12277,6 @@
   "advanced_degree": false
  },
  {
-  "company": "DocuSign",
-  "title": "Solution Consultant Intern",
-  "location": "Seattle, WA",
-  "pay": "$31–$37/hr",
-  "tracks": [
-   "product"
-  ],
-  "url": "https://careers.docusign.com/jobs/30523",
-  "date_posted": "2026-11-30T21:08:00+00:00",
-  "date_found": "2026-11-30T21:12:52.871000+00:00",
-  "top_company": false,
-  "no_sponsorship": true,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "National Information Solutions Cooperative",
-  "title": "Intern - Technical Application Analyst (Financials Software, SQL)",
-  "location": "Mandan, ND",
-  "pay": null,
-  "tracks": [
-   "software"
-  ],
-  "url": "https://job-boards.greenhouse.io/nisc/jobs/8430969",
-  "date_posted": "2026-11-30T20:57:46+00:00",
-  "date_found": "2026-11-30T21:06:54.797000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Jabil",
-  "title": "Cybersecurity Incident Response (CIRT) - Internship",
-  "location": "Tampa, FL",
-  "pay": null,
-  "tracks": [
-   "security"
-  ],
-  "url": "https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/St-PetersburgTampa-FL/Cybersecurity-Incident-Response--CIRT----Internship_J2473107-1",
-  "date_posted": "2026-11-30T20:54:55.229000+00:00",
-  "date_found": "2026-11-30T20:56:36.219000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Global Infrastructure",
-  "title": "Engineering Intern, Buildings",
-  "location": "3 locations",
-  "pay": "$20–$30/hr",
-  "tracks": [
-   "software"
-  ],
-  "url": "https://gi.wd1.myworkdayjobs.com/Global_Infrastructure/job/US--NY--New-York---32-Old-Slip/Engineering-Intern--Buildings_6830",
-  "date_posted": "2026-11-30T20:49:35.148000+00:00",
-  "date_found": "2026-11-30T20:56:36.219000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Global Infrastructure",
-  "title": "Engineering Intern, Buildings",
-  "location": "3 locations",
-  "pay": "$20–$30/hr",
-  "tracks": [
-   "software"
-  ],
-  "url": "https://gi.wd1.myworkdayjobs.com/Global_Infrastructure/job/US--NY--New-York---32-Old-Slip/Engineering-Intern--Buildings_6829",
-  "date_posted": "2026-11-30T20:49:35.148000+00:00",
-  "date_found": "2026-11-30T20:56:36.219000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "General Dynamics",
-  "title": "2027 Summer Intern (Program Management)",
-  "location": "",
-  "pay": null,
-  "tracks": [
-   "product"
-  ],
-  "url": "https://careers-gd-ots.icims.com/jobs/37930/2027-summer-intern-%28program-management%29/job",
-  "date_posted": null,
-  "date_found": "2026-11-30T20:45:36.716000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
   "company": "Rambus",
   "title": "System Validation Engineering Intern",
   "location": "",
@@ -11281,89 +12290,6 @@
   "date_found": "2026-11-30T20:45:36.716000+00:00",
   "top_company": false,
   "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "UMB",
-  "title": "Risk Reporting and Analytics Intern",
-  "location": "Kansas City, MO",
-  "pay": "$33,786–$49,698/yr",
-  "tracks": [
-   "aiml"
-  ],
-  "url": "https://umb.wd1.myworkdayjobs.com/UMBExternal/job/Kansas-City-MO/Risk-Reporting-and-Analytics-Intern_R-9856",
-  "date_posted": "2026-11-30T20:44:41.063000+00:00",
-  "date_found": "2026-11-30T20:56:36.219000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "ASML",
-  "title": "Internship - Engineer (Mechanical/Industrial)",
-  "location": "Wilton, CT",
-  "pay": "$18–$48/hr",
-  "tracks": [
-   "hardware"
-  ],
-  "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Engineer--Mechanical-Industrial-_J-00358559",
-  "date_posted": "2026-11-30T20:40:24.037000+00:00",
-  "date_found": "2026-11-30T20:56:36.219000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Leidos",
-  "title": "Automation and Orchestration Engineer",
-  "location": "6314 Remote/Teleworker US",
-  "pay": "$48,100–$86,950/yr",
-  "tracks": [
-   "software",
-   "security"
-  ],
-  "url": "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Automation-and-Orchestration-Engineer_R-00197730",
-  "date_posted": "2026-11-30T20:21:11.848000+00:00",
-  "date_found": "2026-11-30T20:22:13.124000+00:00",
-  "top_company": false,
-  "no_sponsorship": true,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Leidos",
-  "title": "Automation and Orchestration Engineer",
-  "location": "Norfolk, VA",
-  "pay": "$48,100–$86,950/yr",
-  "tracks": [
-   "software",
-   "security"
-  ],
-  "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Norfolk-VA/Automation-and-Orchestration-Engineer_R-00197697",
-  "date_posted": "2026-11-30T20:21:11.848000+00:00",
-  "date_found": "2026-11-30T20:22:13.124000+00:00",
-  "top_company": false,
-  "no_sponsorship": true,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Leidos",
-  "title": "Automation and Orchestration Engineer",
-  "location": "Norfolk, VA",
-  "pay": "$48,100–$86,950/yr",
-  "tracks": [
-   "software",
-   "security"
-  ],
-  "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Norfolk-VA/Automation-and-Orchestration-Engineer_R-00197695",
-  "date_posted": "2026-11-30T20:21:11.848000+00:00",
-  "date_found": "2026-11-30T20:22:13.124000+00:00",
-  "top_company": false,
-  "no_sponsorship": true,
   "citizenship_required": false,
   "advanced_degree": false
  },
@@ -11417,102 +12343,6 @@
   "advanced_degree": false
  },
  {
-  "company": "AT&T",
-  "title": "Cybersecurity Internship",
-  "location": "3 Locations",
-  "pay": "$58,400–$98,200/yr",
-  "tracks": [
-   "security"
-  ],
-  "url": "https://att.wd1.myworkdayjobs.com/ATTCollege/job/Middletown-New-Jersey/Cybersecurity-Internship_R-128917",
-  "date_posted": "2026-11-30T19:49:17.154000+00:00",
-  "date_found": "2026-11-30T19:56:23.126000+00:00",
-  "top_company": false,
-  "no_sponsorship": true,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Santander",
-  "title": "2028 Markets (Sales & Trading) Summer Analyst Program",
-  "location": "Madison Ave Corp",
-  "pay": null,
-  "tracks": [
-   "quant"
-  ],
-  "url": "https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Madison-Ave-Corp/XMLNAME-2028-Markets--Sales---Trading--Summer-Analyst-Program_Req1638400",
-  "date_posted": "2026-11-30T19:46:31.192000+00:00",
-  "date_found": "2026-11-30T19:56:23.126000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Visa",
-  "title": "Systems Engineer Intern - Summer 2027, Austin, TX",
-  "location": "US - Austin, TX",
-  "pay": "$39–$46/hr",
-  "tracks": [
-   "software"
-  ],
-  "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Austin-TX/Systems-Engineer-Intern---Summer-2027--Austin--TX_REF091124W-1",
-  "date_posted": "2026-11-30T19:45:12.618000+00:00",
-  "date_found": "2026-11-30T19:46:11.880000+00:00",
-  "top_company": true,
-  "no_sponsorship": true,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Signet Jewelers",
-  "title": "Information Security Intern",
-  "location": "Support Center - Akron, OH",
-  "pay": null,
-  "tracks": [
-   "security"
-  ],
-  "url": "https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Akron-OH/Information-Security-Intern_REQ_84772",
-  "date_posted": "2026-11-30T19:44:25.169000+00:00",
-  "date_found": "2026-11-30T19:56:23.126000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "IKO",
-  "title": "Reliability Engineering Internship - Spring 2027",
-  "location": "Sumas, WA",
-  "pay": "$24–$27/hr",
-  "tracks": [
-   "hardware"
-  ],
-  "url": "https://iko.wd3.myworkdayjobs.com/iko_careers/job/Sumas-WA/Reliability-Engineering-Internship---Spring-2027_REQ-14290",
-  "date_posted": "2026-11-30T19:42:54.192000+00:00",
-  "date_found": "2026-11-30T19:56:23.126000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Live Nation Entertainment",
-  "title": "Creative Design Intern",
-  "location": "Beverly Hills, CA",
-  "pay": "$16.90–$20/hr",
-  "tracks": [
-   "design"
-  ],
-  "url": "https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Beverly-Hills-CA-USA/Creative-Design-Intern_JR-94507-1",
-  "date_posted": "2026-11-30T19:40:19.295000+00:00",
-  "date_found": "2026-11-30T19:56:23.126000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
   "company": "Cadence Design Systems",
   "title": "QTM Intern",
   "location": "SAN JOSE",
@@ -11545,38 +12375,6 @@
   "advanced_degree": true
  },
  {
-  "company": "Berkshire Grey",
-  "title": "Spring 2027 Software Co-op",
-  "location": "Bedford, MA",
-  "pay": null,
-  "tracks": [
-   "software"
-  ],
-  "url": "https://berkshiregrey.bamboohr.com/careers/765",
-  "date_posted": null,
-  "date_found": "2026-11-30T19:28:26.704000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "CACI",
-  "title": "Software Development/Engineer Intern - Summer 2027",
-  "location": "Remote",
-  "pay": "$39,900–$79,900/yr",
-  "tracks": [
-   "software"
-  ],
-  "url": "https://caci.wd1.myworkdayjobs.com/External/job/Remote-Any-State/Software-Development-Engineer-Intern---Summer-2027_332894-1",
-  "date_posted": "2026-11-30T19:21:05.935000+00:00",
-  "date_found": "2026-11-30T19:22:11.563000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
   "company": "Rockwell Automation",
   "title": "Intern, Hardware Engineering (Power Motion)",
   "location": "2 Locations",
@@ -11589,22 +12387,6 @@
   "date_found": "2026-11-30T18:57:00.299000+00:00",
   "top_company": false,
   "no_sponsorship": true,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Cushman & Wakefield",
-  "title": "EIC Graphic Design Intern",
-  "location": "New York, NY",
-  "pay": "$21.25–$25/hr",
-  "tracks": [
-   "design"
-  ],
-  "url": "https://cw.wd1.myworkdayjobs.com/external/job/New-York-New-York-USA/EIC-Graphic-Design-Intern_R336957",
-  "date_posted": "2026-11-30T18:46:20.039000+00:00",
-  "date_found": "2026-11-30T18:57:00.299000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
   "citizenship_required": false,
   "advanced_degree": false
  },
@@ -11673,22 +12455,6 @@
   "advanced_degree": true
  },
  {
-  "company": "Commence",
-  "title": "Health Data Analyst Intern",
-  "location": "Virginia Beach, VA",
-  "pay": "$20/hr",
-  "tracks": [
-   "aiml"
-  ],
-  "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4690996",
-  "date_posted": "2026-11-30T18:04:22+00:00",
-  "date_found": "2026-12-01T00:47:33.542000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
   "company": "Southern Poverty Law Center",
   "title": "Intern, Development - Systems & Data Integrity (Summer 2027)",
   "location": "2 locations",
@@ -11749,6 +12515,22 @@
   "date_posted": "2026-11-30T17:54:57+00:00",
   "date_found": "2026-11-30T17:57:53.158000+00:00",
   "top_company": true,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Rochester Regional Health",
+  "title": "RIT Co-op: Web Applications",
+  "location": "2 Locations",
+  "pay": "$20/hr",
+  "tracks": [
+   "software"
+  ],
+  "url": "https://rrhs.wd5.myworkdayjobs.com/RRH/job/Riedman---Remote/RIT-Co-op--Web-Applications_REQ_233333",
+  "date_posted": "2026-11-30T17:54:38.176000+00:00",
+  "date_found": "2026-11-30T17:56:27.322000+00:00",
+  "top_company": false,
   "no_sponsorship": false,
   "citizenship_required": false,
   "advanced_degree": false
@@ -11883,39 +12665,6 @@
   "advanced_degree": true
  },
  {
-  "company": "Eaton",
-  "title": "Product Design Engineer Intern - Air to Air Refueling",
-  "location": "Davenport, IA",
-  "pay": "$22.15–$27.69/hr",
-  "tracks": [
-   "design",
-   "software"
-  ],
-  "url": "https://eaton.eightfold.ai/careers/job/687240044729",
-  "date_posted": "2026-11-30T14:32:41+00:00",
-  "date_found": "2026-12-01T09:34:19.293000+00:00",
-  "top_company": false,
-  "no_sponsorship": true,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Eaton",
-  "title": "Product Design Engineer Intern - Coolers/Nitrogen",
-  "location": "Davenport, IA",
-  "pay": "$22.15–$27.69/hr",
-  "tracks": [
-   "hardware"
-  ],
-  "url": "https://eaton.eightfold.ai/careers/job/687240045136",
-  "date_posted": "2026-11-30T14:31:27+00:00",
-  "date_found": "2026-12-01T10:33:42.916000+00:00",
-  "top_company": false,
-  "no_sponsorship": true,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
   "company": "Capital One",
   "title": "Current PhD - Data Science Internship - Summer 2027",
   "location": "8 Locations",
@@ -12044,54 +12793,6 @@
   "advanced_degree": false
  },
  {
-  "company": "NVIDIA",
-  "title": "Developer Relationship Management Intern, NVIDIA DRIVE Automotive – Summer 2027",
-  "location": "Santa Clara, CA",
-  "pay": null,
-  "tracks": [
-   "software"
-  ],
-  "url": "https://nvidia.eightfold.ai/careers/job/893398589438",
-  "date_posted": "2026-11-30T00:00:00+00:00",
-  "date_found": "2026-12-01T04:39:46.160000+00:00",
-  "top_company": true,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "NVIDIA",
-  "title": "Business Operations Innovation Intern, Software and Services Operations – 2027",
-  "location": "Santa Clara, CA",
-  "pay": null,
-  "tracks": [
-   "software"
-  ],
-  "url": "https://nvidia.eightfold.ai/careers/job/893398848648",
-  "date_posted": "2026-11-30T00:00:00+00:00",
-  "date_found": "2026-12-01T04:39:46.160000+00:00",
-  "top_company": true,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Intermountain Healthcare",
-  "title": "Summer Data Analyst Intern",
-  "location": "Murray, UT",
-  "pay": "$21.81–$32.21/hr",
-  "tracks": [
-   "aiml"
-  ],
-  "url": "https://imh.wd108.myworkdayjobs.com/IntermountainCareers/job/Transformation-Center/Summer-Data-Analyst-Intern_R190445",
-  "date_posted": "2026-11-30T00:00:00+00:00",
-  "date_found": "2026-12-01T00:47:33.542000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
   "company": "University Corporation for Atmospheric Research",
   "title": "2027 EOL Summer Undergraduate Program for Engineering Research (SUPER) Internship - Benchmark  Application Programming Interface (API) for weather radar products",
   "location": "Boulder, CO",
@@ -12102,38 +12803,6 @@
   "url": "https://ucar.wd5.myworkdayjobs.com/UCAR_Careers/job/Boulder-CO/XMLNAME-2027-EOL-Summer-Undergraduate-Program-for-Engineering-Research--SUPER--Internship---Benchmark--Application-Programming-Interface--API--for-weather-radar-products_REQ-2026-256-2",
   "date_posted": "2026-11-30T00:00:00+00:00",
   "date_found": "2026-12-01T00:47:33.542000+00:00",
-  "top_company": false,
-  "no_sponsorship": true,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Zebra",
-  "title": "2027 Summer Internship (US) - Gen AI, Product Management",
-  "location": "2 Locations",
-  "pay": "$36–$44.50/hr",
-  "tracks": [
-   "product"
-  ],
-  "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Gen-AI--Product-Management_JR103655",
-  "date_posted": "2026-11-30T00:00:00+00:00",
-  "date_found": "2026-11-30T23:56:37.803000+00:00",
-  "top_company": false,
-  "no_sponsorship": true,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Nightwing Intelligence Solutions",
-  "title": "Cyber Engineer Intern",
-  "location": "Sterling, VA",
-  "pay": null,
-  "tracks": [
-   "security"
-  ],
-  "url": "https://nwis.wd12.myworkdayjobs.com/NW/job/VA543-22270-Pacific-Boulevard-Sterling-VA/Cyber-Engineering-Internship_JR102294",
-  "date_posted": "2026-11-30T00:00:00+00:00",
-  "date_found": "2026-11-30T23:46:30.713000+00:00",
   "top_company": false,
   "no_sponsorship": true,
   "citizenship_required": false,
@@ -12164,22 +12833,6 @@
    "software"
   ],
   "url": "https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---Software-Engineer_R14137",
-  "date_posted": "2026-11-30T00:00:00+00:00",
-  "date_found": "2026-11-30T23:46:30.713000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Nucor",
-  "title": "NSMEM 2027 Electrical Summer Intern Program",
-  "location": "Memphis, TN",
-  "pay": null,
-  "tracks": [
-   "hardware"
-  ],
-  "url": "https://jobs.nucor.com/job/Memphis-NSMEM-2027-Electrical-Summer-Intern-Program-TN-38109/1454609800/",
   "date_posted": "2026-11-30T00:00:00+00:00",
   "date_found": "2026-11-30T23:46:30.713000+00:00",
   "top_company": false,
@@ -12236,38 +12889,6 @@
   "advanced_degree": false
  },
  {
-  "company": "Nucor",
-  "title": "NSMEM Level 1 Automation & Controls Engineering Intern- Summer 2027",
-  "location": "Memphis, TN",
-  "pay": null,
-  "tracks": [
-   "hardware"
-  ],
-  "url": "https://jobs.nucor.com/job/Memphis-NSMEM-Level-1-Automation-&-Controls-Engineering-Intern-Summer-2027-TN-38109/1454610000/",
-  "date_posted": "2026-11-30T00:00:00+00:00",
-  "date_found": "2026-11-30T23:46:30.713000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Iadugs",
-  "title": "Quality Engineering Intern",
-  "location": "Canonsburg, PA",
-  "pay": null,
-  "tracks": [
-   "software"
-  ],
-  "url": "https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2030",
-  "date_posted": "2026-11-30T00:00:00+00:00",
-  "date_found": "2026-11-30T23:09:50.172000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
   "company": "NVIDIA",
   "title": "Hardware Applications Engineering Intern, Physical AI – Summer 2027",
   "location": "US, CA, Santa Clara",
@@ -12317,22 +12938,6 @@
   "advanced_degree": false
  },
  {
-  "company": "Pella",
-  "title": "Plant Process Engineer Intern",
-  "location": "Murray, KY",
-  "pay": "$27.90/hr",
-  "tracks": [
-   "software"
-  ],
-  "url": "https://ebgj.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/254368",
-  "date_posted": "2026-11-30T00:00:00+00:00",
-  "date_found": "2026-11-30T22:09:49.916000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
   "company": "ASML",
   "title": "Internship: AI & Computational Science– Virtual Source",
   "location": "San Diego, CA",
@@ -12344,150 +12949,6 @@
   "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship--AI---Computational-Science--Virtual-Source_J-00359008",
   "date_posted": "2026-11-30T00:00:00+00:00",
   "date_found": "2026-11-30T21:57:00.421000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "NextEra Energy",
-  "title": "Technical Intern - Wind (2- Year Degree ONLY) - Inertia - Haskell, TX",
-  "location": "Haskell, TX",
-  "pay": null,
-  "tracks": [
-   "hardware"
-  ],
-  "url": "https://jobs.nexteraenergy.com/job/Haskell-Technical-Intern-Wind-%282-Year-Degree-ONLY%29-Inertia-Haskell%2C-TX-TX-79521/1454557100/",
-  "date_posted": "2026-11-30T00:00:00+00:00",
-  "date_found": "2026-11-30T21:48:48.052000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "NextEra Energy",
-  "title": "Technical Intern - Wind (2- Year Degree ONLY): Pratt Wind - Pratt, KS",
-  "location": "Pratt, KS",
-  "pay": null,
-  "tracks": [
-   "hardware"
-  ],
-  "url": "https://jobs.nexteraenergy.com/job/Pratt-Technical-Intern-Wind-%282-Year-Degree-ONLY%29-Pratt-Wind-Pratt%2C-KS-KS-67124/1454541000/",
-  "date_posted": "2026-11-30T00:00:00+00:00",
-  "date_found": "2026-11-30T21:48:48.052000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "NextEra Energy",
-  "title": "Technical Intern - Wind (2- Year Degree ONLY): Ninnescah - Cunningham, KS",
-  "location": "Cunningham, KS",
-  "pay": null,
-  "tracks": [
-   "hardware"
-  ],
-  "url": "https://jobs.nexteraenergy.com/job/Cunningham-Technical-Intern-Wind-%282-Year-Degree-ONLY%29-Ninnescah-Cunningham%2C-KS-KS-67035/1454544900/",
-  "date_posted": "2026-11-30T00:00:00+00:00",
-  "date_found": "2026-11-30T21:48:48.052000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "NextEra Energy",
-  "title": "Technical Intern - Wind (2- Year Degree ONLY): High Winds - Birds Landing, CA",
-  "location": "Birds Landing, CA",
-  "pay": "$34,400–$51,600/yr",
-  "tracks": [
-   "hardware"
-  ],
-  "url": "https://jobs.nexteraenergy.com/job/Birds-Landing-Technical-Intern-Wind-%282-Year-Degree-ONLY%29-High-Winds-Birds-Landing%2C-CA-CA-94512/1454552800/",
-  "date_posted": "2026-11-30T00:00:00+00:00",
-  "date_found": "2026-11-30T21:48:48.052000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "NextEra Energy",
-  "title": "Technical Intern - Wind (2- Year Degree ONLY): Carousel - Burlington, CO",
-  "location": "Burlington, CO",
-  "pay": "$16.54–$24.81/hr",
-  "tracks": [
-   "hardware"
-  ],
-  "url": "https://jobs.nexteraenergy.com/job/Burlington-Technical-Intern-Wind-%282-Year-Degree-ONLY%29-Carousel-Burlington%2C-CO-CO-80807/1454548100/",
-  "date_posted": "2026-11-30T00:00:00+00:00",
-  "date_found": "2026-11-30T21:48:48.052000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "NextEra Energy",
-  "title": "Technical Intern - Wind (2- Year Degree ONLY): Limon - Limon, CO",
-  "location": "Limon, CO",
-  "pay": "$16.54–$24.81/hr",
-  "tracks": [
-   "hardware"
-  ],
-  "url": "https://jobs.nexteraenergy.com/job/Limon-Technical-Intern-Wind-%282-Year-Degree-ONLY%29-Limon-Limon%2C-CO-CO-80828/1454549800/",
-  "date_posted": "2026-11-30T00:00:00+00:00",
-  "date_found": "2026-11-30T21:48:48.052000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "NextEra Energy",
-  "title": "Technical Intern - Wind (2- Year Degree ONLY): Cedar Bluff - Brownell, KS",
-  "location": "Brownell, KS",
-  "pay": null,
-  "tracks": [
-   "hardware"
-  ],
-  "url": "https://jobs.nexteraenergy.com/job/Brownell-Technical-Intern-Wind-%282-Year-Degree-ONLY%29-Cedar-Bluff-Brownell%2C-KS-KS-67521/1454537400/",
-  "date_posted": "2026-11-30T00:00:00+00:00",
-  "date_found": "2026-11-30T21:48:48.052000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "NextEra Energy",
-  "title": "Technical Intern - Wind (2- Year Degree ONLY): Gray County - Montezuma, KS",
-  "location": "Montezuma, KS",
-  "pay": null,
-  "tracks": [
-   "hardware"
-  ],
-  "url": "https://jobs.nexteraenergy.com/job/Montezuma-Technical-Intern-Wind-%282-Year-Degree-ONLY%29-Gray-County-Montezuma%2C-KS-KS-67867/1454539500/",
-  "date_posted": "2026-11-30T00:00:00+00:00",
-  "date_found": "2026-11-30T21:48:48.052000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "NextEra Energy",
-  "title": "Technical Intern - Wind (2- Year Degree ONLY): Stateline - Touchet, WA",
-  "location": "Touchet, WA",
-  "pay": "$34,400–$51,600/yr",
-  "tracks": [
-   "hardware"
-  ],
-  "url": "https://jobs.nexteraenergy.com/job/Touchet-Technical-Intern-Wind-%282-Year-Degree-ONLY%29-Stateline-Touchet%2C-WA-WA-99360/1454551800/",
-  "date_posted": "2026-11-30T00:00:00+00:00",
-  "date_found": "2026-11-30T21:48:48.052000+00:00",
   "top_company": false,
   "no_sponsorship": false,
   "citizenship_required": false,
@@ -12506,38 +12967,6 @@
   "date_found": "2026-11-30T21:34:26.731000+00:00",
   "top_company": false,
   "no_sponsorship": true,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Schneider Electric",
-  "title": "Digital Security Intern",
-  "location": "Boston, MA",
-  "pay": "$23–$27.50/hr",
-  "tracks": [
-   "security"
-  ],
-  "url": "https://careers.se.com/jobs/143278",
-  "date_posted": "2026-11-30T00:00:00+00:00",
-  "date_found": "2026-11-30T20:37:14.058000+00:00",
-  "top_company": false,
-  "no_sponsorship": true,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "L3Harris",
-  "title": "Intern, Systems Engineer",
-  "location": "Chantilly, VA, US, 20151-1721",
-  "pay": "$25–$47.50/hr",
-  "tracks": [
-   "software"
-  ],
-  "url": "https://jobs.l3harris.com/job/Chantilly-Intern%2C-Systems-Engineer-VA-20151-1721/1454509800/",
-  "date_posted": "2026-11-30T00:00:00+00:00",
-  "date_found": "2026-11-30T20:07:47.123000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
   "citizenship_required": false,
   "advanced_degree": false
  },
@@ -12574,38 +13003,6 @@
   "advanced_degree": false
  },
  {
-  "company": "Blizzard",
-  "title": "Blizzard 2027 Summer Internships - Site Reliability Engineering",
-  "location": "Irvine - Blizzard - Blizzard Way",
-  "pay": "$20–$50/hr",
-  "tracks": [
-   "software"
-  ],
-  "url": "https://xboxgaming.wd1.myworkdayjobs.com/Blizzard_External_Careers/job/Irvine---Blizzard---Blizzard-Way/Blizzard-2027-Summer-Internships---Site-Reliability-Engineering_R028427",
-  "date_posted": "2026-11-30T00:00:00+00:00",
-  "date_found": "2026-11-30T19:56:23.126000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Visa",
-  "title": "Systems Engineer Intern - Summer 2027, Austin, TX",
-  "location": "US - Austin, TX",
-  "pay": "$39–$46/hr",
-  "tracks": [
-   "software"
-  ],
-  "url": "https://visa.wd5.myworkdayjobs.com/Visa_Early_Careers/job/US---Austin-TX/Systems-Engineer-Intern---Summer-2027--Austin--TX_REF091124W-3",
-  "date_posted": "2026-11-30T00:00:00+00:00",
-  "date_found": "2026-11-30T19:46:11.880000+00:00",
-  "top_company": true,
-  "no_sponsorship": true,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
   "company": "Texas Instruments",
   "title": "Product/Test Engineering Intern",
   "location": "Dallas, TX",
@@ -12618,22 +13015,6 @@
   "date_found": "2026-11-30T19:33:56.249000+00:00",
   "top_company": false,
   "no_sponsorship": true,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Worthington Enterprises",
-  "title": "Engineering Intern",
-  "location": "West Warwick, RI",
-  "pay": null,
-  "tracks": [
-   "software"
-  ],
-  "url": "https://fa-eygo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/43479",
-  "date_posted": "2026-11-30T00:00:00+00:00",
-  "date_found": "2026-11-30T18:54:56.251000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
   "citizenship_required": false,
   "advanced_degree": false
  },
@@ -14057,22 +14438,6 @@
   "url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6270727004",
   "date_posted": "2026-11-24T23:22:48+00:00",
   "date_found": "2026-11-25T03:45:21.540000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Skyworks",
-  "title": "Firmware Co-op",
-  "location": "United States",
-  "pay": "$29–$49/hr",
-  "tracks": [
-   "hardware"
-  ],
-  "url": "https://careers.skyworksinc.com/job/Hillsboro-Firmware-Co-Op-OR-97006/1453487200/?ats=successfactors",
-  "date_posted": "2026-11-24T23:19:15+00:00",
-  "date_found": "2026-12-06T09:55:00.425696+00:00",
   "top_company": false,
   "no_sponsorship": false,
   "citizenship_required": false,
@@ -16968,6 +17333,22 @@
   "advanced_degree": false
  },
  {
+  "company": "Shield",
+  "title": "2027 June Co-Op - Engineering Intern - 6460 - 6466 - 6377",
+  "location": "Seattle, WA",
+  "pay": "$35–$75/hr",
+  "tracks": [
+   "hardware"
+  ],
+  "url": "https://jobs.ashbyhq.com/shield/87aa1797-09c6-4d1b-84ec-f07e3eb959d7",
+  "date_posted": "2026-11-20T16:45:02.492000+00:00",
+  "date_found": "2026-12-01T02:24:58.079000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
   "company": "SilverLogic",
   "title": "AI Engineer/Consultant Intern",
   "location": "Boca Raton, FL",
@@ -18908,22 +19289,6 @@
   "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016336",
   "date_posted": "2026-11-19T00:00:00+00:00",
   "date_found": "2026-11-19T20:48:47.185000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Texas Instruments",
-  "title": "Systems Engineering Intern (GaN)",
-  "location": "Dallas, TX",
-  "pay": null,
-  "tracks": [
-   "hardware"
-  ],
-  "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020388",
-  "date_posted": "2026-11-19T00:00:00+00:00",
-  "date_found": "2026-11-19T17:36:38.847000+00:00",
   "top_company": false,
   "no_sponsorship": false,
   "citizenship_required": false,
@@ -24292,6 +24657,22 @@
   "advanced_degree": false
  },
  {
+  "company": "International",
+  "title": "Artificial Intelligence/Machine Learning Intern",
+  "location": "Lisle, IL",
+  "pay": "$27–$32/hr",
+  "tracks": [
+   "aiml"
+  ],
+  "url": "https://careers.international.com/jobs/60456?icims=1&lang=en-us",
+  "date_posted": "2026-11-10T21:49:00+00:00",
+  "date_found": "2026-11-11T01:01:33.251000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
   "company": "Anduril",
   "title": "2027 Optical Payload Engineer Intern",
   "location": "Costa Mesa, CA",
@@ -24706,22 +25087,6 @@
   "url": "https://lifeattiktok.com/search/7706422460086159669",
   "date_posted": "2026-11-10T06:15:01+00:00",
   "date_found": "2026-11-11T01:13:47.728000+00:00",
-  "top_company": true,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Pinterest",
-  "title": "Product Design Intern (USA)",
-  "location": "2 locations",
-  "pay": "$7,500–$9,000/mo",
-  "tracks": [
-   "design"
-  ],
-  "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8350814",
-  "date_posted": "2026-11-10T00:58:51+00:00",
-  "date_found": "2026-11-10T01:01:39.170000+00:00",
   "top_company": true,
   "no_sponsorship": false,
   "citizenship_required": false,
@@ -25469,38 +25834,6 @@
   "advanced_degree": false
  },
  {
-  "company": "NBCUniversal",
-  "title": "Streaming Platforms, Product Management Internships – Summer 2027",
-  "location": "New York",
-  "pay": "$30/hr",
-  "tracks": [
-   "product"
-  ],
-  "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000160661249",
-  "date_posted": "2026-11-09T16:16:07+00:00",
-  "date_found": "2026-11-09T16:28:49.459000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "NBCUniversal",
-  "title": "Software Engineering Internships – Summer 2027",
-  "location": "New York",
-  "pay": "$30/hr",
-  "tracks": [
-   "software"
-  ],
-  "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000160659459",
-  "date_posted": "2026-11-09T16:10:02+00:00",
-  "date_found": "2026-11-09T16:28:49.459000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
   "company": "Analog Devices",
   "title": "Machine Learning for Computational Sensing Research Intern",
   "location": "US, MA, Wilmington",
@@ -25511,55 +25844,6 @@
   ],
   "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Machine-Learning-for-Computational-Sensing-Research-Intern_R268371",
   "date_posted": "2026-11-09T15:57:08.571000+00:00",
-  "date_found": "2026-11-09T15:58:47.991000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "NBCUniversal",
-  "title": "Media Tech: Data, AI & Machine Learning Internships – Summer 2027",
-  "location": "Universal City",
-  "pay": "$43/hr",
-  "tracks": [
-   "aiml"
-  ],
-  "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000160649935",
-  "date_posted": "2026-11-09T15:52:20+00:00",
-  "date_found": "2026-11-09T15:58:47.991000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "NBCUniversal",
-  "title": "Media Tech: Data, AI & Machine Learning Internships – Summer 2027",
-  "location": "New York",
-  "pay": "$43/hr",
-  "tracks": [
-   "aiml"
-  ],
-  "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000160650767",
-  "date_posted": "2026-11-09T15:51:36+00:00",
-  "date_found": "2026-11-09T15:58:47.991000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "NBCUniversal",
-  "title": "Media Tech: Product & Engineering Internships – Summer 2027",
-  "location": "New York",
-  "pay": "$43/hr",
-  "tracks": [
-   "software",
-   "product"
-  ],
-  "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000160652809",
-  "date_posted": "2026-11-09T15:48:22+00:00",
   "date_found": "2026-11-09T15:58:47.991000+00:00",
   "top_company": false,
   "no_sponsorship": false,
@@ -27855,6 +28139,22 @@
   "advanced_degree": false
  },
  {
+  "company": "Voya Financial",
+  "title": "Summer Student Intern - Risk Analytics and Reporting",
+  "location": "Atlanta, GA",
+  "pay": "$23/hr",
+  "tracks": [
+   "aiml"
+  ],
+  "url": "https://godirect.wd5.myworkdayjobs.com/voya_jobs/job/Atlanta-GA/Summer-Student---Risk-Analytics-and-Reporting_JR0033364",
+  "date_posted": "2026-11-05T00:00:00+00:00",
+  "date_found": "2026-12-01T09:54:40.964290+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
   "company": "PayPal",
   "title": "Software Engineer Intern",
   "location": "5 locations",
@@ -29085,6 +29385,38 @@
   "advanced_degree": false
  },
  {
+  "company": "Trimble",
+  "title": "AI Developer Intern",
+  "location": "2 Locations",
+  "pay": "$21.39–$32.12/hr",
+  "tracks": [
+   "aiml"
+  ],
+  "url": "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OH-Dayton/AI-Developer-Intern_R58195",
+  "date_posted": "2026-11-03T17:50:51.577000+00:00",
+  "date_found": "2026-11-03T18:04:05.958000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Trimble",
+  "title": "AI Developer Intern",
+  "location": "2 Locations",
+  "pay": "$22.69–$34.04/hr",
+  "tracks": [
+   "aiml"
+  ],
+  "url": "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---CO-Westminster/AI-Developer-Intern_R58194",
+  "date_posted": "2026-11-03T17:50:51.577000+00:00",
+  "date_found": "2026-11-03T18:04:05.958000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
   "company": "Meta",
   "title": "Research Scientist Intern, FM Quality ML (PhD)",
   "location": "Menlo Park, CA",
@@ -29702,6 +30034,22 @@
   "advanced_degree": false
  },
  {
+  "company": "ViaSat",
+  "title": "Software Engineer Intern",
+  "location": "Germantown, MD",
+  "pay": "$20.91–$56.97/hr",
+  "tracks": [
+   "software"
+  ],
+  "url": "https://careers.viasat.com/jobs/7757?icims=1",
+  "date_posted": "2026-11-02T17:19:00+00:00",
+  "date_found": "2026-11-05T08:58:25.004000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
   "company": "Auburn University",
   "title": "LabVIEW Research Support Assistant Intern",
   "location": "Auburn, AL",
@@ -29764,22 +30112,6 @@
   "no_sponsorship": false,
   "citizenship_required": false,
   "advanced_degree": true
- },
- {
-  "company": "Selective Insurance",
-  "title": "IT Information Management Intern",
-  "location": "Charlotte, NC",
-  "pay": "$25–$28/hr",
-  "tracks": [
-   "aiml"
-  ],
-  "url": "https://jobs.selective.com/jobs/5689?icims=1&lang=en-us",
-  "date_posted": "2026-11-02T05:00:00+00:00",
-  "date_found": "2026-11-26T09:54:02.109400+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
  },
  {
   "company": "NVIDIA",
@@ -32045,6 +32377,22 @@
   "advanced_degree": false
  },
  {
+  "company": "Leidos",
+  "title": "Data Engineer Intern",
+  "location": "Fort Belvoir, VA",
+  "pay": "$41,600–$75,200/yr",
+  "tracks": [
+   "software"
+  ],
+  "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Fort-Belvoir-VA/Data-Engineer-Intern_R-00195576",
+  "date_posted": "2026-10-28T14:46:17.664000+00:00",
+  "date_found": "2026-10-28T15:04:14.479000+00:00",
+  "top_company": false,
+  "no_sponsorship": true,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
   "company": "Intuitive Surgical",
   "title": "Manufacturing Software Engineering Intern",
   "location": "Sunnyvale",
@@ -32969,6 +33317,22 @@
   "no_sponsorship": false,
   "citizenship_required": false,
   "advanced_degree": true
+ },
+ {
+  "company": "Baxter International",
+  "title": "Engineering R&D Co-op",
+  "location": "Skaneateles, NY",
+  "pay": null,
+  "tracks": [
+   "hardware"
+  ],
+  "url": "https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Skaneateles-NY/Co-op-Engineering-R-D_JR-211010-2",
+  "date_posted": "2026-10-27T00:00:00+00:00",
+  "date_found": "2026-11-28T09:54:00.714953+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
  },
  {
   "company": "Great American Insurance",
@@ -34006,6 +34370,22 @@
   "date_found": "2026-11-26T09:54:02.109400+00:00",
   "top_company": false,
   "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Booz Allen Hamilton",
+  "title": "Software Developer Intern - University - Summer Games",
+  "location": "Dayton, OH",
+  "pay": "$52,900–$108k/yr",
+  "tracks": [
+   "software"
+  ],
+  "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Dayton-OH/University---2027-Summer-Games-Software-Developer-Intern---Dayton--OH_R0252345",
+  "date_posted": "2026-10-26T00:00:00+00:00",
+  "date_found": "2026-11-26T09:54:02.109400+00:00",
+  "top_company": false,
+  "no_sponsorship": true,
   "citizenship_required": false,
   "advanced_degree": false
  },
@@ -37689,6 +38069,22 @@
   "advanced_degree": false
  },
  {
+  "company": "Cigna",
+  "title": "Business Analytics Intern",
+  "location": "Bloomfield, CT",
+  "pay": null,
+  "tracks": [
+   "aiml"
+  ],
+  "url": "https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Bloomfield-CT/Business-Analytics-Intern_26012472",
+  "date_posted": "2026-10-20T00:00:00+00:00",
+  "date_found": "2026-10-20T13:59:48.473000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
   "company": "JPMorgan Chase",
   "title": "2027 Machine Learning Center of Excellence (NLP) - Summer Associate",
   "location": "New York, NY",
@@ -40032,6 +40428,22 @@
   "date_posted": "2026-10-14T18:18:04+00:00",
   "date_found": "2026-10-14T18:37:09.711000+00:00",
   "top_company": true,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "National Life Insurance Company",
+  "title": "Data Science Intern – Summer 2027",
+  "location": "2 locations",
+  "pay": "$19–$28/hr",
+  "tracks": [
+   "aiml"
+  ],
+  "url": "https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4449670009",
+  "date_posted": "2026-10-14T18:04:58+00:00",
+  "date_found": "2026-10-14T19:02:39.704000+00:00",
+  "top_company": false,
   "no_sponsorship": false,
   "citizenship_required": false,
   "advanced_degree": false
@@ -42880,13 +43292,13 @@
  },
  {
   "company": "L3Harris",
-  "title": "Software Engineer Intern",
+  "title": "Software Engineering Intern",
   "location": "Rochester, NY",
   "pay": "$24.50–$46.50/hr",
   "tracks": [
    "software"
   ],
-  "url": "https://jobs.l3harris.com/job/Rochester-Software-Engineering-Intern-NY-14623/1428446200/?ats=successfactors",
+  "url": "https://jobs.l3harris.com/job/Rochester-Software-Engineering-Intern-NY-14623/1428446200/",
   "date_posted": "2026-10-09T07:00:00+00:00",
   "date_found": "2026-09-10T14:16:45+00:00",
   "top_company": false,
@@ -42912,13 +43324,13 @@
  },
  {
   "company": "L3Harris",
-  "title": "Software Engineer Intern",
+  "title": "Software Engineering Intern",
   "location": "Carlsbad, CA",
   "pay": "$29–$53.50/hr",
   "tracks": [
    "software"
   ],
-  "url": "https://jobs.l3harris.com/job/Carlsbad-Software-Engineering-Intern-CA-92009/1428454700/?ats=successfactors",
+  "url": "https://jobs.l3harris.com/job/Carlsbad-Software-Engineering-Intern-CA-92009/1428454700/",
   "date_posted": "2026-10-09T07:00:00+00:00",
   "date_found": "2026-09-10T14:16:43+00:00",
   "top_company": false,
@@ -43040,13 +43452,13 @@
  },
  {
   "company": "L3Harris",
-  "title": "Software Engineer Intern",
+  "title": "Software Engineering Intern",
   "location": "Salt Lake City, UT",
   "pay": null,
   "tracks": [
    "software"
   ],
-  "url": "https://jobs.l3harris.com/job/Salt-Lake-City-Software-Engineering-Intern-UT-84116/1428457700/?ats=successfactors",
+  "url": "https://jobs.l3harris.com/job/Salt-Lake-City-Software-Engineering-Intern-UT-84116/1428457700/",
   "date_posted": "2026-10-09T07:00:00+00:00",
   "date_found": "2026-09-10T14:16:42+00:00",
   "top_company": false,
@@ -43088,13 +43500,13 @@
  },
  {
   "company": "L3Harris",
-  "title": "Software Engineer Intern",
+  "title": "Software Engineering Intern",
   "location": "Salt Lake City, UT",
   "pay": null,
   "tracks": [
    "software"
   ],
-  "url": "https://jobs.l3harris.com/job/Salt-Lake-City-Software-Engineering-Intern-UT-84116/1428456900/?ats=successfactors",
+  "url": "https://jobs.l3harris.com/job/Salt-Lake-City-Software-Engineering-Intern-UT-84116/1428456900/",
   "date_posted": "2026-10-09T07:00:00+00:00",
   "date_found": "2026-09-10T14:16:41+00:00",
   "top_company": false,
@@ -43168,13 +43580,13 @@
  },
  {
   "company": "L3Harris",
-  "title": "Software Engineer Intern",
+  "title": "Software Engineering Intern",
   "location": "San Diego, CA",
   "pay": "$35/hr",
   "tracks": [
    "software"
   ],
-  "url": "https://jobs.l3harris.com/job/San-Diego-Software-Engineering-Intern-CA-92123/1428452400/?ats=successfactors",
+  "url": "https://jobs.l3harris.com/job/San-Diego-Software-Engineering-Intern-CA-92123/1428452400/",
   "date_posted": "2026-10-09T07:00:00+00:00",
   "date_found": "2026-09-10T14:16:28+00:00",
   "top_company": false,
@@ -44258,6 +44670,22 @@
    "aiml"
   ],
   "url": "https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Decherd-Tennessee---United-States-of-America/Manufacturing-Digital-Data-Intern---Summer-2027---Decherd--TN_R00214881",
+  "date_posted": "2026-10-08T00:00:00+00:00",
+  "date_found": "2026-11-26T09:54:02.109400+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Symbotic",
+  "title": "Machine Learning Operations Intern",
+  "location": "Wilmington, MA",
+  "pay": "$32–$41.80/hr",
+  "tracks": [
+   "aiml"
+  ],
+  "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Intern--Machine-Learning-Ops_R8202",
   "date_posted": "2026-10-08T00:00:00+00:00",
   "date_found": "2026-11-26T09:54:02.109400+00:00",
   "top_company": false,
@@ -47162,22 +47590,6 @@
   "advanced_degree": false
  },
  {
-  "company": "Walmart",
-  "title": "Software Engineer 2 Intern",
-  "location": "Sunnyvale, CA",
-  "pay": null,
-  "tracks": [
-   "software"
-  ],
-  "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Crossman-Respect-Building-CA-SUNNYVALE-Home-Office/XMLNAME-2026-Intern-Conversion--2027-FT-Software-Engineer-II---Sunnyvale_R-2630127",
-  "date_posted": "2026-10-02T22:14:24+00:00",
-  "date_found": "2026-10-08T23:53:26.958000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
   "company": "Arc Boat Company",
   "title": "Software Engineering Intern",
   "location": "Torrance, CA",
@@ -47370,6 +47782,22 @@
   "date_found": "2026-10-02T16:48:58.673000+00:00",
   "top_company": false,
   "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Leidos",
+  "title": "Business Systems AI Intern",
+  "location": "6314 Remote/Teleworker US",
+  "pay": "$40,300–$72,850/yr",
+  "tracks": [
+   "aiml"
+  ],
+  "url": "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Business-Systems-AI-Intern_R-00193770",
+  "date_posted": "2026-10-02T15:57:20.011000+00:00",
+  "date_found": "2026-10-02T15:58:43.731000+00:00",
+  "top_company": false,
+  "no_sponsorship": true,
   "citizenship_required": false,
   "advanced_degree": false
  },
@@ -49813,6 +50241,22 @@
   "no_sponsorship": false,
   "citizenship_required": false,
   "advanced_degree": true
+ },
+ {
+  "company": "Altice USA",
+  "title": "Mobile Device Product Management Intern",
+  "location": "Bethpage, NY",
+  "pay": null,
+  "tracks": [
+   "product"
+  ],
+  "url": "https://www.optimumcareers.com/job/Bethpage-Intern-Mobile-Device-Product-Management-NY-11714/1434760800/?ats=successfactors",
+  "date_posted": "2026-09-29T14:20:05+00:00",
+  "date_found": "2026-09-29T14:20:05+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
  },
  {
   "company": "Plot",
@@ -52411,6 +52855,23 @@
   "advanced_degree": false
  },
  {
+  "company": "Symbotic",
+  "title": "Robot Perception Co-op",
+  "location": "Wilmington, MA",
+  "pay": "$32–$44/hr",
+  "tracks": [
+   "aiml",
+   "software"
+  ],
+  "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Co-op---Robot-Perception_R8113-1",
+  "date_posted": "2026-09-23T00:00:00+00:00",
+  "date_found": "2026-12-01T09:54:40.964290+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
   "company": "Clearwater Analytics",
   "title": "Data Management & Reporting Intern",
   "location": "NYC",
@@ -54321,6 +54782,55 @@
   "date_posted": null,
   "date_found": "2026-09-18T01:05:04+00:00",
   "top_company": true,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Centene",
+  "title": "Data and Analytics Intern - Undergraduate",
+  "location": "Missouri",
+  "pay": "$21–$26/hr",
+  "tracks": [
+   "aiml"
+  ],
+  "url": "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/Data-and-Analytics-Summer-2027-Intern--Undergraduate-_1660515",
+  "date_posted": "2026-09-18T00:00:00+00:00",
+  "date_found": "2026-12-01T09:54:40.964290+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Thrivent",
+  "title": "Associate Software Engineer Intern",
+  "location": "Minnesota",
+  "pay": "$25–$28/hr",
+  "tracks": [
+   "software"
+  ],
+  "url": "https://thrivent.wd5.myworkdayjobs.com/external/job/Remote-Minnesota/Associate-Software-Engineer---Junior-Intern-Summer-2027_REQ-48334",
+  "date_posted": "2026-09-18T00:00:00+00:00",
+  "date_found": "2026-12-01T09:54:40.964290+00:00",
+  "top_company": false,
+  "no_sponsorship": true,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Flex",
+  "title": "Manufacturing Data & Analytics Co-op",
+  "location": "Libertyville, IL",
+  "pay": "$20–$34/hr",
+  "tracks": [
+   "software",
+   "aiml"
+  ],
+  "url": "https://flextronics.wd1.myworkdayjobs.com/Careers/job/USA-IL-Libertyville/Manufacturing-Data---Analytics-Co-Op---Spring-2027_WD229700",
+  "date_posted": "2026-09-18T00:00:00+00:00",
+  "date_found": "2026-12-01T09:54:40.964290+00:00",
+  "top_company": false,
   "no_sponsorship": false,
   "citizenship_required": false,
   "advanced_degree": false
@@ -56449,6 +56959,23 @@
  },
  {
   "company": "Lunar Outpost",
+  "title": "Robotics Engineering Intern - Summer 2027",
+  "location": "Golden, CO",
+  "pay": null,
+  "tracks": [
+   "hardware",
+   "software"
+  ],
+  "url": "https://lunaroutpost.bamboohr.com/careers/391",
+  "date_posted": null,
+  "date_found": "2026-09-15T22:22:26+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Lunar Outpost",
   "title": "Embedded Software Engineer Intern - Summer 2027",
   "location": "Golden, CO",
   "pay": null,
@@ -57936,23 +58463,6 @@
   "advanced_degree": false
  },
  {
-  "company": "North Atlantic Industries",
-  "title": "Test Engineer Intern",
-  "location": "Bohemia, NY",
-  "pay": "$17.50–$27/hr",
-  "tracks": [
-   "hardware",
-   "software"
-  ],
-  "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4501298",
-  "date_posted": null,
-  "date_found": "2026-09-14T19:29:41+00:00",
-  "top_company": false,
-  "no_sponsorship": true,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
   "company": "Constellation Energy",
   "title": "PMO/Data Analyst Intern",
   "location": "Chicago, IL",
@@ -58091,6 +58601,22 @@
   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4500632",
   "date_posted": null,
   "date_found": "2026-09-14T05:15:42+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "CACI",
+  "title": "Software Engineer Intern - Summer 2027",
+  "location": "3 locations",
+  "pay": "$39,900–$79,900/yr",
+  "tracks": [
+   "software"
+  ],
+  "url": "https://caci.wd1.myworkdayjobs.com/external/job/437-DENVER-CO/Cleared-Software-Engineer-Intern---Summer-2027_331999",
+  "date_posted": "2026-09-14T00:00:00+00:00",
+  "date_found": "2026-12-01T09:54:40.964290+00:00",
   "top_company": false,
   "no_sponsorship": false,
   "citizenship_required": false,
@@ -59305,22 +59831,6 @@
   "advanced_degree": false
  },
  {
-  "company": "LabCorp",
-  "title": "Financial Analytics & Technology Intern - Financial Analytics Team",
-  "location": "Remote in USA",
-  "pay": null,
-  "tracks": [
-   "aiml"
-  ],
-  "url": "https://labcorp.wd1.myworkdayjobs.com/external/job/Remote_United-States/Intern---Financial-Analytics---Technology_2630761",
-  "date_posted": null,
-  "date_found": "2026-09-11T00:00:00+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
   "company": "Watts Water",
   "title": "Strategic Marketing Intern - Analytics & Segmentation",
   "location": "North Andover, MA",
@@ -59548,13 +60058,13 @@
  },
  {
   "company": "L3Harris",
-  "title": "Integration/Test Engineer Intern",
+  "title": "Integration/Test Engineering Intern",
   "location": "Carlsbad, CA",
   "pay": "$30–$32.50/hr",
   "tracks": [
    "hardware"
   ],
-  "url": "https://jobs.l3harris.com/job/Carlsbad-IntegrationTest-Engineering-Intern-CA-92009/1428455100/?ats=successfactors",
+  "url": "https://jobs.l3harris.com/job/Carlsbad-IntegrationTest-Engineering-Intern-CA-92009/1428455100/",
   "date_posted": "2026-09-10T14:16:40+00:00",
   "date_found": "2026-09-10T14:16:40+00:00",
   "top_company": false,
@@ -59886,22 +60396,6 @@
   "advanced_degree": false
  },
  {
-  "company": "Walmart",
-  "title": "Software Engineer 2 Intern",
-  "location": "3 locations",
-  "pay": "$21–$40/hr",
-  "tracks": [
-   "software"
-  ],
-  "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-ISD-Office---DGTC-AR-BENTONVILLE-Home-Office/Summer-2027-Intern---Software-Engineer-II_R-2630029-1",
-  "date_posted": null,
-  "date_found": "2026-09-10T00:00:00+00:00",
-  "top_company": false,
-  "no_sponsorship": true,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
   "company": "CACI",
   "title": "Software Engineer Intern",
   "location": "Denver, CO",
@@ -60044,6 +60538,22 @@
   "date_posted": "2026-09-09T23:47:11.657000+00:00",
   "date_found": "2026-09-09T23:47:11.657000+00:00",
   "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Tesla",
+  "title": "Software Engineer Intern - IT Apps",
+  "location": "Fremont, CA",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://www.tesla.com/careers/search/job/282774",
+  "date_posted": null,
+  "date_found": "2026-09-09T22:42:09+00:00",
+  "top_company": true,
   "no_sponsorship": false,
   "citizenship_required": false,
   "advanced_degree": false
@@ -65935,6 +66445,22 @@
   "advanced_degree": false
  },
  {
+  "company": "Persona AI",
+  "title": "Robotics Software Internship, Manipulation",
+  "location": "Houston, TX",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://jobs.ashbyhq.com/persona.ai/1e8d195c-e28e-423d-a06a-9eeb401ed4fc",
+  "date_posted": "2026-08-28T20:16:50.464000+00:00",
+  "date_found": "2026-08-29T00:38:12+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
   "company": "Fab2",
   "title": "Software Engineering Intern - Winter",
   "location": "2 locations",
@@ -68416,22 +68942,6 @@
   "date_posted": "2026-08-20T00:47:57+00:00",
   "date_found": "2026-11-26T09:54:02.109400+00:00",
   "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Epic Games",
-  "title": "Tools Programmer Intern",
-  "location": "Cary, NC",
-  "pay": null,
-  "tracks": [
-   "software"
-  ],
-  "url": "https://epicgames.com/careers/jobs/6147167004?gh_jid=6147167004",
-  "date_posted": "2026-08-20T00:33:20+00:00",
-  "date_found": "2026-08-20T01:40:52+00:00",
-  "top_company": true,
   "no_sponsorship": false,
   "citizenship_required": false,
   "advanced_degree": false
@@ -74771,38 +75281,6 @@
  },
  {
   "company": "Jump Trading",
-  "title": "Campus Quantitative Researcher Intern",
-  "location": "2 locations",
-  "pay": null,
-  "tracks": [
-   "quant"
-  ],
-  "url": "https://boards.greenhouse.io/embed/job_app?token=7982648",
-  "date_posted": null,
-  "date_found": "2026-07-08T22:27:08+00:00",
-  "top_company": true,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Jump Trading",
-  "title": "Campus Quantitative Trader Intern",
-  "location": "2 locations",
-  "pay": null,
-  "tracks": [
-   "quant"
-  ],
-  "url": "https://boards.greenhouse.io/embed/job_app?token=7848371",
-  "date_posted": null,
-  "date_found": "2026-07-08T22:27:08+00:00",
-  "top_company": true,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Jump Trading",
   "title": "AI Research Engineer Intern - Research Automation",
   "location": "2 locations",
   "pay": null,
@@ -74810,22 +75288,6 @@
    "aiml"
   ],
   "url": "https://boards.greenhouse.io/embed/job_app?token=8052351",
-  "date_posted": null,
-  "date_found": "2026-07-08T22:27:08+00:00",
-  "top_company": true,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Jump Trading",
-  "title": "Campus Quantitative Researcher Intern - PhD",
-  "location": "2 locations",
-  "pay": null,
-  "tracks": [
-   "quant"
-  ],
-  "url": "https://boards.greenhouse.io/embed/job_app?token=8049938",
   "date_posted": null,
   "date_found": "2026-07-08T22:27:08+00:00",
   "top_company": true,
@@ -74925,22 +75387,6 @@
   "date_posted": null,
   "date_found": "2026-07-07T09:06:11+00:00",
   "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Baseten",
-  "title": "Fellow",
-  "location": "SF",
-  "pay": null,
-  "tracks": [
-   "aiml"
-  ],
-  "url": "https://jobs.ashbyhq.com/baseten/58d7d8e6-86ee-43a1-baec-3dddcb661d51/application?embed=true",
-  "date_posted": "2026-07-07T01:10:03+00:00",
-  "date_found": "2026-07-07T01:10:03+00:00",
-  "top_company": true,
   "no_sponsorship": false,
   "citizenship_required": false,
   "advanced_degree": false
@@ -75909,86 +76355,6 @@
   "advanced_degree": false
  },
  {
-  "company": "Applied Intuition",
-  "title": "Research Intern - Reinforcement Learning - Self-Driving",
-  "location": "Sunnyvale, CA",
-  "pay": null,
-  "tracks": [
-   "aiml"
-  ],
-  "url": "https://jobs.ashbyhq.com/applied/ce58d9fd-f22b-4336-80b5-ba1e8d764526/application",
-  "date_posted": null,
-  "date_found": "2026-06-27T09:06:35+00:00",
-  "top_company": true,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Applied Intuition",
-  "title": "Research Intern - Robotic Hardware - Simulation and Data",
-  "location": "Sunnyvale, CA",
-  "pay": null,
-  "tracks": [
-   "aiml"
-  ],
-  "url": "https://jobs.ashbyhq.com/applied/5bb0567a-8d07-4cc4-be7c-c06b31361883/application",
-  "date_posted": null,
-  "date_found": "2026-06-27T09:06:35+00:00",
-  "top_company": true,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Applied Intuition",
-  "title": "Research Intern - 3D Vision and Generation - Self-Driving",
-  "location": "Sunnyvale, CA",
-  "pay": null,
-  "tracks": [
-   "aiml"
-  ],
-  "url": "https://jobs.ashbyhq.com/applied/91e0686e-272a-4780-b33d-d7860b94a7b4/application",
-  "date_posted": null,
-  "date_found": "2026-06-27T09:06:34+00:00",
-  "top_company": true,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Applied Intuition",
-  "title": "Research Intern - Reinforcement Learning - Robotics",
-  "location": "Sunnyvale, CA",
-  "pay": null,
-  "tracks": [
-   "aiml"
-  ],
-  "url": "https://jobs.ashbyhq.com/applied/bb953f29-0059-4a40-aa9e-3a8c88733902/application?embed=true",
-  "date_posted": null,
-  "date_found": "2026-06-27T09:06:34+00:00",
-  "top_company": true,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Applied Intuition",
-  "title": "Research Intern - World-Action Foundation Model - Robotics",
-  "location": "Sunnyvale, CA",
-  "pay": null,
-  "tracks": [
-   "aiml"
-  ],
-  "url": "https://jobs.ashbyhq.com/applied/edc2528d-6e6c-4a67-b871-bfe7d9c890b4/application?embed=true",
-  "date_posted": null,
-  "date_found": "2026-06-27T09:06:34+00:00",
-  "top_company": true,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
   "company": "kos.ai",
   "title": "Software Engineer Intern",
   "location": "SF",
@@ -76755,22 +77121,6 @@
   "date_found": "2026-06-05T22:09:20+00:00",
   "top_company": true,
   "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Clarity Innovations",
-  "title": "Junior Software Engineer Intern",
-  "location": "Reston, VA",
-  "pay": null,
-  "tracks": [
-   "software"
-  ],
-  "url": "https://job-boards.greenhouse.io/clarityinnovates/jobs/5155449007",
-  "date_posted": null,
-  "date_found": "2026-06-05T14:20:18+00:00",
-  "top_company": false,
-  "no_sponsorship": true,
   "citizenship_required": false,
   "advanced_degree": false
  },
@@ -78258,22 +78608,6 @@
   "url": "https://jobs.lever.co/multiplylabs/8203fbb3-4d42-4f6a-ae64-f05c3dcf0e9b",
   "date_posted": null,
   "date_found": "2026-02-24T15:51:52+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Multiply Labs",
-  "title": "Robotics Software Intern",
-  "location": "San Francisco, CA",
-  "pay": null,
-  "tracks": [
-   "software"
-  ],
-  "url": "https://jobs.lever.co/multiplylabs/acca98ab-c206-4f71-b7a5-6977e4828586",
-  "date_posted": null,
-  "date_found": "2026-02-24T15:49:51+00:00",
   "top_company": false,
   "no_sponsorship": false,
   "citizenship_required": false,
