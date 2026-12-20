@@ -2,13 +2,14 @@
 
 # 📈 Quant internships
 
-All 150 open quant internships, newest first, every link the company's own posting. Filter by city or keyword on [boardsweep.io](https://boardsweep.io/internships/quant?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=field_quant), or [get them by email, free](https://boardsweep.io/internships/quant?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=field_quant).
+All 151 open quant internships, newest first, every link the company's own posting. Filter by city or keyword on [boardsweep.io](https://boardsweep.io/internships/quant?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=field_quant), or [get them by email, free](https://boardsweep.io/internships/quant?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=field_quant).
 
 <sub>🔥 Top company &nbsp; ✨ Not on the other public lists &nbsp; ⚡ Minutes from posting to us &nbsp; 🛂 No visa sponsorship &nbsp; 🇺🇸 U.S. citizenship required &nbsp; 🎓 Advanced degree required</sub>
 
 | Company | Role | Where and pay | Posted | &nbsp;Apply&nbsp; |
 | --- | --- | --- | --- | :---: |
 | <img src="https://boardsweep.io/api/logo?domain=weissasset.com" width="20" height="20" align="absmiddle">&nbsp; **Weiss Asset Management** | Summer 2028 Internship - Fundamental ✨ | Boston,&nbsp;MA<br><sub>$15,000–&#8288;$17,000/mo</sub> | Dec&nbsp;18<br><sub>⚡&nbsp;20m</sub> | <a href="https://job-boards.greenhouse.io/weissassetmanagement/jobs/8894681002"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
+| <img src="https://boardsweep.io/api/logo?domain=key.com" width="20" height="20" align="absmiddle">&nbsp; **KeyBank** | Quant Graduate Intern ✨ | Brooklyn,&nbsp;OH<br><sub>$30/hr</sub> | Dec&nbsp;18 | <a href="https://keybank.wd5.myworkdayjobs.com/invite-only_career_site/job/Brooklyn-OH/Quant-Graduate-Intern_R-43985"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=ldc.com" width="20" height="20" align="absmiddle">&nbsp; **Louis Dreyfus Company** | Trader Trainee Intern (Summer 2027) ✨ | Wilton<br><sub>-</sub> | Dec&nbsp;18 | <a href="https://jobs.smartrecruiters.com/LouisDreyfusCompany/744000167935397"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | **Monarch&nbsp;Quantum** | Technology Track - 2027 Monarch Quantum Summer Internship Program | San&nbsp;Diego,&nbsp;CA<br><sub>-</sub> | Dec&nbsp;18 | <a href="https://apply.workable.com/monarch-quantum/j/354B8E0ED9/"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=schonfeld.com" width="20" height="20" align="absmiddle">&nbsp; **Schonfeld** | 2027 Quantitative Research Intern 🔥 | Greenwich,&nbsp;CT<br><sub>$90k–&#8288;$120k/yr</sub> | Dec&nbsp;17<br><sub>⚡&nbsp;2m</sub> | <a href="https://job-boards.greenhouse.io/schonfeld/jobs/8498386"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
