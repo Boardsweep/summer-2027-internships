@@ -3,11 +3,11 @@
 
 <a href="https://boardsweep.io/internships?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=cta_email"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cta-email-dark.png"><img src="assets/cta-email-light.png" height="44" alt="Get the free digest"></picture></a>&nbsp;&nbsp;<a href="https://boardsweep.io/#pricing?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=cta_instant"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cta-instant-dark.png"><img src="assets/cta-instant-light.png" height="44" alt="Instant alerts, 7 days free"></picture></a>
 
-<img src="assets/stats.svg" width="100%" alt="21 new in the last 24 hours, 4881 open">
+<img src="assets/stats.svg" width="100%" alt="46 new in the last 24 hours, 4826 open">
 </div>
 
 > [!TIP]
-> **This list runs a day behind.** The 21 internships we found in the last 24 hours are already in subscribers' inboxes, and appear here tomorrow. [Get a free daily email](https://boardsweep.io/internships?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=tip_email), or [get each one the minute the company posts it](https://boardsweep.io/#pricing?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=tip_instant) with the season pass (7 days free).
+> **This list runs a day behind.** The 46 internships we found in the last 24 hours are already in subscribers' inboxes, and appear here tomorrow. [Get a free daily email](https://boardsweep.io/internships?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=tip_email), or [get each one the minute the company posts it](https://boardsweep.io/#pricing?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=tip_instant) with the season pass (7 days free).
 
 <br>
 
@@ -15,13 +15,13 @@
 
 | Field | Open now | New this week | |
 | --- | ---: | ---: | --- |
-| 💻 **[Software engineering](fields/software.md)** | 1,795 | 365 | [Email me these, free](https://boardsweep.io/internships/software?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=browse_software) |
-| 🤖 **[AI, ML and data](fields/aiml.md)** | 1,592 | 239 | [Email me these, free](https://boardsweep.io/internships/aiml?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=browse_aiml) |
+| 💻 **[Software engineering](fields/software.md)** | 1,775 | 353 | [Email me these, free](https://boardsweep.io/internships/software?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=browse_software) |
+| 🤖 **[AI, ML and data](fields/aiml.md)** | 1,574 | 231 | [Email me these, free](https://boardsweep.io/internships/aiml?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=browse_aiml) |
 | 📈 **[Quant](fields/quant.md)** | 151 | 9 | [Email me these, free](https://boardsweep.io/internships/quant?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=browse_quant) |
-| 🔧 **[Hardware](fields/hardware.md)** | 932 | 196 | [Email me these, free](https://boardsweep.io/internships/hardware?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=browse_hardware) |
-| 📱 **[Product](fields/product.md)** | 277 | 46 | [Email me these, free](https://boardsweep.io/internships/product?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=browse_product) |
-| 🎨 **[Design](fields/design.md)** | 57 | 27 | [Email me these, free](https://boardsweep.io/internships/design?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=browse_design) |
-| 🛡️ **[Security](fields/security.md)** | 62 | 37 | [Email me these, free](https://boardsweep.io/internships/security?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=browse_security) |
+| 🔧 **[Hardware](fields/hardware.md)** | 924 | 191 | [Email me these, free](https://boardsweep.io/internships/hardware?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=browse_hardware) |
+| 📱 **[Product](fields/product.md)** | 272 | 45 | [Email me these, free](https://boardsweep.io/internships/product?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=browse_product) |
+| 🎨 **[Design](fields/design.md)** | 56 | 23 | [Email me these, free](https://boardsweep.io/internships/design?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=browse_design) |
+| 🛡️ **[Security](fields/security.md)** | 59 | 37 | [Email me these, free](https://boardsweep.io/internships/security?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=browse_security) |
 
 <br>
 
@@ -31,7 +31,7 @@
 
 ## Software engineering
 
-<sub>This week's 365 of 1,795. <a href="fields/software.md">See all 1,795 (2 pages)</a> · <a href="https://boardsweep.io/internships/software?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=track_software">Get only software engineering internships by email, free</a></sub>
+<sub>This week's 353 of 1,775. <a href="fields/software.md">See all 1,775 (2 pages)</a> · <a href="https://boardsweep.io/internships/software?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=track_software">Get only software engineering internships by email, free</a></sub>
 
 | Company | Role | Where and pay | Posted | &nbsp;Apply&nbsp; |
 | --- | --- | --- | --- | :---: |
@@ -388,24 +388,12 @@
 | <img src="https://boardsweep.io/api/logo?domain=sephora.com" width="20" height="20" align="absmiddle">&nbsp; **sephora.com** | eCommerce engineering intern | San Francisco, CA<br><sub>$30/hr</sub> | Dec&nbsp;14 | <a href="https://sephora.eightfold.ai/careers/job/790319041325"><img src="assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=danaher.com" width="20" height="20" align="absmiddle">&nbsp; **Danaher** | Computer Systems Validation Intern ✨ | Fargo,&nbsp;ND<br><sub>$30/hr</sub> | Dec&nbsp;14 | <a href="https://danaher.wd1.myworkdayjobs.com/danaherjobs/job/Fargo-North-Dakota-United-States/Computer-Systems-Validation-Intern_R1316905"><img src="assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=viasat.com" width="20" height="20" align="absmiddle">&nbsp; **ViaSat** | Cybersecurity Software Engineer Intern ✨ | Carlsbad,&nbsp;CA<br><sub>$20.91–&#8288;$56.97/hr</sub> | Dec&nbsp;14 | <a href="https://careers.viasat.com/jobs/14009"><img src="assets/apply.png" width="58" height="23" alt="Apply"></a> |
-| <img src="https://boardsweep.io/api/logo?domain=baxter.com" width="20" height="20" align="absmiddle">&nbsp; **Baxter International** | Intern - Software Systems Engineer 🛂 | Raleigh,&nbsp;NC<br><sub>$26/hr</sub> | Dec&nbsp;14 | <a href="https://baxter.wd1.myworkdayjobs.com/baxter/job/Raleigh-North-Carolina/Intern---Software-Systems-Engineer_JR-214592-1"><img src="assets/apply.png" width="58" height="23" alt="Apply"></a> |
-| <img src="https://boardsweep.io/api/logo?domain=hargroveepc.com" width="20" height="20" align="absmiddle">&nbsp; **Hargroveepc** | Pulp and Paper Process Engineering Intern ✨ | Mobile,&nbsp;AL<br><sub>-</sub> | Dec&nbsp;14 | <a href="https://hargroveepc.wd12.myworkdayjobs.com/Hargrove_Careers/job/Mobile-AL/Pulp-and-Paper-Process-Engineering-Intern_2026-001437"><img src="assets/apply.png" width="58" height="23" alt="Apply"></a> |
-| <img src="https://boardsweep.io/api/logo?domain=questanalytics.com" width="20" height="20" align="absmiddle">&nbsp; **Quest&nbsp;Analytics** | Data Engineer Intern - Summer 2027 🛂 | Overland Park, KS<br><sub>-</sub> | Dec&nbsp;14 | <a href="https://jobs.lever.co/questanalytics/1ae59516-1e3c-4206-b9c5-9b6bf79b63c0"><img src="assets/apply.png" width="58" height="23" alt="Apply"></a> |
-| <img src="https://boardsweep.io/api/logo?domain=baxter.com" width="20" height="20" align="absmiddle">&nbsp; **Baxter International** | Intern, R&amp;D Software 🛂 | Raleigh,&nbsp;NC<br><sub>$26/hr</sub> | Dec&nbsp;14 | <a href="https://baxter.wd1.myworkdayjobs.com/baxter/job/Raleigh-North-Carolina/Intern--R-D-Software_JR-214588-1"><img src="assets/apply.png" width="58" height="23" alt="Apply"></a> |
-| <img src="https://boardsweep.io/api/logo?domain=thorntontomasetti.com" width="20" height="20" align="absmiddle">&nbsp; **Thornton Tomasetti** | Structrual Engineer Intern ✨ | Boston,&nbsp;MA<br><sub>-</sub> | Dec&nbsp;14 | <a href="https://tt.wd503.myworkdayjobs.com/thorntontomasetti/job/Boston-MA-USA/Structrual-Engineer-Intern_R7629"><img src="assets/apply.png" width="58" height="23" alt="Apply"></a> |
-| <img src="https://boardsweep.io/api/logo?domain=medpace.com" width="20" height="20" align="absmiddle">&nbsp; **Medpace** | Data Engineer Intern - Summer 2027 | Cincinnati,&nbsp;OH<br><sub>-</sub> | Dec&nbsp;14 | <a href="https://careers.medpace.com/jobs/14444"><img src="assets/apply.png" width="58" height="23" alt="Apply"></a> |
-| <img src="https://boardsweep.io/api/logo?domain=stvinc.com" width="20" height="20" align="absmiddle">&nbsp; **Stvinc** | Transit/Rail Engineering Intern - Summer 2027 ✨ 🛂 | Empire State Building, New York, NY<br><sub>$54,810–&#8288;$62,284/yr</sub> | Dec&nbsp;14 | <a href="https://stvinc.wd5.myworkdayjobs.com/stv/job/Empire-State-Building-New-York-New-York/Transit-Rail-Engineering-Intern---Summer-2027_JR6573"><img src="assets/apply.png" width="58" height="23" alt="Apply"></a> |
-| <img src="https://boardsweep.io/api/logo?domain=oshkoshcorp.com" width="20" height="20" align="absmiddle">&nbsp; **Oshkosh** | Autonomy Engineering Intern | Frederick,&nbsp;MD<br><sub>$18–&#8288;$37/hr</sub> | Dec&nbsp;14 | <a href="https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/Frederick-Maryland-United-States/Autonomy-Engineering-Intern_R49417"><img src="assets/apply.png" width="58" height="23" alt="Apply"></a> |
-| <img src="https://boardsweep.io/api/logo?domain=jhuapl.edu" width="20" height="20" align="absmiddle">&nbsp; **Johns&nbsp;Hopkins&nbsp;APL** | 2027 Internship - Quantum Computing Research Intern 🛂 | Laurel,&nbsp;MD<br><sub>$22.60/hr</sub> | Dec&nbsp;14 | <a href="https://careers.jhuapl.edu/jobs/61483"><img src="assets/apply.png" width="58" height="23" alt="Apply"></a> |
-| <img src="https://boardsweep.io/api/logo?domain=ipconfigure.com" width="20" height="20" align="absmiddle">&nbsp; **IPConfigure** | Software Technical Support Engineer Intern | Norfolk,&nbsp;VA<br><sub>-</sub> | Dec&nbsp;14 | <a href="https://ipconfigure.bamboohr.com/careers/76"><img src="assets/apply.png" width="58" height="23" alt="Apply"></a> |
-| **Tampa International Forest Products** | AI &amp; Business Systems Development Internship | Tampa,&nbsp;FL<br><sub>-</sub> | Dec&nbsp;14 | <a href="https://tampainternationalforestproductsllc.applytojob.com/apply/uUDHKjXVyP"><img src="assets/apply.png" width="58" height="23" alt="Apply"></a> |
-| <img src="https://boardsweep.io/api/logo?domain=mahealthcare.com" width="20" height="20" align="absmiddle">&nbsp; **Medical Associates** | IT AI Development Intern | Dubuque,&nbsp;IA<br><sub>-</sub> | Dec&nbsp;14 | <a href="https://jobs.jobvite.com/mahealthcare/job/oxadBfwf"><img src="assets/apply.png" width="58" height="23" alt="Apply"></a> |
 
 <br>
 
 ## AI, ML and data
 
-<sub>This week's 239 of 1,592. <a href="fields/aiml.md">See all 1,592 (2 pages)</a> · <a href="https://boardsweep.io/internships/aiml?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=track_aiml">Get only ai, ml and data internships by email, free</a></sub>
+<sub>This week's 231 of 1,574. <a href="fields/aiml.md">See all 1,574 (2 pages)</a> · <a href="https://boardsweep.io/internships/aiml?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=track_aiml">Get only ai, ml and data internships by email, free</a></sub>
 
 | Company | Role | Where and pay | Posted | &nbsp;Apply&nbsp; |
 | --- | --- | --- | --- | :---: |
@@ -640,14 +628,6 @@
 | <img src="https://boardsweep.io/api/logo?domain=gene.com" width="20" height="20" align="absmiddle">&nbsp; **Genentech** | 2027 Summer Intern - Computational Biology &amp; Medicine ✨ | South San Francisco<br><sub>$47–&#8288;$52/hr</sub> | Dec&nbsp;14 | <a href="https://roche.wd3.myworkdayjobs.com/rog-a2o-gene/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Computational-Biology---Medicine_202612-132113"><img src="assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=tiffany.com" width="20" height="20" align="absmiddle">&nbsp; **Tiffany&nbsp;&amp;** | Retail Performance Intern - Retail Excellence - North America | NYC<br><sub>$25/hr</sub> | Dec&nbsp;14 | <a href="https://eljs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/64115"><img src="assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=astrazeneca.com" width="20" height="20" align="absmiddle">&nbsp; **AstraZeneca** | Summer 2027 ADC Design and Mechanistic Modeling PhD Intern ✨ 🎓 | US - Cambridge Kendall SQ -, MA<br><sub>$48/hr</sub> | Dec&nbsp;14 | <a href="https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Cambridge-Kendall-SQ---MA/Summer-2027-ADC-Design-and-Mechanistic-Modeling-PhD-Intern_R-266534"><img src="assets/apply.png" width="58" height="23" alt="Apply"></a> |
-| <img src="https://boardsweep.io/api/logo?domain=biomarin.com" width="20" height="20" align="absmiddle">&nbsp; **BioMarin Pharmaceutical** | Intern, AI Data Scientist | Remote<br><sub>$24–&#8288;$50/hr</sub> | Dec&nbsp;14 | <a href="https://jobs.jobvite.com/biomarin/job/oPHcBfw3"><img src="assets/apply.png" width="58" height="23" alt="Apply"></a> |
-| <img src="https://boardsweep.io/api/logo?domain=baxter.com" width="20" height="20" align="absmiddle">&nbsp; **Baxter International** | Intern - Commercial Analytics 🛂 | Deerfield,&nbsp;IL<br><sub>$26/hr</sub> | Dec&nbsp;14 | <a href="https://baxter.wd1.myworkdayjobs.com/baxter/job/Deerfield-Illinois/Intern---Commercial-Analytics_JR-214598-1"><img src="assets/apply.png" width="58" height="23" alt="Apply"></a> |
-| <img src="https://boardsweep.io/api/logo?domain=gene.com" width="20" height="20" align="absmiddle">&nbsp; **Genentech** | 2027 Summer Intern – Computational Biology and Medicine ✨ | South San Francisco<br><sub>$47–&#8288;$52/hr</sub> | Dec&nbsp;14 | <a href="https://roche.wd3.myworkdayjobs.com/rog-a2o-gene/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Computational-Biology-and-Medicine_202612-131498"><img src="assets/apply.png" width="58" height="23" alt="Apply"></a> |
-| <img src="https://boardsweep.io/api/logo?domain=statestreet.com" width="20" height="20" align="absmiddle">&nbsp; **State&nbsp;Street** | State Street Enterprise Risk Management - AI Risk Governance - Summer Internship 2027 ✨ | Boston,&nbsp;MA<br><sub>$41,600–&#8288;$65k/yr</sub> | Dec&nbsp;14 | <a href="https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Enterprise-Risk-Management---AI-Risk-Governance---Summer-Internship-2027_R-802324"><img src="assets/apply.png" width="58" height="23" alt="Apply"></a> |
-| <img src="https://boardsweep.io/api/logo?domain=hphood.com" width="20" height="20" align="absmiddle">&nbsp; **HP&nbsp;Hood** | Research &amp; Development 2027 Summer Internship (Scientist Team) ✨ | Wilmington,&nbsp;MA<br><sub>$27/hr</sub> | Dec&nbsp;14<br><sub>⚡&nbsp;4m</sub> | <a href="https://job-boards.greenhouse.io/hoodhp/jobs/5506584008"><img src="assets/apply.png" width="58" height="23" alt="Apply"></a> |
-| <img src="https://boardsweep.io/api/logo?domain=bloomberg.com" width="20" height="20" align="absmiddle">&nbsp; **Bloomberg** | Data Internship - São Paulo 🔥 ✨ | - | Dec&nbsp;14 | <a href="https://bloomberg.avature.net/careers/JobDetail/Data-Internship-S-o-Paulo/46559"><img src="assets/apply.png" width="58" height="23" alt="Apply"></a> |
-| <img src="https://boardsweep.io/api/logo?domain=ibts.org" width="20" height="20" align="absmiddle">&nbsp; **Institute for Building Technology and Safety** | Intern - AI Customer Contact Testing | Ashburn,&nbsp;VA<br><sub>$22–&#8288;$25/hr</sub> | Dec&nbsp;14 | <a href="https://careers-ibts.icims.com/jobs/2951/intern---ai-customer-contact-testing/job"><img src="assets/apply.png" width="58" height="23" alt="Apply"></a> |
-| **Globalcareers&nbsp;Sas** | Careerstart 2027 AI And Analytics Intern | - | Dec&nbsp;14 | <a href="https://global-sas.icims.com/jobs/43372/careerstart-2027--ai-and-analytics-intern/job"><img src="assets/apply.png" width="58" height="23" alt="Apply"></a> |
 
 <br>
 
@@ -671,7 +651,7 @@
 
 ## Hardware
 
-<sub>This week's 196 of 932. <a href="fields/hardware.md">See all 932</a> · <a href="https://boardsweep.io/internships/hardware?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=track_hardware">Get only hardware internships by email, free</a></sub>
+<sub>This week's 191 of 924. <a href="fields/hardware.md">See all 924</a> · <a href="https://boardsweep.io/internships/hardware?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=track_hardware">Get only hardware internships by email, free</a></sub>
 
 | Company | Role | Where and pay | Posted | &nbsp;Apply&nbsp; |
 | --- | --- | --- | --- | :---: |
@@ -866,17 +846,12 @@
 | <img src="https://boardsweep.io/api/logo?domain=rtx.com" width="20" height="20" align="absmiddle">&nbsp; **RTX** | Electrical Engineer Intern (Summer 2027)(Onsite) ✨ 🛂 | Burnsville,&nbsp;MN<br><sub>-</sub> | Dec&nbsp;14 | <a href="https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-MN-BURNSVILLE-WEST--14300-Judicial-Rd--WEST-BLDG/Electrical-Engineer-Intern--Summer-2027--Onsite-_01865484-1"><img src="assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=entegris.com" width="20" height="20" align="absmiddle">&nbsp; **Entegris** | R&amp;D Co-Op ✨ 🛂 | Franklin,&nbsp;MA<br><sub>$20–&#8288;$30/hr</sub> | Dec&nbsp;14 | <a href="https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Franklin-MA/R-D-Co-Op_REQ-14446"><img src="assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=intel.com" width="20" height="20" align="absmiddle">&nbsp; **Intel** | Firmware Development Undergraduate Engineer 🔥 | 3&nbsp;Locations<br><sub>-</sub> | Dec&nbsp;14 | <a href="https://intel.wd1.myworkdayjobs.com/external/job/US-California-Santa-Clara/Firmware-Development-Undergraduate-Engineer_JR0290066"><img src="assets/apply.png" width="58" height="23" alt="Apply"></a> |
-| <img src="https://boardsweep.io/api/logo?domain=jhuapl.edu" width="20" height="20" align="absmiddle">&nbsp; **Johns&nbsp;Hopkins&nbsp;APL** | 2027 Internship - Electronic Warfare Intern ✨ 🛂 | Laurel,&nbsp;MD<br><sub>$22.60/hr</sub> | Dec&nbsp;14 | <a href="https://careers.jhuapl.edu/jobs/61572"><img src="assets/apply.png" width="58" height="23" alt="Apply"></a> |
-| <img src="https://boardsweep.io/api/logo?domain=vishay.com" width="20" height="20" align="absmiddle">&nbsp; **Vishay Intertechnology** | Ausbildung Mikrotechnologe (m/w/d) - Schwerpunkt Halbleitertechnik ✨ | Itzehoe,&nbsp;DE<br><sub>-</sub> | Dec&nbsp;14 | <a href="https://vishay.wd3.myworkdayjobs.com/VishayCareers/job/Itzehoe-DE/Ausbildung-Mikrotechnologe--m-w-d----Schwerpunkt-Halbleitertechnik_JR-22437"><img src="assets/apply.png" width="58" height="23" alt="Apply"></a> |
-| **Toppan Packaging Americas** | Student Associate - R&amp;D - Flexibles ✨ | Hartsville,&nbsp;SC<br><sub>$15.50/hr</sub> | Dec&nbsp;14 | <a href="https://toppan.wd108.myworkdayjobs.com/TOPPAN-Packaging/job/Hartsville-SC-USA/Student-Associate---R-D---Flexibles_JR-201154"><img src="assets/apply.png" width="58" height="23" alt="Apply"></a> |
-| <img src="https://boardsweep.io/api/logo?domain=specteraerospace.com" width="20" height="20" align="absmiddle">&nbsp; **Specter&nbsp;Aerospace** | Propulsion Test Engineering Co-Op - Spring 2027 | Peabody,&nbsp;MA<br><sub>-</sub> | Dec&nbsp;14 | <a href="https://specteraerospace.bamboohr.com/careers/117"><img src="assets/apply.png" width="58" height="23" alt="Apply"></a> |
-| ↳ | Electrical Engineering Co-Op - Spring 2027 | Boston,&nbsp;MA<br><sub>-</sub> | Dec&nbsp;14 | <a href="https://specteraerospace.bamboohr.com/careers/115"><img src="assets/apply.png" width="58" height="23" alt="Apply"></a> |
 
 <br>
 
 ## Product
 
-<sub>This week's 46 of 277. <a href="fields/product.md">See all 277</a> · <a href="https://boardsweep.io/internships/product?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=track_product">Get only product internships by email, free</a></sub>
+<sub>This week's 45 of 272. <a href="fields/product.md">See all 272</a> · <a href="https://boardsweep.io/internships/product?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=track_product">Get only product internships by email, free</a></sub>
 
 | Company | Role | Where and pay | Posted | &nbsp;Apply&nbsp; |
 | --- | --- | --- | --- | :---: |
@@ -925,13 +900,12 @@
 | <img src="https://boardsweep.io/api/logo?domain=sharkninja.com" width="20" height="20" align="absmiddle">&nbsp; **SharkNinja** | APAC NPD Commercial Readiness Co-Op Spring 2027 ✨ | Needham,&nbsp;MA<br><sub>$26–&#8288;$33/hr</sub> | Dec&nbsp;14<br><sub>⚡&nbsp;21m</sub> | <a href="https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4736226006"><img src="assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=kochind.com" width="20" height="20" align="absmiddle">&nbsp; **Koch&nbsp;Industries** | Program Management Intern ✨ | -<br><sub>$26–&#8288;$30/hr</sub> | Dec&nbsp;14 | <a href="https://koch.avature.net/careers/JobDetail/199211"><img src="assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=centene.com" width="20" height="20" align="absmiddle">&nbsp; **Centene** | 2027 Product Analyst Intern, Quality Data Hub (Undergraduate) ✨ | Remote-MO<br><sub>$18–&#8288;$26/hr</sub> | Dec&nbsp;14 | <a href="https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/XMLNAME-2027-Product-Analyst-Intern--Quality-Data-Hub--Undergraduate-_1667719-1"><img src="assets/apply.png" width="58" height="23" alt="Apply"></a> |
-| <img src="https://boardsweep.io/api/logo?domain=momentive.com" width="20" height="20" align="absmiddle">&nbsp; **Momentive** | Summer 2027 Product Management Intern | Friendly,&nbsp;WV<br><sub>-</sub> | Dec&nbsp;14 | <a href="https://momentive.wd1.myworkdayjobs.com/MC/job/US-WV-Friendly/Summer-2027-Product-Management-Intern_R9816"><img src="assets/apply.png" width="58" height="23" alt="Apply"></a> |
 
 <br>
 
 ## Design
 
-<sub>This week's 27 of 57. <a href="fields/design.md">See all 57</a> · <a href="https://boardsweep.io/internships/design?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=track_design">Get only design internships by email, free</a></sub>
+<sub>This week's 23 of 56. <a href="fields/design.md">See all 56</a> · <a href="https://boardsweep.io/internships/design?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=track_design">Get only design internships by email, free</a></sub>
 
 | Company | Role | Where and pay | Posted | &nbsp;Apply&nbsp; |
 | --- | --- | --- | --- | :---: |
@@ -958,16 +932,12 @@
 | <img src="https://boardsweep.io/api/logo?domain=fortive.com" width="20" height="20" align="absmiddle">&nbsp; **Fortive** | Industrial Design Intern ✨ | Everett,&nbsp;WA<br><sub>-</sub> | Dec&nbsp;15 | <a href="https://ejta.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/11496"><img src="assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=intuit.com" width="20" height="20" align="absmiddle">&nbsp; **Intuit** | Summer 2027: Design Technologist Intern 🔥 ✨ | Mountain View, CA<br><sub>$39–&#8288;$75/hr</sub> | Dec&nbsp;14 | <a href="https://jobs.intuit.com/job/mountain-view/summer-2027-design-technologist-intern/27595/104608918912"><img src="assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=fschumacher.com" width="20" height="20" align="absmiddle">&nbsp; **F. Schumacher &amp;** | Design Intern ✨ | New&nbsp;York,&nbsp;NY<br><sub>$18–&#8288;$20/hr</sub> | Dec&nbsp;14<br><sub>⚡&nbsp;2m</sub> | <a href="https://job-boards.greenhouse.io/fschumacherco/jobs/5509951008"><img src="assets/apply.png" width="58" height="23" alt="Apply"></a> |
-| <img src="https://boardsweep.io/api/logo?domain=aecom.com" width="20" height="20" align="absmiddle">&nbsp; **AECOM** | Design Intern – CalPoly LA-Metro ✨ | Los&nbsp;Angeles<br><sub>-</sub> | Dec&nbsp;14 | <a href="https://jobs.smartrecruiters.com/AECOM2/744000166978565"><img src="assets/apply.png" width="58" height="23" alt="Apply"></a> |
-| <img src="https://boardsweep.io/api/logo?domain=gaiconsultants.com" width="20" height="20" align="absmiddle">&nbsp; **GAI&nbsp;Consultants** | Landscape Designer Intern ✨ | Charleston,&nbsp;WV<br><sub>-</sub> | Dec&nbsp;14 | <a href="https://recruiting.ultipro.com/GAI1001GAII/JobBoard/9e7a337c-fc28-4f1a-baf7-5872b4fb4763/OpportunityDetail?opportunityId=72d2ce15-14e0-489b-9094-5aabfe81105d"><img src="assets/apply.png" width="58" height="23" alt="Apply"></a> |
-| <img src="https://boardsweep.io/api/logo?domain=international.com" width="20" height="20" align="absmiddle">&nbsp; **International** | CMF Design Intern ✨ | Lisle,&nbsp;IL<br><sub>$27–&#8288;$32/hr</sub> | Dec&nbsp;14 | <a href="https://careers.international.com/jobs/63200"><img src="assets/apply.png" width="58" height="23" alt="Apply"></a> |
-| <img src="https://boardsweep.io/api/logo?domain=eightsleep.com" width="20" height="20" align="absmiddle">&nbsp; **Eight&nbsp;Sleep** | Design Intern (New York) ✨ | New&nbsp;York&nbsp;City<br><sub>$17/hr</sub> | Dec&nbsp;14<br><sub>⚡&nbsp;1m</sub> | <a href="https://jobs.ashbyhq.com/eightsleep/7a4e9c54-8d46-4577-922a-8f7398b711aa"><img src="assets/apply.png" width="58" height="23" alt="Apply"></a> |
 
 <br>
 
 ## Security
 
-<sub>This week's 37 of 62. <a href="fields/security.md">See all 62</a> · <a href="https://boardsweep.io/internships/security?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=track_security">Get only security internships by email, free</a></sub>
+<sub>This week's 37 of 59. <a href="fields/security.md">See all 59</a> · <a href="https://boardsweep.io/internships/security?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=track_security">Get only security internships by email, free</a></sub>
 
 | Company | Role | Where and pay | Posted | &nbsp;Apply&nbsp; |
 | --- | --- | --- | --- | :---: |
@@ -1019,6 +989,6 @@
 
 Also see: [New grad roles](https://github.com/Boardsweep/new-grad-2027) · [Every internship, filterable, on boardsweep.io](https://boardsweep.io/internships?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=footer)
 
-<sub>⚡ is measured from the time the company published the posting, where its job board gives one. Updated Dec 21, 2026 at 05:55 UTC. Not affiliated with any company listed.</sub>
+<sub>⚡ is measured from the time the company published the posting, where its job board gives one. Updated Dec 21, 2026 at 15:48 UTC. Not affiliated with any company listed.</sub>
 
 </div>
