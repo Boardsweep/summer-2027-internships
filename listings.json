@@ -1,5 +1,54 @@
 [
  {
+  "company": "Impulse Space",
+  "title": "Propulsion Test Engineering Intern (Mojave - Summer 2027)",
+  "location": "Mojave, CA",
+  "pay": "$30/hr",
+  "tracks": [
+   "hardware"
+  ],
+  "url": "https://impulsespace.pinpointhq.com/en/postings/a5d84171-843a-49fd-ad87-bee014c03608",
+  "date_posted": null,
+  "date_found": "2026-12-20T22:50:06.580434+00:00",
+  "top_company": false,
+  "no_sponsorship": true,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "AbbVie",
+  "title": "2027 Business Technology Solutions Intern - Data & Software Engineering (Undergraduate)",
+  "location": "North Chicago",
+  "pay": null,
+  "tracks": [
+   "software",
+   "aiml"
+  ],
+  "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017553036",
+  "date_posted": "2026-12-20T21:33:57+00:00",
+  "date_found": "2026-12-20T21:38:19.044000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Synopsys",
+  "title": "ASIC Digital Design Internship",
+  "location": "",
+  "pay": null,
+  "tracks": [
+   "hardware"
+  ],
+  "url": "https://synopsys.avature.net/careers/JobDetail/19974",
+  "date_posted": null,
+  "date_found": "2026-12-20T17:38:17.134000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
   "company": "Jack Henry",
   "title": "HR Business Technology & AI Innovation Intern (Summer 2027)",
   "location": "",
@@ -10,6 +59,54 @@
   "url": "https://jackhenry.avature.net/careers/JobDetail/17671",
   "date_posted": null,
   "date_found": "2026-12-20T00:53:48.386000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Saint-Gobain",
+  "title": "Manufacturing Data & Business Intelligence Intern",
+  "location": "New York, NY",
+  "pay": "$24/hr",
+  "tracks": [
+   "software"
+  ],
+  "url": "https://emea9-foc.sabatalentlink.com/syndicated/lay/jsoutputinitrapido.cfm?component=lay9999_jdesc100a&ID=Q2FFK026203F3VBQBLO7V8M1O&nPostingTargetID=334826",
+  "date_posted": "2026-12-19T21:20:58+00:00",
+  "date_found": "2026-12-20T17:50:06.083529+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Chicago Transit Authority",
+  "title": "Project and Data Analytics Intern",
+  "location": "Chicago, IL",
+  "pay": null,
+  "tracks": [
+   "aiml"
+  ],
+  "url": "https://chicagotransit.taleo.net/careersection/jobdetail.ftl?job=54702",
+  "date_posted": "2026-12-19T21:09:35+00:00",
+  "date_found": "2026-12-20T17:50:06.083529+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Chicago Transit Authority",
+  "title": "Safety Data Analyst Intern",
+  "location": "Chicago, IL",
+  "pay": null,
+  "tracks": [
+   "aiml"
+  ],
+  "url": "https://chicagotransit.taleo.net/careersection/jobdetail.ftl?job=54689",
+  "date_posted": "2026-12-19T20:10:49+00:00",
+  "date_found": "2026-12-20T17:50:06.083529+00:00",
   "top_company": false,
   "no_sponsorship": false,
   "citizenship_required": false,
@@ -80,6 +177,70 @@
   "advanced_degree": false
  },
  {
+  "company": "Chicago Transit Authority",
+  "title": "Safety Computer Asset/Data Analysis Intern",
+  "location": "Chicago, IL",
+  "pay": null,
+  "tracks": [
+   "aiml"
+  ],
+  "url": "https://chicagotransit.taleo.net/careersection/jobdetail.ftl?job=54633",
+  "date_posted": "2026-12-19T16:32:40+00:00",
+  "date_found": "2026-12-20T17:50:06.083529+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Indiana Department of Correction",
+  "title": "Governor's Intern, Office of Data and Analytics",
+  "location": "United States",
+  "pay": "$16.24/hr",
+  "tracks": [
+   "aiml"
+  ],
+  "url": "https://career8.successfactors.com/career?career_ns=job_listing&company=indianaoff&career_job_req_id=488509",
+  "date_posted": "2026-12-19T13:07:05+00:00",
+  "date_found": "2026-12-20T21:50:19.901128+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Chicago Transit Authority",
+  "title": "Transit Data Analyst Intern",
+  "location": "Chicago, IL",
+  "pay": null,
+  "tracks": [
+   "aiml"
+  ],
+  "url": "https://chicagotransit.taleo.net/careersection/jobdetail.ftl?job=54700",
+  "date_posted": "2026-12-19T13:05:40+00:00",
+  "date_found": "2026-12-20T17:50:06.083529+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Chicago Transit Authority",
+  "title": "Transportation Planning Analytics Intern",
+  "location": "Chicago, IL",
+  "pay": null,
+  "tracks": [
+   "aiml"
+  ],
+  "url": "https://chicagotransit.taleo.net/careersection/jobdetail.ftl?job=54631",
+  "date_posted": "2026-12-19T13:00:37+00:00",
+  "date_found": "2026-12-20T21:50:19.901128+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
   "company": "Exowatt",
   "title": "Physical Systems & AI Spring Intern",
   "location": "Austin, TX",
@@ -91,6 +252,23 @@
   "url": "https://jobs.lever.co/exowatt/dd76f84c-43c2-457b-b0ed-71ca14481d3e",
   "date_posted": "2026-12-19T11:43:28.120000+00:00",
   "date_found": "2026-12-19T11:47:19.396000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Spectrum Brands",
+  "title": "AI & Automation Development Intern",
+  "location": "United States",
+  "pay": null,
+  "tracks": [
+   "aiml",
+   "software"
+  ],
+  "url": "https://emea5-foc.lumessetalentlink.com/syndicated/lay/jsoutputinitrapido.cfm?component=lay9999_jdesc100a&ID=Q7BFK026203F3VBQB8N7V68J4&nPostingTargetID=91515",
+  "date_posted": "2026-12-19T11:09:53+00:00",
+  "date_found": "2026-12-20T17:50:06.083529+00:00",
   "top_company": false,
   "no_sponsorship": false,
   "citizenship_required": false,
@@ -15707,198 +15885,6 @@
   "advanced_degree": false
  },
  {
-  "company": "Goldman Sachs",
-  "title": "Summer Analyst, Asset & Wealth Management, Quantitative Solutions (2028)",
-  "location": "New York",
-  "pay": null,
-  "tracks": [
-   "quant"
-  ],
-  "url": "https://higher.gs.com/roles/189893_GS_CAMPUS",
-  "date_posted": null,
-  "date_found": "2026-12-13T19:58:49.364000+00:00",
-  "top_company": true,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Goldman Sachs",
-  "title": "Summer Analyst, Global Banking & Markets, GBM Public (2028)",
-  "location": "Houston",
-  "pay": null,
-  "tracks": [
-   "quant"
-  ],
-  "url": "https://higher.gs.com/roles/189872_GS_CAMPUS",
-  "date_posted": null,
-  "date_found": "2026-12-13T19:58:49.364000+00:00",
-  "top_company": true,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Goldman Sachs",
-  "title": "Summer Analyst, Global Banking & Markets, GBM Public (2028)",
-  "location": "Dallas",
-  "pay": null,
-  "tracks": [
-   "quant"
-  ],
-  "url": "https://higher.gs.com/roles/189862_GS_CAMPUS",
-  "date_posted": null,
-  "date_found": "2026-12-13T19:58:49.364000+00:00",
-  "top_company": true,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Goldman Sachs",
-  "title": "Summer Analyst, FICC and Equities, Sales and Trading (2028)",
-  "location": "New York",
-  "pay": null,
-  "tracks": [
-   "quant"
-  ],
-  "url": "https://higher.gs.com/roles/189896_GS_CAMPUS",
-  "date_posted": null,
-  "date_found": "2026-12-13T18:49:21.737000+00:00",
-  "top_company": true,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Goldman Sachs",
-  "title": "Summer Analyst, FICC and Equities, Sales and Trading (2028)",
-  "location": "Boston",
-  "pay": null,
-  "tracks": [
-   "quant"
-  ],
-  "url": "https://higher.gs.com/roles/189853_GS_CAMPUS",
-  "date_posted": null,
-  "date_found": "2026-12-13T18:49:21.737000+00:00",
-  "top_company": true,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Goldman Sachs",
-  "title": "Summer Analyst, FICC and Equities, Sales and Trading (2028)",
-  "location": "San Francisco",
-  "pay": null,
-  "tracks": [
-   "quant"
-  ],
-  "url": "https://higher.gs.com/roles/189866_GS_CAMPUS",
-  "date_posted": null,
-  "date_found": "2026-12-13T18:49:21.737000+00:00",
-  "top_company": true,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Siemens Digital Industries Software",
-  "title": "Strategic Student Program Software Development Intern, Lcs",
-  "location": "Livonia, MI",
-  "pay": null,
-  "tracks": [
-   "software"
-  ],
-  "url": "https://jobs.sw.siemens.com/livonia-mi/strategic-student-program-software-development-intern-lcs-summer-2027/54A9EF5C3CF549B6A306594311D9F988/job",
-  "date_posted": "2026-12-13T17:07:42+00:00",
-  "date_found": "2026-12-13T17:50:17.010055+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Siemens Digital Industries Software",
-  "title": "Strategic Student Program Software Development Intern, Eda",
-  "location": "Burlington, MA",
-  "pay": null,
-  "tracks": [
-   "software"
-  ],
-  "url": "https://jobs.sw.siemens.com/burlington-ma/strategic-student-program-software-development-intern-summer-2027-eda/600D40AE68E34DE4859BE459C8A2CD0F/job",
-  "date_posted": "2026-12-13T17:07:42+00:00",
-  "date_found": "2026-12-13T17:50:17.010055+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Siemens Digital Industries Software",
-  "title": "Strategic Student Program Software Quality Assurance Intern, Ebs",
-  "location": "Huntsville, AL",
-  "pay": null,
-  "tracks": [
-   "software"
-  ],
-  "url": "https://jobs.sw.siemens.com/huntsville-al/strategic-student-program-software-quality-assurance-intern-summer-2027-ebs/A136C88AA5CE46D4AB8D54942DF6C9B5/job",
-  "date_posted": "2026-12-13T17:07:42+00:00",
-  "date_found": "2026-12-13T17:50:17.010055+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Siemens Digital Industries Software",
-  "title": "Strategic Student Program Software Development Intern, Lcs",
-  "location": "Troy, MI",
-  "pay": null,
-  "tracks": [
-   "software"
-  ],
-  "url": "https://jobs.sw.siemens.com/troy-mi/strategic-student-program-software-development-intern-lcs-summer-2027/3D30B96280204973AFE2EE4EBABE3F28/job",
-  "date_posted": "2026-12-13T17:07:42+00:00",
-  "date_found": "2026-12-13T17:50:17.010055+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Siemens Digital Industries Software",
-  "title": "Strategic Student Program Software Development Intern, Eda Hav",
-  "location": "Burlington, MA",
-  "pay": null,
-  "tracks": [
-   "software"
-  ],
-  "url": "https://jobs.sw.siemens.com/burlington-ma/strategic-student-program-software-development-intern-summer-2027-eda-hav/07FD71156C38495DB429D63087885DD2/job",
-  "date_posted": "2026-12-13T17:07:42+00:00",
-  "date_found": "2026-12-13T17:50:17.010055+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "United Imaging",
-  "title": "AI Engineer Intern",
-  "location": "Bellevue, WA",
-  "pay": null,
-  "tracks": [
-   "aiml"
-  ],
-  "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4730450?listingId=d527ad39-680d-45fa-9178-38a81898aec2",
-  "date_posted": "2026-12-13T02:49:23+00:00",
-  "date_found": "2026-12-13T17:50:17.010055+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
   "company": "Vizo Financial Corporate Credit Union",
   "title": "Software Development Intern",
   "location": "3 locations",
@@ -15979,22 +15965,6 @@
   "advanced_degree": false
  },
  {
-  "company": "WITF",
-  "title": "Data Analytics Intern",
-  "location": "Harrisburg, PA",
-  "pay": null,
-  "tracks": [
-   "aiml"
-  ],
-  "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4709683",
-  "date_posted": "2026-12-12T03:54:45+00:00",
-  "date_found": "2026-12-14T05:50:13.907894+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
   "company": "Tesla",
   "title": "Product Engineer Intern - Applications Engineering",
   "location": "Fremont, CA",
@@ -16006,6 +15976,22 @@
   "date_posted": "2026-12-12T02:49:43+00:00",
   "date_found": "2026-12-12T03:46:40.100000+00:00",
   "top_company": true,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "WITF",
+  "title": "Data Analytics Intern",
+  "location": "Harrisburg, PA",
+  "pay": null,
+  "tracks": [
+   "aiml"
+  ],
+  "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4709683",
+  "date_posted": "2026-12-12T00:59:39+00:00",
+  "date_found": "2026-12-14T05:50:13.907894+00:00",
+  "top_company": false,
   "no_sponsorship": false,
   "citizenship_required": false,
   "advanced_degree": false
@@ -19930,22 +19916,6 @@
   "advanced_degree": false
  },
  {
-  "company": "Philo Labs",
-  "title": "Member of Technical Staff Intern",
-  "location": "San Francisco, CA",
-  "pay": null,
-  "tracks": [
-   "aiml"
-  ],
-  "url": "https://jobs.ashbyhq.com/philolabs/1b8fea9c-5a1c-48af-b201-1fdd6c3f88a8",
-  "date_posted": "2026-12-08T00:00:00+00:00",
-  "date_found": "2026-12-16T11:47:28.695000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
   "company": "Marmon Holdings",
   "title": "ERP Data Reporting Intern",
   "location": "Chicago, IL",
@@ -22045,23 +22015,6 @@
   "date_posted": "2026-12-04T00:00:00+00:00",
   "date_found": "2026-12-04T07:15:52.947000+00:00",
   "top_company": true,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Sunday",
-  "title": "Robotics Systems Engineering Intern - Spring 2027",
-  "location": "Redwood City, CA",
-  "pay": "$35/hr",
-  "tracks": [
-   "software",
-   "hardware"
-  ],
-  "url": "https://jobs.ashbyhq.com/sunday/438e399c-2976-4897-b796-1f1daba2be50",
-  "date_posted": "2026-12-04T00:00:00+00:00",
-  "date_found": "2026-12-04T01:00:45.536000+00:00",
-  "top_company": false,
   "no_sponsorship": false,
   "citizenship_required": false,
   "advanced_degree": false
@@ -31481,22 +31434,6 @@
   "advanced_degree": false
  },
  {
-  "company": "Hudson River Trading",
-  "title": "Internship Program Manager",
-  "location": "New York, NY",
-  "pay": null,
-  "tracks": [
-   "product"
-  ],
-  "url": "https://www.hudsonrivertrading.com/careers/job/?gh_jid=8268234",
-  "date_posted": null,
-  "date_found": "2026-11-17T19:24:45.215000+00:00",
-  "top_company": true,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
   "company": "Anduril",
   "title": "2027 Machine Learning Engineer Intern",
   "location": "Santa Ana, CA",
@@ -34611,22 +34548,6 @@
   "no_sponsorship": false,
   "citizenship_required": false,
   "advanced_degree": false
- },
- {
-  "company": "Superlinear",
-  "title": "Student Research Assistant - Quantum Hardware",
-  "location": "Chicago, IL",
-  "pay": null,
-  "tracks": [
-   "hardware"
-  ],
-  "url": "https://jobs.ashbyhq.com/superlinear/a2277c69-4c9c-4786-bddc-b8f682473ffc/application?embed=true",
-  "date_posted": "2026-11-11T00:00:00+00:00",
-  "date_found": "2026-12-11T09:57:30.962683+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": true
  },
  {
   "company": "Hewlett Packard Enterprise",
@@ -44418,22 +44339,6 @@
   "advanced_degree": true
  },
  {
-  "company": "Meta",
-  "title": "Research Scientist Intern, FAIR – Multi-Agent Systems and Memory (PhD)",
-  "location": "2 locations",
-  "pay": null,
-  "tracks": [
-   "aiml"
-  ],
-  "url": "https://www.metacareers.com/jobs/2615214025585454",
-  "date_posted": null,
-  "date_found": "2026-10-22T17:34:51.482000+00:00",
-  "top_company": true,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": true
- },
- {
   "company": "Keysight Technologies",
   "title": "R&D IC Engineering Intern",
   "location": "Colorado Springs, CO",
@@ -46459,22 +46364,6 @@
   "no_sponsorship": false,
   "citizenship_required": false,
   "advanced_degree": false
- },
- {
-  "company": "Meta",
-  "title": "Research Scientist Intern, Multimodal Behavioral Modeling, Hearing Science (PhD)",
-  "location": "Redmond, WA",
-  "pay": null,
-  "tracks": [
-   "aiml"
-  ],
-  "url": "https://www.metacareers.com/jobs/1141752241867684",
-  "date_posted": null,
-  "date_found": "2026-10-16T15:34:18.750000+00:00",
-  "top_company": true,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": true
  },
  {
   "company": "ISO New England",
@@ -50389,22 +50278,6 @@
   "no_sponsorship": false,
   "citizenship_required": false,
   "advanced_degree": true
- },
- {
-  "company": "GenBio AI",
-  "title": "Research Scientist Intern, AI Molecular Design",
-  "location": "Palo Alto, CA",
-  "pay": "$8,000–$10,000/mo",
-  "tracks": [
-   "aiml"
-  ],
-  "url": "https://jobs.lever.co/genbio/7d0b5764-48ce-4d06-93d2-431742d35604",
-  "date_posted": "2026-10-08T15:54:03.521000+00:00",
-  "date_found": "2026-10-08T16:56:09.997000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
  },
  {
   "company": "SoloPulse",
@@ -60660,6 +60533,22 @@
   "advanced_degree": false
  },
  {
+  "company": "Waymo",
+  "title": "Software Engineer Intern - BS/MS",
+  "location": "SF",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://careers.withwaymo.com/jobs?gh_jid=8193731",
+  "date_posted": null,
+  "date_found": "2026-09-14T16:15:28+00:00",
+  "top_company": true,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
   "company": "TikTok",
   "title": "Client Solutions Manager Intern - GBS-LATAM",
   "location": "Miami, FL",
@@ -60687,22 +60576,6 @@
   "date_posted": null,
   "date_found": "2026-09-14T14:41:29+00:00",
   "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Robinhood",
-  "title": "Software Engineer Intern - Android - Summer 2027",
-  "location": "2 locations",
-  "pay": null,
-  "tracks": [
-   "software"
-  ],
-  "url": "https://boards.greenhouse.io/robinhood/jobs/8142961",
-  "date_posted": "2026-09-14T12:00:09+00:00",
-  "date_found": "2026-09-14T14:42:25+00:00",
-  "top_company": true,
   "no_sponsorship": false,
   "citizenship_required": false,
   "advanced_degree": false
@@ -72879,7 +72752,7 @@
  },
  {
   "company": "Netsmart",
-  "title": "Software Engineer Intern",
+  "title": "Software Engineer Intern (Summer 2027 Internship)",
   "location": "Overland Park, KS",
   "pay": null,
   "tracks": [
