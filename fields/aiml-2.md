@@ -2,7 +2,7 @@
 
 # 🤖 AI, ML and data internships
 
-All 1,575 open ai, ml and data internships, newest first, every link the company's own posting. Filter by city or keyword on [boardsweep.io](https://boardsweep.io/internships/aiml?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=field_aiml), or [get them by email, free](https://boardsweep.io/internships/aiml?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=field_aiml).
+All 1,574 open ai, ml and data internships, newest first, every link the company's own posting. Filter by city or keyword on [boardsweep.io](https://boardsweep.io/internships/aiml?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=field_aiml), or [get them by email, free](https://boardsweep.io/internships/aiml?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=field_aiml).
 
 Page 2 of 2: [1](aiml.md) · **2**
 
@@ -10,7 +10,6 @@ Page 2 of 2: [1](aiml.md) · **2**
 
 | Company | Role | Where and pay | Posted | &nbsp;Apply&nbsp; |
 | --- | --- | --- | --- | :---: |
-| <img src="https://boardsweep.io/api/logo?domain=microsoft.com" width="20" height="20" align="absmiddle">&nbsp; **Microsoft** | Research Intern - Extended Perception Interaction Cognition (EPIC) 🔥 | Redmond,&nbsp;WA<br><sub>-</sub> | Oct&nbsp;19 | <a href="https://apply.careers.microsoft.com/careers/job/1970393557043754"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=waymo.com" width="20" height="20" align="absmiddle">&nbsp; **Waymo** | 2027 Summer Intern, PhD, Research, VLM Harnesses for AV Planning 🔥 🎓 | Mountain View, CA<br><sub>$85/hr</sub> | Oct&nbsp;19<br><sub>⚡&nbsp;3m</sub> | <a href="https://careers.withwaymo.com/jobs?gh_jid=8301854"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | ↳ | 2027 Summer Intern, PhD, Machine Learning - Simulation &amp; Closed-Loop Training 🔥 🎓 | Mountain View, CA<br><sub>$85/hr</sub> | Oct&nbsp;19<br><sub>⚡&nbsp;4m</sub> | <a href="https://careers.withwaymo.com/jobs?gh_jid=8283558"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=legendbiotech.com" width="20" height="20" align="absmiddle">&nbsp; **Legend&nbsp;Biotech** | Data Intern | Bridgewater,&nbsp;NJ<br><sub>-</sub> | Oct&nbsp;19<br><sub>⚡&nbsp;31m</sub> | <a href="https://job-boards.greenhouse.io/legendcareers/jobs/4745118005"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
@@ -316,7 +315,6 @@ Page 2 of 2: [1](aiml.md) · **2**
 | ↳ | Data Scientist Intern | 3&nbsp;locations<br><sub>-</sub> | Sep&nbsp;9 | <a href="https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32081"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | ↳ | Summer Associate Intern - Business Intelligence &amp; Data Analytics | 3&nbsp;locations<br><sub>-</sub> | Sep&nbsp;9 | <a href="https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32107"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=coinbase.com" width="20" height="20" align="absmiddle">&nbsp; **Coinbase** | People Analytics Intern 🔥 | NYC<br><sub>$40/hr</sub> | Sep&nbsp;9 | <a href="https://boards.greenhouse.io/embed/job_app?token=8175517"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
-| ↳ | Analytics Engineer Intern 🔥 | SF<br><sub>$50/hr</sub> | Sep&nbsp;9 | <a href="https://boards.greenhouse.io/embed/job_app?token=8175471"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=graco.com" width="20" height="20" align="absmiddle">&nbsp; **Graco** | AI Engineer Intern | Dayton,&nbsp;MN<br><sub>$21–&#8288;$28/hr</sub> | Sep&nbsp;9 | <a href="https://graco.wd501.myworkdayjobs.com/Graco_Careers/job/Dayton-Minnesota-USA-French-Lake/AI-intern_R0023512"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=flagshippioneering.com" width="20" height="20" align="absmiddle">&nbsp; **Flagship Pioneering** | Data Science Co-op - Embedded Science Team | Cambridge,&nbsp;MA<br><sub>$25–&#8288;$35/hr</sub> | Sep&nbsp;8 | <a href="https://job-boards.greenhouse.io/fspco-op012325/jobs/8783960002"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=aramcoamericas.com" width="20" height="20" align="absmiddle">&nbsp; **Aramco&nbsp;Americas** | AI/ML Engineering Intern - Summer Student Program | Houston,&nbsp;TX<br><sub>-</sub> | Sep&nbsp;8 | <a href="https://aramcoservices.applytojob.com/apply/MdhantU1bV/Information-Technology-2027-Summer-Student-Program"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
