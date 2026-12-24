@@ -2,12 +2,13 @@
 
 # 🎨 Design internships
 
-All 47 open design internships, newest first, every link the company's own posting. Filter by city or keyword on [boardsweep.io](https://boardsweep.io/internships/design?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=field_design), or [get them by email, free](https://boardsweep.io/internships/design?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=field_design).
+All 48 open design internships, newest first, every link the company's own posting. Filter by city or keyword on [boardsweep.io](https://boardsweep.io/internships/design?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=field_design), or [get them by email, free](https://boardsweep.io/internships/design?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=field_design).
 
 <sub>🔥 Top company &nbsp; ✨ Not on the other public lists &nbsp; ⚡ Minutes from posting to us &nbsp; 🛂 No visa sponsorship &nbsp; 🇺🇸 U.S. citizenship required &nbsp; 🎓 Advanced degree required</sub>
 
 | Company | Role | Where and pay | Posted | &nbsp;Apply&nbsp; |
 | --- | --- | --- | --- | :---: |
+| **CYLNDR&nbsp;Studios** | CYLNDR Studios Internship - Jr. Designer ✨ 🛂 | New&nbsp;York,&nbsp;NY<br><sub>-</sub> | Dec&nbsp;22 | <a href="https://job-boards.greenhouse.io/cylndrstudios/jobs/8510099"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=craneco.com" width="20" height="20" align="absmiddle">&nbsp; **Crane** | Mechanical Designer Intern ✨ | Lynnwood,&nbsp;WA<br><sub>$26–&#8288;$31/hr</sub> | Dec&nbsp;22 | <a href="https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Mechanical-Designer-Intern_JR103191"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=kontoorbrands.com" width="20" height="20" align="absmiddle">&nbsp; **Kontoor&nbsp;Brands** | Summer Intern - Wrangler Women&#x27;s Design ✨ | Greensboro,&nbsp;NC<br><sub>-</sub> | Dec&nbsp;22 | <a href="https://kbi.wd5.myworkdayjobs.com/Kontoor/job/Greensboro-NC/Summer-Intern---Wrangler-Women-s-Design_R-20261218-0008"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | **EPEJ** | Design Assistant Intern ✨ | Salt Lake City, UT<br><sub>-</sub> | Dec&nbsp;22 | <a href="https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/379802"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |

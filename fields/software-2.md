@@ -2,7 +2,7 @@
 
 # 💻 Software engineering internships
 
-All 1,757 open software engineering internships, newest first, every link the company's own posting. Filter by city or keyword on [boardsweep.io](https://boardsweep.io/internships/software?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=field_software), or [get them by email, free](https://boardsweep.io/internships/software?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=field_software).
+All 1,755 open software engineering internships, newest first, every link the company's own posting. Filter by city or keyword on [boardsweep.io](https://boardsweep.io/internships/software?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=field_software), or [get them by email, free](https://boardsweep.io/internships/software?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=field_software).
 
 Page 2 of 2: [1](software.md) · **2**
 
@@ -10,8 +10,6 @@ Page 2 of 2: [1](software.md) · **2**
 
 | Company | Role | Where and pay | Posted | &nbsp;Apply&nbsp; |
 | --- | --- | --- | --- | :---: |
-| <img src="https://boardsweep.io/api/logo?domain=nintendo.com" width="20" height="20" align="absmiddle">&nbsp; **Nintendo** | Intern - Software Engineer, CPU Debugger (NTD) | Redmond,&nbsp;WA<br><sub>$45/hr</sub> | Oct&nbsp;28<br><sub>⚡&nbsp;34m</sub> | <a href="https://careers.nintendo.com/?gh_jid=4471972009"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
-| <img src="https://boardsweep.io/api/logo?domain=gardacapitalpartners.com" width="20" height="20" align="absmiddle">&nbsp; **Garda Capital Partners** | Software Engineer Intern (C#) | Wayzata,&nbsp;MN<br><sub>$45/hr</sub> | Oct&nbsp;28 | <a href="https://job-boards.greenhouse.io/gardacp/jobs/6238021004"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=subtotal.com" width="20" height="20" align="absmiddle">&nbsp; **Subtotal** | Software Engineering Intern | -<br><sub>$20–&#8288;$30/hr</sub> | Oct&nbsp;28 | <a href="https://jobs.ashbyhq.com/subtotal/3891929c-0ee6-46ea-a833-4efba2862801"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=paccar.com" width="20" height="20" align="absmiddle">&nbsp; **PACCAR** | Data Engineer Intern | - | Oct&nbsp;28 | <a href="https://career5.successfactors.eu/career?career_ns=job_listing&amp;company=paccarinc&amp;career_job_req_id=73733"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | **RosaicLabs** | Software Engineering Intern | 2&nbsp;locations<br><sub>$30–&#8288;$55/hr</sub> | Oct&nbsp;28<br><sub>⚡&nbsp;&lt;1m</sub> | <a href="https://jobs.lever.co/rosaiclabs/740b53d3-dd36-41fb-b49c-ab7f97505aa8/apply"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
@@ -675,7 +673,6 @@ Page 2 of 2: [1](software.md) · **2**
 | ↳ | Software Engineer Intern - AI Infrastructure Compute 🔥 | San&nbsp;Jose,&nbsp;CA<br><sub>$45/hr</sub> | Aug&nbsp;3 | <a href="https://jobs.bytedance.com/en/position/7667377525182662965/detail"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | ↳ | Research Scientist Intern - Distributed NoSQL Database Systems 🔥 | San&nbsp;Jose,&nbsp;CA<br><sub>$60/hr</sub> | Aug&nbsp;3 | <a href="https://jobs.bytedance.com/en/position/7668371003554138421/detail"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | ↳ | Software Engineer Intern 🔥 | Seattle,&nbsp;WA<br><sub>$42.75/hr</sub> | Aug&nbsp;3 | <a href="https://jobs.bytedance.com/en/position/7668373268886161669/detail"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
-| <img src="https://boardsweep.io/api/logo?domain=prospectequities.com" width="20" height="20" align="absmiddle">&nbsp; **Prospect&nbsp;Equities** | Backend / Frontend Developer Intern | Chicago,&nbsp;IL<br><sub>-</sub> | Aug&nbsp;3 | <a href="https://prospectequities.applytojob.com/apply/XTbzSAcNtg/Backend-Frontend-Developer-Intern"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=neboagency.com" width="20" height="20" align="absmiddle">&nbsp; **Nebo** | Web Development Intern | Atlanta,&nbsp;GA<br><sub>-</sub> | Aug&nbsp;3 | <a href="https://neboagency.applytojob.com/apply/AFMqe9Jb7b/Web-Development-Intern"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | ↳ | Front-End Engineer Intern | Atlanta,&nbsp;GA<br><sub>-</sub> | Aug&nbsp;3 | <a href="https://neboagency.applytojob.com/apply/TtGKnP4ODV/FrontEnd-Engineering-Intern"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | ↳ | Back-End Engineer Intern | Atlanta,&nbsp;GA<br><sub>-</sub> | Aug&nbsp;3 | <a href="https://neboagency.applytojob.com/apply/VhgOaS6Nx3/BackEnd-Engineering-Intern"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |

@@ -2,7 +2,7 @@
 
 # 🤖 AI, ML and data internships
 
-All 1,574 open ai, ml and data internships, newest first, every link the company's own posting. Filter by city or keyword on [boardsweep.io](https://boardsweep.io/internships/aiml?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=field_aiml), or [get them by email, free](https://boardsweep.io/internships/aiml?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=field_aiml).
+All 1,573 open ai, ml and data internships, newest first, every link the company's own posting. Filter by city or keyword on [boardsweep.io](https://boardsweep.io/internships/aiml?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=field_aiml), or [get them by email, free](https://boardsweep.io/internships/aiml?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=field_aiml).
 
 Page 2 of 2: [1](aiml.md) · **2**
 
@@ -10,8 +10,7 @@ Page 2 of 2: [1](aiml.md) · **2**
 
 | Company | Role | Where and pay | Posted | &nbsp;Apply&nbsp; |
 | --- | --- | --- | --- | :---: |
-| <img src="https://boardsweep.io/api/logo?domain=waymo.com" width="20" height="20" align="absmiddle">&nbsp; **Waymo** | 2027 Summer Intern, PhD, Research, VLM Harnesses for AV Planning 🔥 🎓 | Mountain View, CA<br><sub>$85/hr</sub> | Oct&nbsp;19<br><sub>⚡&nbsp;3m</sub> | <a href="https://careers.withwaymo.com/jobs?gh_jid=8301854"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
-| ↳ | 2027 Summer Intern, PhD, Machine Learning - Simulation &amp; Closed-Loop Training 🔥 🎓 | Mountain View, CA<br><sub>$85/hr</sub> | Oct&nbsp;19<br><sub>⚡&nbsp;4m</sub> | <a href="https://careers.withwaymo.com/jobs?gh_jid=8283558"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
+| <img src="https://boardsweep.io/api/logo?domain=waymo.com" width="20" height="20" align="absmiddle">&nbsp; **Waymo** | 2027 Summer Intern, PhD, Machine Learning - Simulation &amp; Closed-Loop Training 🔥 🎓 | Mountain View, CA<br><sub>$85/hr</sub> | Oct&nbsp;19<br><sub>⚡&nbsp;4m</sub> | <a href="https://careers.withwaymo.com/jobs?gh_jid=8283558"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=legendbiotech.com" width="20" height="20" align="absmiddle">&nbsp; **Legend&nbsp;Biotech** | Data Intern | Bridgewater,&nbsp;NJ<br><sub>-</sub> | Oct&nbsp;19<br><sub>⚡&nbsp;31m</sub> | <a href="https://job-boards.greenhouse.io/legendcareers/jobs/4745118005"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=allenai.org" width="20" height="20" align="absmiddle">&nbsp; **The Allen Institute for Artificial Intelligence** | Research Internship, Robotics 🎓 | Seattle,&nbsp;WA<br><sub>$94,320/yr</sub> | Oct&nbsp;19<br><sub>⚡&nbsp;35m</sub> | <a href="https://job-boards.greenhouse.io/thealleninstitute/jobs/8293641"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | ↳ | Research Internship, AI for Science | Seattle,&nbsp;WA<br><sub>$94,320/yr</sub> | Oct&nbsp;19<br><sub>⚡&nbsp;35m</sub> | <a href="https://job-boards.greenhouse.io/thealleninstitute/jobs/8293615"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
