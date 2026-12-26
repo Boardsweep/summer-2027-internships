@@ -2,12 +2,13 @@
 
 # 🛡️ Security internships
 
-All 49 open security internships, newest first, every link the company's own posting. Filter by city or keyword on [boardsweep.io](https://boardsweep.io/internships/security?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=field_security), or [get them by email, free](https://boardsweep.io/internships/security?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=field_security).
+All 50 open security internships, newest first, every link the company's own posting. Filter by city or keyword on [boardsweep.io](https://boardsweep.io/internships/security?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=field_security), or [get them by email, free](https://boardsweep.io/internships/security?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=field_security).
 
 <sub>🔥 Top company &nbsp; ✨ Not on the other public lists &nbsp; ⚡ Minutes from posting to us &nbsp; 🛂 No visa sponsorship &nbsp; 🇺🇸 U.S. citizenship required &nbsp; 🎓 Advanced degree required</sub>
 
 | Company | Role | Where and pay | Posted | &nbsp;Apply&nbsp; |
 | --- | --- | --- | --- | :---: |
+| <img src="https://boardsweep.io/api/logo?domain=cityofnewyork.us" width="20" height="20" align="absmiddle">&nbsp; **City&nbsp;of&nbsp;New&nbsp;York** | Digital Forensics Aide ✨ | New&nbsp;York<br><sub>-</sub> | Dec&nbsp;25 | <a href="https://jobs.smartrecruiters.com/CityOfNewYork/3743990017624046"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=fanniemae.com" width="20" height="20" align="absmiddle">&nbsp; **Fannie&nbsp;Mae** | Enterprise - Cybersecurity Program - Intern ✨ 🛂 | Reston,&nbsp;VA<br><sub>$41.50/hr</sub> | Dec&nbsp;24 | <a href="https://fanniemae.wd1.myworkdayjobs.com/FannieMaeCareers/job/Reston-VA/Enterprise---Cybersecurity-Program---Intern_JR2812-1"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=summitcreditunion.com" width="20" height="20" align="absmiddle">&nbsp; **Summit Credit Union** | Summer 2027 - Information Secruity Internship ✨ | Cottage Grove, WI<br><sub>-</sub> | Dec&nbsp;24 | <a href="https://recruiting.ultipro.com/SUM1007SUMCU/JobBoard/e30746ba-96e7-4dbb-8472-b4993f78eb75/OpportunityDetail?opportunityId=546c6c25-ecda-4222-bf6e-e4f919e298d7"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | **Gh** | Security Intern ✨ | Palo&nbsp;Alto,&nbsp;CA<br><sub>-</sub> | Dec&nbsp;24 | <a href="https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Security-Intern_R-101713-2"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
