@@ -2,7 +2,7 @@
 
 # 🤖 AI, ML and data internships
 
-All 1,572 open ai, ml and data internships, newest first, every link the company's own posting. Filter by city or keyword on [boardsweep.io](https://boardsweep.io/internships/aiml?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=field_aiml), or [get them by email, free](https://boardsweep.io/internships/aiml?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=field_aiml).
+All 1,567 open ai, ml and data internships, newest first, every link the company's own posting. Filter by city or keyword on [boardsweep.io](https://boardsweep.io/internships/aiml?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=field_aiml), or [get them by email, free](https://boardsweep.io/internships/aiml?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=field_aiml).
 
 Page 2 of 2: [1](aiml.md) · **2**
 
@@ -10,10 +10,6 @@ Page 2 of 2: [1](aiml.md) · **2**
 
 | Company | Role | Where and pay | Posted | &nbsp;Apply&nbsp; |
 | --- | --- | --- | --- | :---: |
-| <img src="https://boardsweep.io/api/logo?domain=jpmorganchase.com" width="20" height="20" align="absmiddle">&nbsp; **JPMorgan&nbsp;Chase** | 2027 Machine Learning Center of Excellence (NLP) - Summer Associate 🔥 | New&nbsp;York,&nbsp;NY<br><sub>-</sub> | Oct&nbsp;20 | <a href="https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210801790"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
-| <img src="https://boardsweep.io/api/logo?domain=microsoft.com" width="20" height="20" align="absmiddle">&nbsp; **Microsoft** | Research Intern - Algorithms Group - Generative Modeling 🔥 | Redmond,&nbsp;WA<br><sub>-</sub> | Oct&nbsp;19 | <a href="https://apply.careers.microsoft.com/careers/job/1970393557043740"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
-| <img src="https://boardsweep.io/api/logo?domain=meta.com" width="20" height="20" align="absmiddle">&nbsp; **Meta** | Research Scientist Intern, Smart Glasses in Wearables AI (PhD) 🔥 🎓 | 2&nbsp;locations<br><sub>-</sub> | Oct&nbsp;19 | <a href="https://www.metacareers.com/jobs/1584033410435097"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
-| <img src="https://boardsweep.io/api/logo?domain=microsoft.com" width="20" height="20" align="absmiddle">&nbsp; **Microsoft** | Research Intern - Extended Perception Interaction Cognition (EPIC) 🔥 | Redmond,&nbsp;WA<br><sub>-</sub> | Oct&nbsp;19 | <a href="https://apply.careers.microsoft.com/careers/job/1970393557043754"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=waymo.com" width="20" height="20" align="absmiddle">&nbsp; **Waymo** | 2027 Summer Intern, PhD, Research, VLM Harnesses for AV Planning 🔥 🎓 | Mountain View, CA<br><sub>$85/hr</sub> | Oct&nbsp;19<br><sub>⚡&nbsp;3m</sub> | <a href="https://careers.withwaymo.com/jobs?gh_jid=8301854"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | ↳ | 2027 Summer Intern, PhD, Machine Learning - Simulation &amp; Closed-Loop Training 🔥 🎓 | Mountain View, CA<br><sub>$85/hr</sub> | Oct&nbsp;19<br><sub>⚡&nbsp;4m</sub> | <a href="https://careers.withwaymo.com/jobs?gh_jid=8283558"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=legendbiotech.com" width="20" height="20" align="absmiddle">&nbsp; **Legend&nbsp;Biotech** | Data Intern | Bridgewater,&nbsp;NJ<br><sub>-</sub> | Oct&nbsp;19<br><sub>⚡&nbsp;31m</sub> | <a href="https://job-boards.greenhouse.io/legendcareers/jobs/4745118005"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
