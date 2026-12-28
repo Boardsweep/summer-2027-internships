@@ -2,12 +2,14 @@
 
 # 📱 Product internships
 
-All 273 open product internships, newest first, every link the company's own posting. Filter by city or keyword on [boardsweep.io](https://boardsweep.io/internships/product?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=field_product), or [get them by email, free](https://boardsweep.io/internships/product?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=field_product).
+All 275 open product internships, newest first, every link the company's own posting. Filter by city or keyword on [boardsweep.io](https://boardsweep.io/internships/product?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=field_product), or [get them by email, free](https://boardsweep.io/internships/product?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=field_product).
 
 <sub>🔥 Top company &nbsp; ✨ Not on the other public lists &nbsp; ⚡ Minutes from posting to us &nbsp; 🛂 No visa sponsorship &nbsp; 🇺🇸 U.S. citizenship required &nbsp; 🎓 Advanced degree required</sub>
 
 | Company | Role | Where and pay | Posted | &nbsp;Apply&nbsp; |
 | --- | --- | --- | --- | :---: |
+| **CLEAR** | Product Intern, Travel ✨ | New&nbsp;York,&nbsp;NY<br><sub>$45/hr</sub> | Dec&nbsp;27<br><sub>⚡&nbsp;36m</sub> | <a href="https://job-boards.greenhouse.io/clear/jobs/8507148"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
+| ↳ | Product Intern, C1 ✨ | New&nbsp;York,&nbsp;NY<br><sub>$45/hr</sub> | Dec&nbsp;27<br><sub>⚡&nbsp;37m</sub> | <a href="https://job-boards.greenhouse.io/clear/jobs/8507034"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | **American Society of Anesthesiologists** | Quality Summer Intern - Product Management | Schaumburg,&nbsp;IL<br><sub>-</sub> | Dec&nbsp;26 | <a href="https://recruiting2.ultipro.com/AME1090ASAN/JobBoard/79dc62ee-25a8-40d7-92fe-8327b8e4afb5/OpportunityDetail?opportunityId=3f0bd9f2-b137-40f6-bc6e-5fe764e75acf"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=boatsgroup.com" width="20" height="20" align="absmiddle">&nbsp; **Boats&nbsp;Group** | Product Manager Intern | Miami,&nbsp;FL<br><sub>$20/hr</sub> | Dec&nbsp;26 | <a href="https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c66dfbaf1f016dff831d910369&amp;id=8a78859fa2397f4601a25727c75015af"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | **New York Power Authority** | Product Development Intern | White&nbsp;Plains,&nbsp;NY<br><sub>$18/hr</sub> | Dec&nbsp;26 | <a href="https://careers.nypa.gov/job/White-Plains-Product-Development-Intern-NY-10601/1448790900/?ats=successfactors"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |

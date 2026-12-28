@@ -2,12 +2,13 @@
 
 # 🛡️ Security internships
 
-All 47 open security internships, newest first, every link the company's own posting. Filter by city or keyword on [boardsweep.io](https://boardsweep.io/internships/security?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=field_security), or [get them by email, free](https://boardsweep.io/internships/security?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=field_security).
+All 48 open security internships, newest first, every link the company's own posting. Filter by city or keyword on [boardsweep.io](https://boardsweep.io/internships/security?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=field_security), or [get them by email, free](https://boardsweep.io/internships/security?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=field_security).
 
 <sub>🔥 Top company &nbsp; ✨ Not on the other public lists &nbsp; ⚡ Minutes from posting to us &nbsp; 🛂 No visa sponsorship &nbsp; 🇺🇸 U.S. citizenship required &nbsp; 🎓 Advanced degree required</sub>
 
 | Company | Role | Where and pay | Posted | &nbsp;Apply&nbsp; |
 | --- | --- | --- | --- | :---: |
+| **CLEAR** | Brand Protection &amp; Security Intelligence Intern | New&nbsp;York,&nbsp;NY<br><sub>$45/hr</sub> | Dec&nbsp;27<br><sub>⚡&nbsp;32m</sub> | <a href="https://job-boards.greenhouse.io/clear/jobs/8506274"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=cityofnewyork.us" width="20" height="20" align="absmiddle">&nbsp; **City&nbsp;of&nbsp;New&nbsp;York** | Digital Forensics Aide ✨ | New&nbsp;York<br><sub>-</sub> | Dec&nbsp;25 | <a href="https://jobs.smartrecruiters.com/CityOfNewYork/3743990017624046"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=hii.com" width="20" height="20" align="absmiddle">&nbsp; **Huntington Ingalls Industries** | F-22/35 Variable Air Threat Simulator (VATS) (SkillBridge Intern) - 26101 ✨ 🛂 | Nellis AFB, NV, NV<br><sub>-</sub> | Dec&nbsp;25 | <a href="https://jobs.hii-tsd.com/job/Nellis-AFB%2C-NV-F-2235-Variable-Air-Threat-Simulator-%28VATS%29-%28SkillBridge-Intern%29-26101-Neva/1343129000/"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | **Mativ&nbsp;Holdings** | Cybersecurity Intern ✨ | Alpharetta,&nbsp;GA<br><sub>-</sub> | Dec&nbsp;25 | <a href="https://careers.mativ.com/job/Alpharetta-Cybersecurity-Intern-GA-30009/1444576000/"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |

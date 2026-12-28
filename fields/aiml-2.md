@@ -2,7 +2,7 @@
 
 # 🤖 AI, ML and data internships
 
-All 1,621 open ai, ml and data internships, newest first, every link the company's own posting. Filter by city or keyword on [boardsweep.io](https://boardsweep.io/internships/aiml?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=field_aiml), or [get them by email, free](https://boardsweep.io/internships/aiml?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=field_aiml).
+All 1,622 open ai, ml and data internships, newest first, every link the company's own posting. Filter by city or keyword on [boardsweep.io](https://boardsweep.io/internships/aiml?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=field_aiml), or [get them by email, free](https://boardsweep.io/internships/aiml?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=field_aiml).
 
 Page 2 of 2: [1](aiml.md) · **2**
 
@@ -10,6 +10,7 @@ Page 2 of 2: [1](aiml.md) · **2**
 
 | Company | Role | Where and pay | Posted | &nbsp;Apply&nbsp; |
 | --- | --- | --- | --- | :---: |
+| <img src="https://boardsweep.io/api/logo?domain=docusign.com" width="20" height="20" align="absmiddle">&nbsp; **DocuSign** | Agentic AI Engineer Intern 🛂 | San Francisco, CA<br><sub>$34–&#8288;$44/hr</sub> | Oct&nbsp;23 | <a href="http://careers.docusign.com/careers-home/jobs/30587?lang=en-us"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=bosch.com" width="20" height="20" align="absmiddle">&nbsp; **Robert Bosch Venture Capital** | Agentic AI R&amp;D Intern | Sunnyvale<br><sub>$53–&#8288;$70/hr</sub> | Oct&nbsp;23 | <a href="https://jobs.smartrecruiters.com/BoschGroup/744000157483412"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=amazon.com" width="20" height="20" align="absmiddle">&nbsp; **Amazon** | PhD Economics Intern - Reduced Form Causal Inference 🔥 🎓 | 4&nbsp;locations<br><sub>-</sub> | Oct&nbsp;23 | <a href="https://amazon.jobs/en/jobs/10564111/phd-economics-intern-reduced-form-causal-inference-summer-2027"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | ↳ | Applied Scientist Intern - Automated Reasoning 🔥 | Seattle,&nbsp;WA<br><sub>-</sub> | Oct&nbsp;23 | <a href="https://amazon.jobs/en/jobs/10552930/2027-applied-science-internship-automated-reasoning-united-states-phd-student-science-recruiting-automated-reasoning"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |

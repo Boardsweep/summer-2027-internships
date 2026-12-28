@@ -1,5 +1,135 @@
 [
  {
+  "company": "CLEAR - Corporate",
+  "title": "Engineering Intern",
+  "location": "New York, NY",
+  "pay": "$50/hr",
+  "tracks": [
+   "software"
+  ],
+  "url": "https://job-boards.greenhouse.io/clear/jobs/8501848",
+  "date_posted": "2026-12-27T04:17:15+00:00",
+  "date_found": "2026-12-27T04:53:42.155000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "CLEAR",
+  "title": "Product Intern, Travel",
+  "location": "New York, NY",
+  "pay": "$45/hr",
+  "tracks": [
+   "product"
+  ],
+  "url": "https://job-boards.greenhouse.io/clear/jobs/8507148",
+  "date_posted": "2026-12-27T04:14:07+00:00",
+  "date_found": "2026-12-27T04:50:18.300614+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "CLEAR",
+  "title": "Product Intern, C1",
+  "location": "New York, NY",
+  "pay": "$45/hr",
+  "tracks": [
+   "product"
+  ],
+  "url": "https://job-boards.greenhouse.io/clear/jobs/8507034",
+  "date_posted": "2026-12-27T04:13:31+00:00",
+  "date_found": "2026-12-27T04:50:18.300614+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "CLEAR",
+  "title": "Brand Protection & Security Intelligence Intern",
+  "location": "New York, NY",
+  "pay": "$45/hr",
+  "tracks": [
+   "security"
+  ],
+  "url": "https://job-boards.greenhouse.io/clear/jobs/8506274",
+  "date_posted": "2026-12-27T02:18:10+00:00",
+  "date_found": "2026-12-27T02:50:12.980941+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "CLEAR",
+  "title": "Conversational AI & Member Experience Intern",
+  "location": "New York, NY",
+  "pay": "$26/hr",
+  "tracks": [
+   "aiml",
+   "software"
+  ],
+  "url": "https://job-boards.greenhouse.io/clear/jobs/8507036",
+  "date_posted": "2026-12-27T02:17:53+00:00",
+  "date_found": "2026-12-27T02:50:12.980941+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "ACS Technologies",
+  "title": "Software Engineer Intern",
+  "location": "2 locations",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7882605a4a9832015a4dfb52683116&id=8a7882325a6efe9e015a7095cdf75ca3",
+  "date_posted": "2026-12-26T23:42:12+00:00",
+  "date_found": "2026-12-27T01:50:11.266917+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Advanced Assembly Products",
+  "title": "AI & Automation Engineer Intern",
+  "location": "Van Buren Twp, MI",
+  "pay": "$20/hr",
+  "tracks": [
+   "software",
+   "aiml"
+  ],
+  "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d094b427e80194b8fbcc3700f9&id=8a78879e9fd3ba5c019fd7b302796812",
+  "date_posted": "2026-12-26T23:10:17+00:00",
+  "date_found": "2026-12-27T01:50:11.266917+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Fishbeck",
+  "title": "Data Science and AI/Machine Learning Intern",
+  "location": "Grand Rapids, MI",
+  "pay": null,
+  "tracks": [
+   "aiml"
+  ],
+  "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7882675847984a01586a96a318115f&id=8a7887a8a0abfc8001a0b5c434900421",
+  "date_posted": "2026-12-26T23:08:32+00:00",
+  "date_found": "2026-12-27T01:50:11.266917+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
   "company": "AAR",
   "title": "Product Line Intern - Electronics",
   "location": "Chicago, IL",
@@ -7750,6 +7880,22 @@
   "advanced_degree": false
  },
  {
+  "company": "Village of Hoffman Estates",
+  "title": "Spatial Technology Intern",
+  "location": "Hoffman Estates, IL",
+  "pay": "$18–$20/hr",
+  "tracks": [
+   "software"
+  ],
+  "url": "https://www.governmentjobs.com/careers/hoffmanestates/jobs/5589424-0",
+  "date_posted": "2026-12-22T06:00:00+00:00",
+  "date_found": "2026-12-27T00:54:54.479000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
   "company": "Intuitive Machines",
   "title": "Intern, Structures Manufacturing Engineering",
   "location": "Mountain View, CA",
@@ -11345,22 +11491,6 @@
   "advanced_degree": true
  },
  {
-  "company": "Jack Henry",
-  "title": "HR Business Technology & AI Innovation Intern (Summer 2027)",
-  "location": "",
-  "pay": null,
-  "tracks": [
-   "aiml"
-  ],
-  "url": "https://jackhenry.avature.net/careers/JobDetail/17671",
-  "date_posted": null,
-  "date_found": "2026-12-20T00:53:48.386000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
   "company": "DwyerOmega",
   "title": "Applied AI Intern",
   "location": "Remote in USA",
@@ -11583,22 +11713,6 @@
   "date_posted": "2026-12-19T10:13:22+00:00",
   "date_found": "2026-12-19T10:54:12.454000+00:00",
   "top_company": true,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Advanced Energy",
-  "title": "Intern - Electrical Engineer, Undergraduate",
-  "location": "Eden Prairie, MN",
-  "pay": "$22–$28/hr",
-  "tracks": [
-   "hardware"
-  ],
-  "url": "https://jobs.advanced-energy.com/job/Eden-Prairie-Intern-Electrical-Engineer%2C-Undergraduate-MN-55344/1432966800/",
-  "date_posted": "2026-12-19T08:00:00+00:00",
-  "date_found": "2026-12-19T23:50:05.407461+00:00",
-  "top_company": false,
   "no_sponsorship": false,
   "citizenship_required": false,
   "advanced_degree": false
@@ -35684,22 +35798,6 @@
   "advanced_degree": false
  },
  {
-  "company": "Samsara",
-  "title": "Electrical Engineering Co-Op",
-  "location": "San Francisco - SF9",
-  "pay": "$35–$58/hr",
-  "tracks": [
-   "hardware"
-  ],
-  "url": "https://www.samsara.com/company/careers/roles/8226608?gh_jid=8226608",
-  "date_posted": "2026-11-10T20:15:35+00:00",
-  "date_found": "2026-11-10T20:19:46.999000+00:00",
-  "top_company": true,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
   "company": "Arista Networks",
   "title": "Data Analytics Intern",
   "location": "Austin",
@@ -37369,22 +37467,6 @@
   "url": "https://jobs.lever.co/tri/e1ed2b1f-d345-4e7c-b963-76195369538d",
   "date_posted": "2026-11-06T14:17:41.374000+00:00",
   "date_found": "2026-11-06T14:25:39.940000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Galaxy Digital",
-  "title": "2027 Risk Intern - NYC",
-  "location": "New York",
-  "pay": "$55/hr",
-  "tracks": [
-   "quant"
-  ],
-  "url": "https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6250062004",
-  "date_posted": "2026-11-06T14:16:29+00:00",
-  "date_found": "2026-11-06T14:28:47.476000+00:00",
   "top_company": false,
   "no_sponsorship": false,
   "citizenship_required": false,
@@ -63294,22 +63376,6 @@
   "url": "https://jobs.lever.co/hermeus/643fd7b7-9015-43a1-aa2b-a54f117b403c",
   "date_posted": "2026-09-01T15:46:08.009000+00:00",
   "date_found": "2026-11-09T05:50:16.482454+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Stoke Space",
-  "title": "Software Intern",
-  "location": "Kent, WA",
-  "pay": null,
-  "tracks": [
-   "software"
-  ],
-  "url": "https://stokespace.com/careers/current-openings?gh_jid=6176786004",
-  "date_posted": null,
-  "date_found": "2026-09-01T15:42:19+00:00",
   "top_company": false,
   "no_sponsorship": false,
   "citizenship_required": false,
