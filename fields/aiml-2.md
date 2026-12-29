@@ -2,7 +2,7 @@
 
 # 🤖 AI, ML and data internships
 
-All 1,661 open ai, ml and data internships, newest first, every link the company's own posting. Filter by city or keyword on [boardsweep.io](https://boardsweep.io/internships/aiml?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=field_aiml), or [get them by email, free](https://boardsweep.io/internships/aiml?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=field_aiml).
+All 1,664 open ai, ml and data internships, newest first, every link the company's own posting. Filter by city or keyword on [boardsweep.io](https://boardsweep.io/internships/aiml?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=field_aiml), or [get them by email, free](https://boardsweep.io/internships/aiml?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=field_aiml).
 
 Page 2 of 2: [1](aiml.md) · **2**
 
@@ -10,7 +10,11 @@ Page 2 of 2: [1](aiml.md) · **2**
 
 | Company | Role | Where and pay | Posted | &nbsp;Apply&nbsp; |
 | --- | --- | --- | --- | :---: |
-| <img src="https://boardsweep.io/api/logo?domain=meta.com" width="20" height="20" align="absmiddle">&nbsp; **Meta** | Research Scientist Intern, AI Research - Speech &amp; Audio (PhD) 🔥 🎓 | 2&nbsp;locations<br><sub>-</sub> | Oct&nbsp;27 | <a href="https://www.metacareers.com/jobs/1567168005156007"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
+| <img src="https://boardsweep.io/api/logo?domain=cfs.energy" width="20" height="20" align="absmiddle">&nbsp; **Commonwealth Fusion Systems** | Intern - Plasma Physics - Summer 2027 | Devens,&nbsp;MA<br><sub>$25–&#8288;$38/hr</sub> | Oct&nbsp;27<br><sub>⚡&nbsp;47m</sub> | <a href="https://jobs.lever.co/cfsenergy/32987ab7-59ed-4364-a012-91cbece8877a"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
+| **Hive Financial Systems** | Analytics Internship 2027 | Atlanta,&nbsp;GA<br><sub>-</sub> | Oct&nbsp;27<br><sub>⚡&nbsp;32m</sub> | <a href="https://job-boards.greenhouse.io/hivefinancialsystems/jobs/5277475007"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
+| <img src="https://boardsweep.io/api/logo?domain=meta.com" width="20" height="20" align="absmiddle">&nbsp; **Meta** | Research Scientist Intern, Ranking &amp; Recommendations (PhD) 🔥 🎓 | 2&nbsp;locations<br><sub>-</sub> | Oct&nbsp;27 | <a href="https://www.metacareers.com/jobs/1625515955324134"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
+| ↳ | Research Scientist Intern, FAIR - Video Generation Self-Improvement (PhD) 🔥 🎓 | 2&nbsp;locations<br><sub>-</sub> | Oct&nbsp;27 | <a href="https://www.metacareers.com/jobs/29358420983776961"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
+| ↳ | Research Scientist Intern, AI Research - Speech &amp; Audio (PhD) 🔥 🎓 | 2&nbsp;locations<br><sub>-</sub> | Oct&nbsp;27 | <a href="https://www.metacareers.com/jobs/1567168005156007"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=42dot.ai" width="20" height="20" align="absmiddle">&nbsp; **42dot** | Internship, Foundation Models | Sunnyvale<br><sub>-</sub> | Oct&nbsp;27<br><sub>⚡&nbsp;18m</sub> | <a href="https://jobs.ashbyhq.com/42dot/da2487a2-afa1-464e-9f08-bf448e2b2f3b"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=assurant.com" width="20" height="20" align="absmiddle">&nbsp; **Assurant** | Summer 2027: AI and Data Science Internship | Georgia&nbsp;Virtual<br><sub>$25–&#8288;$27/hr</sub> | Oct&nbsp;27 | <a href="https://assurant.wd1.myworkdayjobs.com/External_Limited_Posting/job/Georgia-Virtual/Summer-2027--AI-and-Data-Science-Internship_R-116105"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=amazon.com" width="20" height="20" align="absmiddle">&nbsp; **Amazon** | PhD Economics Intern – Finance, Macroeconomics, and Forecasting - Summer 2027 🔥 🎓 | Seattle,&nbsp;WA<br><sub>-</sub> | Oct&nbsp;27 | <a href="https://www.amazon.jobs/en/jobs/10590600/phd-economics-intern-finance-macroeconomics-and-forecasting-summer-2027"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
