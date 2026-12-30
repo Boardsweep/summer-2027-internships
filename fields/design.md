@@ -2,12 +2,14 @@
 
 # 🎨 Design internships
 
-All 38 open design internships, newest first, every link the company's own posting. Filter by city or keyword on [boardsweep.io](https://boardsweep.io/internships/design?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=field_design), or [get them by email, free](https://boardsweep.io/internships/design?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=field_design).
+All 40 open design internships, newest first, every link the company's own posting. Filter by city or keyword on [boardsweep.io](https://boardsweep.io/internships/design?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=field_design), or [get them by email, free](https://boardsweep.io/internships/design?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=field_design).
 
 <sub>🔥 Top company &nbsp; ✨ Not on the other public lists &nbsp; ⚡ Minutes from posting to us &nbsp; 🛂 No visa sponsorship &nbsp; 🇺🇸 U.S. citizenship required &nbsp; 🎓 Advanced degree required</sub>
 
 | Company | Role | Where and pay | Posted | &nbsp;Apply&nbsp; |
 | --- | --- | --- | --- | :---: |
+| <img src="https://boardsweep.io/api/logo?domain=codal.com" width="20" height="20" align="absmiddle">&nbsp; **Codal** | Design Intern - Summer 2027 Internship ✨ | Chicago,&nbsp;IL<br><sub>$27–&#8288;$34/hr</sub> | Dec&nbsp;28<br><sub>⚡&nbsp;18m</sub> | <a href="http://codal.jobs?gh_jid=5520858008"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
+| <img src="https://boardsweep.io/api/logo?domain=workday.com" width="20" height="20" align="absmiddle">&nbsp; **Workday** | UX Designer Intern 🔥 ✨ 🛂 | USA, CA, Pleasanton<br><sub>$154,500/yr</sub> | Dec&nbsp;28 | <a href="https://workday.wd5.myworkdayjobs.com/Workday_Early_Career/job/USA-CA-Pleasanton/UX-Designer-Intern_JR-0112808"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=draper.com" width="20" height="20" align="absmiddle">&nbsp; **Draper** | UI/UX Design Intern (Summer 2027) ✨ | Cambridge,&nbsp;MA<br><sub>-</sub> | Dec&nbsp;28 | <a href="https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/UI-UX-Design-Intern--Summer-2027-_JR003179-1"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | **EPEJ** | Full-Time Paid Intern - Temple Department ✨ | Salt Lake City, UT<br><sub>-</sub> | Dec&nbsp;28 | <a href="https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/379865"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=stellantis.com" width="20" height="20" align="absmiddle">&nbsp; **Stellantis** | Product Design Office – AI Design Intern - PDO | Auburn&nbsp;Hills,&nbsp;MI<br><sub>-</sub> | Dec&nbsp;25 | <a href="https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001221690206"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
