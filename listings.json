@@ -1,5 +1,474 @@
 [
  {
+  "company": "AECOM",
+  "title": "Engineering Intern III",
+  "location": "Honolulu",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://jobs.smartrecruiters.com/AECOM2/744000169355199",
+  "date_posted": "2026-12-30T04:55:58.851000+00:00",
+  "date_found": "2026-12-30T04:59:10.793000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Lilac Solutions",
+  "title": "Process Engineer Intern – Separation Technologies, Summer 2027",
+  "location": "Berkeley, CA",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://ats.rippling.com/lilac-solutions/jobs/8d7d7543-274b-4530-b437-3c1412642cf7",
+  "date_posted": null,
+  "date_found": "2026-12-30T02:50:15.103000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "ENGIE",
+  "title": "Utility Performance Engineer Intern",
+  "location": "Iowa City, IA",
+  "pay": "$22.50–$32/hr",
+  "tracks": [
+   "software"
+  ],
+  "url": "https://jobs.engie.com/job/IOWA-CITY-Intern_Utility-Performance-Engineer-IA-52240/1382628755/?ats=successfactors",
+  "date_posted": "2026-12-30T00:00:01+00:00",
+  "date_found": "2026-12-30T00:50:51.707000+00:00",
+  "top_company": false,
+  "no_sponsorship": true,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "DC Water",
+  "title": "815003-105:Summer Intern, Project Management Information Systems Analyst",
+  "location": "Washington, DC",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2412",
+  "date_posted": "2026-12-30T00:00:00+00:00",
+  "date_found": "2026-12-30T05:14:18.060000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "DC Water",
+  "title": "815012-016:Summer Intern, Pumping Data Analytics",
+  "location": "Washington, DC",
+  "pay": null,
+  "tracks": [
+   "aiml"
+  ],
+  "url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2402",
+  "date_posted": "2026-12-30T00:00:00+00:00",
+  "date_found": "2026-12-30T05:14:18.060000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "DC Water",
+  "title": "815009-027:Summer Intern, SCADA and Process Control",
+  "location": "Washington, DC",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2374",
+  "date_posted": "2026-12-30T00:00:00+00:00",
+  "date_found": "2026-12-30T05:14:18.060000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "DC Water",
+  "title": "813000-358:Summer Intern, Water Infrastructure",
+  "location": "Washington, DC",
+  "pay": null,
+  "tracks": [
+   "aiml"
+  ],
+  "url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2405",
+  "date_posted": "2026-12-30T00:00:00+00:00",
+  "date_found": "2026-12-30T05:14:18.060000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "DC Water",
+  "title": "601003-087:Summer Intern, IT-Infrastructure",
+  "location": "Washington, DC",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2389",
+  "date_posted": "2026-12-30T00:00:00+00:00",
+  "date_found": "2026-12-30T05:14:18.060000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "DC Water",
+  "title": "300018-012:Summer Intern, ERP Systems and Controls",
+  "location": "Washington, DC",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2398",
+  "date_posted": "2026-12-30T00:00:00+00:00",
+  "date_found": "2026-12-30T05:14:18.060000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "DC Water",
+  "title": "805000-089:Summer Intern, GIS",
+  "location": "Washington, DC",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2394",
+  "date_posted": "2026-12-30T00:00:00+00:00",
+  "date_found": "2026-12-30T05:14:18.060000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "DC Water",
+  "title": "300018-017:Summer Intern, ERP Systems and Controls",
+  "location": "Washington, DC",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2397",
+  "date_posted": "2026-12-30T00:00:00+00:00",
+  "date_found": "2026-12-30T05:14:18.060000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "DC Water",
+  "title": "805000-070:Summer Intern, Engineering and Technical Services (ETS)-Planning",
+  "location": "Washington, DC",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2399",
+  "date_posted": "2026-12-30T00:00:00+00:00",
+  "date_found": "2026-12-30T05:14:18.060000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "DC Water",
+  "title": "601003-090:Summer Intern, IT-Infrastructure",
+  "location": "Washington, DC",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2386",
+  "date_posted": "2026-12-30T00:00:00+00:00",
+  "date_found": "2026-12-30T05:14:18.060000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "DC Water",
+  "title": "400000-920:Summer Intern, Innovation",
+  "location": "Washington, DC",
+  "pay": null,
+  "tracks": [
+   "aiml",
+   "software"
+  ],
+  "url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2392",
+  "date_posted": "2026-12-30T00:00:00+00:00",
+  "date_found": "2026-12-30T05:14:18.060000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "DC Water",
+  "title": "601006-082:Summer Intern, IT-Data and Analytics",
+  "location": "Washington, DC",
+  "pay": null,
+  "tracks": [
+   "software",
+   "aiml"
+  ],
+  "url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2390",
+  "date_posted": "2026-12-30T00:00:00+00:00",
+  "date_found": "2026-12-30T05:14:18.060000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "DC Water",
+  "title": "805000-090:Summer Intern, GeoAI  Infrastructure  Resilience",
+  "location": "Washington, DC",
+  "pay": null,
+  "tracks": [
+   "aiml"
+  ],
+  "url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2411",
+  "date_posted": "2026-12-30T00:00:00+00:00",
+  "date_found": "2026-12-30T05:14:18.060000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "DC Water",
+  "title": "811003-134:Summer Intern, Electrical Maintenance Services",
+  "location": "Washington, DC",
+  "pay": null,
+  "tracks": [
+   "hardware"
+  ],
+  "url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2400",
+  "date_posted": "2026-12-30T00:00:00+00:00",
+  "date_found": "2026-12-30T05:14:18.060000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "DC Water",
+  "title": "813015-085:Summer Intern, Water Infrastructure",
+  "location": "Washington, DC",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2404",
+  "date_posted": "2026-12-30T00:00:00+00:00",
+  "date_found": "2026-12-30T05:14:18.060000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "DC Water",
+  "title": "810600-052:Summer Intern, Wastewater Research",
+  "location": "Washington, DC",
+  "pay": null,
+  "tracks": [
+   "aiml"
+  ],
+  "url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2410",
+  "date_posted": "2026-12-30T00:00:00+00:00",
+  "date_found": "2026-12-30T05:14:18.060000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "DC Water",
+  "title": "813000-359:Summer Intern, Water Infrastructure",
+  "location": "Washington, DC",
+  "pay": null,
+  "tracks": [
+   "aiml"
+  ],
+  "url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2406",
+  "date_posted": "2026-12-30T00:00:00+00:00",
+  "date_found": "2026-12-30T05:14:18.060000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "DC Water",
+  "title": "806000-031:Summer Intern, LFDC Inventory Data",
+  "location": "Washington, DC",
+  "pay": null,
+  "tracks": [
+   "aiml"
+  ],
+  "url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2384",
+  "date_posted": "2026-12-30T00:00:00+00:00",
+  "date_found": "2026-12-30T05:14:18.060000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "DC Water",
+  "title": "805000-071:Summer Intern, Document Management",
+  "location": "Washington, DC",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2401",
+  "date_posted": "2026-12-30T00:00:00+00:00",
+  "date_found": "2026-12-30T05:14:18.060000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "DC Water",
+  "title": "813000-359:Summer Intern, Water Infrastructure",
+  "location": "Washington, DC",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2407",
+  "date_posted": "2026-12-30T00:00:00+00:00",
+  "date_found": "2026-12-30T05:14:18.060000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Glydways",
+  "title": "Autonomy Software Engineering Intern",
+  "location": "Remote",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://job-boards.greenhouse.io/glydways/jobs/5340331007",
+  "date_posted": "2026-12-29T23:32:14+00:00",
+  "date_found": "2026-12-29T23:50:50.066000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "SWD",
+  "title": "Data Analytics/Business Intelligence Intern (Spring 2027)",
+  "location": "Addison, IL",
+  "pay": "$18/hr",
+  "tracks": [
+   "aiml"
+  ],
+  "url": "https://swdinc.applytojob.com/apply/hbeJU2d74L",
+  "date_posted": "2026-12-29T23:20:41+00:00",
+  "date_found": "2026-12-30T00:50:07.845506+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Loop",
+  "title": "AI Software Engineer Intern",
+  "location": "NYC",
+  "pay": null,
+  "tracks": [
+   "aiml",
+   "software"
+  ],
+  "url": "https://ats.rippling.com/loop/jobs/7acccfe9-1876-46a5-b8d3-c83fd0451cbe",
+  "date_posted": "2026-12-29T23:14:13+00:00",
+  "date_found": "2026-12-29T23:50:50.066000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Loop",
+  "title": "AI Software Engineer Intern",
+  "location": "SF",
+  "pay": null,
+  "tracks": [
+   "aiml",
+   "software"
+  ],
+  "url": "https://ats.rippling.com/loop/jobs/16667b24-c2c9-4d08-813c-00a8339ae706",
+  "date_posted": "2026-12-29T23:14:13+00:00",
+  "date_found": "2026-12-29T23:50:50.066000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Loop",
+  "title": "AI Software Engineer Intern",
+  "location": "Chicago, IL",
+  "pay": null,
+  "tracks": [
+   "aiml",
+   "software"
+  ],
+  "url": "https://ats.rippling.com/loop/jobs/0919abc2-5aad-45ef-8139-da04aea0d0b1",
+  "date_posted": "2026-12-29T23:14:13+00:00",
+  "date_found": "2026-12-29T23:50:50.066000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Teradyne",
+  "title": "Software Engineering Co-op",
+  "location": "North Reading, MA",
+  "pay": "$25.50–$47/hr",
+  "tracks": [
+   "software"
+  ],
+  "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Software-Engineering-Co-Op,-Spring-2027,-(Teradyne,-North-Reading,-MA)-MA/1461696400/?ats=successfactors",
+  "date_posted": "2026-12-29T23:03:50+00:00",
+  "date_found": "2026-12-29T23:50:50.066000+00:00",
+  "top_company": false,
+  "no_sponsorship": true,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
   "company": "Wellmark",
   "title": "Security Analyst Internship",
   "location": "Des Moines",
@@ -401,6 +870,22 @@
   "url": "https://jobs.dover.com/magma-space/60e64621-6a88-4c54-93dc-1807ee72b69b",
   "date_posted": "2026-12-29T13:07:27+00:00",
   "date_found": "2026-12-29T13:50:11.832741+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Precision Strip",
+  "title": "Software Developer Intern",
+  "location": "Minster, OH",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://www.applicantpro.com/openings/precisionstrip/jobs/4320706-76502",
+  "date_posted": "2026-12-29T07:00:00+00:00",
+  "date_found": "2026-12-30T00:50:07.845506+00:00",
   "top_company": false,
   "no_sponsorship": false,
   "citizenship_required": false,
@@ -964,6 +1449,71 @@
   "url": "https://siemens.avature.net/externaljobs/JobDetail/534145",
   "date_posted": null,
   "date_found": "2026-12-29T01:35:21.125000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "TSC",
+  "title": "Computer Engineering Spring Intern",
+  "location": "Plymouth, MA",
+  "pay": null,
+  "tracks": [
+   "software",
+   "hardware"
+  ],
+  "url": "https://tsc.wd12.myworkdayjobs.com/TSC-Careers/job/Plymouth-MA/Computer-Engineering-Spring-Intern_JR2877-2",
+  "date_posted": "2026-12-29T00:00:00+00:00",
+  "date_found": "2026-12-30T01:55:06.976000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "TSC",
+  "title": "Hardware Engineering Spring Intern",
+  "location": "Plymouth, MA",
+  "pay": null,
+  "tracks": [
+   "hardware"
+  ],
+  "url": "https://tsc.wd12.myworkdayjobs.com/TSC-Careers/job/Plymouth-MA/Hardware-Engineering-Spring-Intern_JR2876-2",
+  "date_posted": "2026-12-29T00:00:00+00:00",
+  "date_found": "2026-12-30T01:50:08.094440+00:00",
+  "top_company": false,
+  "no_sponsorship": true,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "NVIDIA",
+  "title": "Developer Relations Manager Intern, CSP Team – Summer 2027",
+  "location": "Santa Clara, CA",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://nvidia.eightfold.ai/careers/job/893399639961",
+  "date_posted": "2026-12-29T00:00:00+00:00",
+  "date_found": "2026-12-30T01:02:19.472000+00:00",
+  "top_company": true,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "FHLBank Topeka",
+  "title": "Data Management and Analytics Intern",
+  "location": "Topeka, KS",
+  "pay": null,
+  "tracks": [
+   "aiml"
+  ],
+  "url": "https://fhlbtopeka.wd1.myworkdayjobs.com/FHLBT/job/Topeka-Kansas/Data-Management-and-Analytics-Intern_JR100410",
+  "date_posted": "2026-12-29T00:00:00+00:00",
+  "date_found": "2026-12-30T00:50:07.845506+00:00",
   "top_company": false,
   "no_sponsorship": false,
   "citizenship_required": false,
@@ -11131,38 +11681,6 @@
   "advanced_degree": false
  },
  {
-  "company": "Northrop Grumman",
-  "title": "2027 Systems Engineering Intern – Charlottesville VA",
-  "location": "United States-Virginia-Charlottesville",
-  "pay": "$18.50–$33.50/hr",
-  "tracks": [
-   "software"
-  ],
-  "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Virginia-Charlottesville/XMLNAME-2027-Systems-Engineering-Intern---Charlottesville-VA_R10265172-1",
-  "date_posted": "2026-12-23T05:51:12.656000+00:00",
-  "date_found": "2026-12-23T05:53:20.117000+00:00",
-  "top_company": false,
-  "no_sponsorship": true,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Synopsys",
-  "title": "TestMAX R&D Software Engineering Intern",
-  "location": "",
-  "pay": null,
-  "tracks": [
-   "software"
-  ],
-  "url": "https://synopsys.avature.net/careers/JobDetail/20210",
-  "date_posted": null,
-  "date_found": "2026-12-23T03:05:17.480000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
   "company": "Heron Power",
   "title": "Intern, Electronics Design Engineer, Fall 2027",
   "location": "Scotts Valley",
@@ -11189,22 +11707,6 @@
   "url": "https://jobs.ashbyhq.com/primordiant/3c8e2384-c723-4706-9b17-b990ba87402f",
   "date_posted": "2026-12-23T01:43:19.412000+00:00",
   "date_found": "2026-12-25T00:53:43.615000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "University of Nevada, Reno",
-  "title": "Student Worker - Student Electrical or Mechanical Engineer",
-  "location": "University of Nevada, Reno - Main Campus",
-  "pay": "$21/hr",
-  "tracks": [
-   "hardware"
-  ],
-  "url": "https://nshe.wd1.myworkdayjobs.com/UNR-external/job/University-of-Nevada-Reno---Main-Campus/Student-Worker---Student-Electrical-or-Mechanical-Engineer_R0154741",
-  "date_posted": "2026-12-23T00:15:37.827000+00:00",
-  "date_found": "2026-12-23T00:17:21.698000+00:00",
   "top_company": false,
   "no_sponsorship": false,
   "citizenship_required": false,
@@ -11744,38 +12246,6 @@
   "advanced_degree": false
  },
  {
-  "company": "Faith Technologies",
-  "title": "BT PPM Internships -Summer 2027",
-  "location": "Menasha, WI",
-  "pay": null,
-  "tracks": [
-   "product"
-  ],
-  "url": "https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/WI---Menasha/BT-PPM-Internships--Summer-2027_R13519-1",
-  "date_posted": "2026-12-22T23:36:28.098000+00:00",
-  "date_found": "2026-12-22T23:38:18.078000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "ASML",
-  "title": "Internship - Process Engineer ( Optical Cleaning and Contamination Control)",
-  "location": "Wilton, CT",
-  "pay": "$18–$48/hr",
-  "tracks": [
-   "hardware"
-  ],
-  "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Process-Engineer---Optical-Cleaning-and-Contamination-Control-_J-00361356",
-  "date_posted": "2026-12-22T23:36:10.539000+00:00",
-  "date_found": "2026-12-22T23:38:18.078000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
   "company": "Synopsys",
   "title": "Summer 2027: Agentic AI for Digital Implementation Intern",
   "location": "Sunnyvale, CA",
@@ -11804,22 +12274,6 @@
   "url": "https://synopsys.avature.net/careers/JobDetail/20168",
   "date_posted": "2026-12-22T23:30:18+00:00",
   "date_found": "2026-12-22T19:35:15.001000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "ASML",
-  "title": "Internship - Process Engineer (Optical Coating)",
-  "location": "Wilton, CT",
-  "pay": "$18–$48/hr",
-  "tracks": [
-   "hardware"
-  ],
-  "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Process-Engineer--Optical-Coating-_J-00360178",
-  "date_posted": "2026-12-22T23:21:11.508000+00:00",
-  "date_found": "2026-12-22T23:23:12.135000+00:00",
   "top_company": false,
   "no_sponsorship": false,
   "citizenship_required": false,
@@ -11907,22 +12361,6 @@
   "advanced_degree": false
  },
  {
-  "company": "Hadrian",
-  "title": "Strategy & Operations Intern",
-  "location": "Los Angeles, CA",
-  "pay": null,
-  "tracks": [
-   "product"
-  ],
-  "url": "https://jobs.ashbyhq.com/hadrian-automation/5925a75f-1022-4ea0-8564-9a5ebbbe9210",
-  "date_posted": "2026-12-22T22:47:20.983000+00:00",
-  "date_found": "2026-12-23T00:52:51.967000+00:00",
-  "top_company": false,
-  "no_sponsorship": true,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
   "company": "Faith Technologies",
   "title": "Digital Analyst Intern",
   "location": "Menasha, WI",
@@ -11949,22 +12387,6 @@
   "url": "https://job-boards.greenhouse.io/cylndrstudios/jobs/8510153",
   "date_posted": "2026-12-22T21:49:22+00:00",
   "date_found": "2026-12-22T23:50:15.475662+00:00",
-  "top_company": false,
-  "no_sponsorship": true,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "CYLNDR Studios",
-  "title": "CYLNDR Studios Internship - Jr. Designer",
-  "location": "New York, NY",
-  "pay": null,
-  "tracks": [
-   "design"
-  ],
-  "url": "https://job-boards.greenhouse.io/cylndrstudios/jobs/8510099",
-  "date_posted": "2026-12-22T21:49:01+00:00",
-  "date_found": "2026-12-22T23:54:16.312000+00:00",
   "top_company": false,
   "no_sponsorship": true,
   "citizenship_required": false,
@@ -12112,22 +12534,6 @@
   "url": "https://hdsupply.wd1.myworkdayjobs.com/External/job/Atlanta-GA-US/Graduate-Intern--Artificial-Intelligence---Data-Science---Summer-2027_R26004952",
   "date_posted": "2026-12-22T19:09:33.008000+00:00",
   "date_found": "2026-09-02T00:00:00+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Astera Institute",
-  "title": "Research Intern",
-  "location": "Alameda",
-  "pay": "$75k–$100k/yr",
-  "tracks": [
-   "aiml"
-  ],
-  "url": "https://jobs.ashbyhq.com/astera/c032a5c7-56f7-4fa7-a172-9375172fe2ae",
-  "date_posted": "2026-12-22T17:56:02.308000+00:00",
-  "date_found": "2026-12-23T01:50:06.002039+00:00",
   "top_company": false,
   "no_sponsorship": false,
   "citizenship_required": false,
@@ -16707,22 +17113,6 @@
   "url": "https://job-boards.greenhouse.io/amperesand/jobs/4557421009",
   "date_posted": "2026-12-17T00:07:25+00:00",
   "date_found": "2026-12-17T00:50:36.832730+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Selective Insurance",
-  "title": "IT Data Engineering Summer Internship - Charlotte - NC - Hybrid",
-  "location": "Charlotte, NC",
-  "pay": "$25–$28/hr",
-  "tracks": [
-   "software"
-  ],
-  "url": "https://selective.wd504.myworkdayjobs.com/en-US/selective_insurance_careers/job/Charlotte-NC/IT-Information-Management-Summer-Internship---Charlotte--NC--Hybrid-_JR100029",
-  "date_posted": "2026-12-17T00:00:00+00:00",
-  "date_found": "2026-12-25T18:50:05.847349+00:00",
   "top_company": false,
   "no_sponsorship": false,
   "citizenship_required": false,
@@ -22315,7 +22705,7 @@
   "company": "L3Harris",
   "title": "Engineering Aide / Software Engineering",
   "location": "Orlando, FL",
-  "pay": null,
+  "pay": "$39k–$73k/yr",
   "tracks": [
    "software",
    "hardware"
@@ -43682,22 +44072,6 @@
   "date_found": "2026-10-29T16:54:03.393181+00:00",
   "top_company": true,
   "no_sponsorship": true,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Two Six Technologies",
-  "title": "Systems Software Engineering Intern",
-  "location": "Arlington, VA",
-  "pay": "$25–$40/hr",
-  "tracks": [
-   "software"
-  ],
-  "url": "https://job-boards.greenhouse.io/twosixtechnologies/jobs/6236518004",
-  "date_posted": "2026-10-29T14:26:33+00:00",
-  "date_found": "2026-10-29T15:03:29.716000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
   "citizenship_required": false,
   "advanced_degree": false
  },
