@@ -2,12 +2,13 @@
 
 # 🛡️ Security internships
 
-All 42 open security internships, newest first, every link the company's own posting. Filter by city or keyword on [boardsweep.io](https://boardsweep.io/internships/security?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=field_security), or [get them by email, free](https://boardsweep.io/internships/security?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=field_security).
+All 43 open security internships, newest first, every link the company's own posting. Filter by city or keyword on [boardsweep.io](https://boardsweep.io/internships/security?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=field_security), or [get them by email, free](https://boardsweep.io/internships/security?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=field_security).
 
 <sub>🔥 Top company &nbsp; ✨ Not on the other public lists &nbsp; ⚡ Minutes from posting to us &nbsp; 🛂 No visa sponsorship &nbsp; 🇺🇸 U.S. citizenship required &nbsp; 🎓 Advanced degree required</sub>
 
 | Company | Role | Where and pay | Posted | &nbsp;Apply&nbsp; |
 | --- | --- | --- | --- | :---: |
+| **DFO&nbsp;Referrals** | Cybersecurity Summer Intern ✨ 🛂 | Westport,&nbsp;CT<br><sub>$20/hr</sub> | Dec&nbsp;30<br><sub>⚡&nbsp;24m</sub> | <a href="https://job-boards.greenhouse.io/dforeferrals/jobs/6307867004"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=eisneramper.com" width="20" height="20" align="absmiddle">&nbsp; **EisnerAmper** | 2027 Risk and Compliance Services Summer Intern - Cyber Risk ✨ | Philadelphia<br><sub>-</sub> | Dec&nbsp;30 | <a href="https://eisneramper.wd1.myworkdayjobs.com/EisnerAmperEarlyCareers/job/Philadelphia/XMLNAME-2027-Risk-and-Compliance-Services-Summer-Intern---Cyber-Risk_Req-9795"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=wellmark.com" width="20" height="20" align="absmiddle">&nbsp; **Wellmark** | Security Analyst Internship ✨ | Des&nbsp;Moines<br><sub>-</sub> | Dec&nbsp;29 | <a href="https://jobs.smartrecruiters.com/WellmarkInc/744000169291728"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=crowdstrike.com" width="20" height="20" align="absmiddle">&nbsp; **CrowdStrike** | Information Security Launch Intern (Summer 2027) 🔥 ✨ | USA - Sunnyvale, CA<br><sub>$28–&#8288;$35/hr</sub> | Dec&nbsp;29 | <a href="https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/Information-Security-Launch-Intern--Summer-2027-_R30617"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
