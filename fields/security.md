@@ -2,12 +2,14 @@
 
 # 🛡️ Security internships
 
-All 39 open security internships, newest first, every link the company's own posting. Filter by city or keyword on [boardsweep.io](https://boardsweep.io/internships/security?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=field_security), or [get them by email, free](https://boardsweep.io/internships/security?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=field_security).
+All 41 open security internships, newest first, every link the company's own posting. Filter by city or keyword on [boardsweep.io](https://boardsweep.io/internships/security?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=field_security), or [get them by email, free](https://boardsweep.io/internships/security?utm_source=github&utm_medium=readme&utm_campaign=internships&utm_content=field_security).
 
 <sub>🔥 Top company &nbsp; ✨ Not on the other public lists &nbsp; ⚡ Minutes from posting to us &nbsp; 🛂 No visa sponsorship &nbsp; 🇺🇸 U.S. citizenship required &nbsp; 🎓 Advanced degree required</sub>
 
 | Company | Role | Where and pay | Posted | &nbsp;Apply&nbsp; |
 | --- | --- | --- | --- | :---: |
+| **EPEJ** | 2027 Information Security Operations Center Analyst Technical Intern (May and August hires) ✨ | Riverton,&nbsp;UT<br><sub>-</sub> | Jan&nbsp;1 | <a href="https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379265"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
+| ↳ | 2027 Information Security Operations Center Analyst Technical Intern (May and August hires) ✨ | Riverton,&nbsp;UT<br><sub>-</sub> | Jan&nbsp;1 | <a href="https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/379265"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | **DFO&nbsp;Referrals** | Cybersecurity Summer Intern ✨ 🛂 | Westport,&nbsp;CT<br><sub>$20/hr</sub> | Dec&nbsp;30<br><sub>⚡&nbsp;24m</sub> | <a href="https://job-boards.greenhouse.io/dforeferrals/jobs/6307867004"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=eisneramper.com" width="20" height="20" align="absmiddle">&nbsp; **EisnerAmper** | 2027 Risk and Compliance Services Summer Intern - Cyber Risk ✨ | Philadelphia<br><sub>-</sub> | Dec&nbsp;30 | <a href="https://eisneramper.wd1.myworkdayjobs.com/EisnerAmperEarlyCareers/job/Philadelphia/XMLNAME-2027-Risk-and-Compliance-Services-Summer-Intern---Cyber-Risk_Req-9795"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=wellmark.com" width="20" height="20" align="absmiddle">&nbsp; **Wellmark** | Security Analyst Internship ✨ | Des&nbsp;Moines<br><sub>-</sub> | Dec&nbsp;29 | <a href="https://jobs.smartrecruiters.com/WellmarkInc/744000169291728"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
